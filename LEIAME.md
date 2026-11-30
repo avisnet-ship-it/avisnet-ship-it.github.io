@@ -11,11 +11,11 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 
 Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cientista da Computação por formação, além de escritor em temas de Ciência, Filosofia e Artes, tendo sido um autor visionário, descrevendo com décadas de antecedência muita coisa que veio a ser descoberta, inventada ou conjecturada só depois.
 
-> **Leia isto primeiro: [`IMPORTANTE.md`](IMPORTANTE.md).** São as diretrizes inquebráveis do autor. Em inglês: [`IMPORTANT.md`](IMPORTANT.md).
+> **Leia isto primeiro: [`IMPORTANTE.md`](/IMPORTANTE.md).** São as diretrizes inquebráveis do autor. Em inglês: [`IMPORTANT.md`](/IMPORTANT.md).
 
 # Sena JG — site do autor (senajg.com.br)
 
-[English](README.md) · **Português**
+[English](/README.md) · **Português**
 
 1. As páginas do site do autor Sena JG, publicadas em <https://senajg.com.br/>.
 2. Desde a v4.0.0, as páginas em inglês estão no domínio internacional, <https://senajg.com/>.
@@ -73,15 +73,13 @@ Os quatro repositórios, na ordem oficial:
 
 ## Arquivos
 
-1. **As diretrizes:** `IMPORTANT.md` e `IMPORTANT.txt`, em inglês; `IMPORTANTE.md` e `IMPORTANTE.txt`, em português.
+1. **As diretrizes:** `IMPORTANT.md`, `IMPORTANT.txt` e `IMPORTANT.html`, em inglês; `IMPORTANTE.md`, `IMPORTANTE.txt` e `IMPORTANTE.html`, em português.
 2. **Este leia-me:**
-   1. `README.md`: em inglês, uma cópia reserva; o texto principal deste repositório é o em português (decisão do autor, 28/11/2026).
-   2. `README.txt`: extraído do `README.md`.
-   3. `readme.html`: a página em inglês, que está no `sitemap.xml`.
-   4. O texto em português, o principal:
-      1. [`README.pt.md`](README.pt.md), [`README.pt.txt`](README.pt.txt) e [`readme.pt.html`](readme.pt.html);
-      2. o mesmo texto com o nome em português: [`LEIAME.md`](LEIAME.md), [`LEIAME.txt`](LEIAME.txt) e [`leiame.html`](leiame.html), a página canônica em português, que está no `sitemap.xml`.
-   5. Os nomes seguem o padrão de mercado: `README.<língua>.md`, com o código BCP 47 da língua, sem a região.
+   1. `LEIAME.md`: em português, o texto principal deste repositório; toda mudança começa nele (decisão do autor, 30/11/2026).
+   2. `LEIAME.txt`: extraído do `LEIAME.md`.
+   3. `LEIAME.html`: a página canônica em português, que está no `sitemap.xml`.
+   4. O espelho em inglês: [`README.md`](/README.md), [`README.txt`](/README.txt) e [`README.html`](/README.html), também no `sitemap.xml`. O site internacional do autor, em inglês, é o senajg.com.
+   5. Os nomes seguem o padrão de mercado: `README` em maiúsculas, com a extensão de cada formato; em português, `LEIAME`, o nome que o GitHub usa em português.
    6. Todos os arquivos ficam em UTF-8, em todas as línguas.
 3. **Os arquivos dos agentes de IA,** com as instruções para os agentes, todos com o mesmo texto, que levam ao repositório privado: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` e `.github/copilot-instructions.md`.
 4. `CNAME`: o domínio próprio (`senajg.com.br`).
@@ -100,4 +98,4 @@ Os quatro repositórios, na ordem oficial:
     4. o fundo da Realidade: `fundo-bolhas.js` (as imagens de universos-bolha se revezando, `universo-bolha-1.webp` a `universo-bolha-4.webp`) e `cubos-metal.webp` (os cubos de metal).
 14. `sitemap-antigos.xml`: o sitemap temporário dos 17 endereços antigos (rev.60), enviado só no Search Console. Sai até 10/12/2026.
 
-[English](README.md) · **Português**
+[English](/README.md) · **Português**

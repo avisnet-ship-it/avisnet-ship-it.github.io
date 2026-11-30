@@ -111,6 +111,13 @@ Read this first. These are the author's unbreakable guidelines.
       2. the .html, equivalent and formatted, with the canonical, which goes into the sitemap;
       3. the .txt, equivalent, simple and direct.
    7. The names and the upper and lower case follow the market standard.
+   8. Update of 2026-11-30 (the author's decision), in the market standard:
+      1. the three versions have the same name, in capitals: README.md, README.html and README.txt;
+      2. on senajg.com, English stays at the root; each other language is in docs/<language>/, with the name that the language gives to the readme (for example LEIAME, LISEZMOI and LIESMICH) and the reading copy README-<LANGUAGE>; without a name in the language, README-<LANGUAGE>;
+      3. on senajg.com.br, LEIAME is the main text, and README is its mirror in English;
+      4. these guidelines also have the .html, which can be indexed; on senajg.com, the main one is IMPORTANT.md, and the translations are IMPORTANT-<LANGUAGE>.md, at the root;
+      5. the hreflang tags link only pages of the same website.
+      6. the AI agent files are only in English, with the header in English; each one has a mirror in Portuguese, with the exact translation: AGENTS-PORTUGUESE.md, CLAUDE-PORTUGUESE.md, GEMINI-PORTUGUESE.md and .github/copilot-instructions-portuguese.md.
 5. The copies:
    1. They are always kept up to date.
    2. Where a copy is already identical, nothing is written and nothing changes.

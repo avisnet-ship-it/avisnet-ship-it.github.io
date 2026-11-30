@@ -108,6 +108,13 @@ Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cie
       2. o `.html`, equivalente e formatado, com o canônico, que vai para o sitemap;
       3. o `.txt`, equivalente, simples e direto.
    7. Os nomes e as letras maiúsculas e minúsculas seguem o padrão de mercado.
+   8. Atualização de 30/11/2026 (decisão do autor), no padrão de mercado:
+      1. as três versões têm o mesmo nome, em maiúsculas: `README.md`, `README.html` e `README.txt`;
+      2. no senajg.com, o inglês fica na raiz; cada outra língua fica em `docs/<língua>/`, com o nome que a língua dá ao leia-me (por exemplo, `LEIAME`, `LISEZMOI` e `LIESMICH`) e a cópia de leitura `README-<LÍNGUA>`; sem nome na língua, `README-<LÍNGUA>`;
+      3. no senajg.com.br, o `LEIAME` é o texto principal, e o `README` é o espelho dele em inglês;
+      4. estas diretrizes também têm o `.html`, que pode ser indexado; no senajg.com, a principal é a `IMPORTANT.md`, e as traduções são `IMPORTANT-<LÍNGUA>.md`, na raiz;
+      5. as marcas hreflang ligam só páginas do mesmo site.
+      6. os arquivos dos agentes de IA ficam só em inglês, com o cabeçalho em inglês; cada um tem um espelho em português, com a tradução exata: `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md` e `.github/copilot-instructions-portuguese.md`.
 5. **As cópias:**
    1. Ficam sempre atualizadas.
    2. Onde a cópia já está igual, nada é gravado e nada muda.
