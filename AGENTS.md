@@ -9,6 +9,36 @@ Desenvolvedor da primeira ferramenta CASE 3D do mundo
 Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 ```
 
+Sena JG is a professional, practicing Information Technology Analyst and a Computer Scientist by training, as well as a writer on Science, Philosophy and the Arts, and a visionary author who described, decades in advance, much that was only later discovered, invented or conjectured.
+
+Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cientista da Computação por formação, além de escritor em temas de Ciência, Filosofia e Artes, tendo sido um autor visionário, descrevendo com décadas de antecedência muita coisa que veio a ser descoberta, inventada ou conjecturada só depois.
+
+# Basic rule: publish first, verify later
+
+> The author's decision, 2026-11-28. It is rule 18 of the private repository's `AGENTS.md`, and it is at the beginning of this file so that it stands out.
+
+1. The full verifier (`tools/verifica_site.js`) does not run by default.
+2. It runs only when the author wants it:
+   1. when the agent senses that the author has finished a piece of work, it asks whether the author wants to run it.
+3. The publication comes first, and the verifier after it:
+   1. when the author orders a publication, the agent publishes at once, without the verifier;
+   2. the verifier runs afterwards;
+   3. if it finds an error, the author changes the publication: what is wrong stays online only for minutes or hours.
+4. Rule 15 does not change: before "grave" and before "commit", the agent shows the author what will be recorded and waits for the confirmation.
+
+# Regra básica: publicar primeiro, verificar depois
+
+> Decisão do autor, 28/11/2026. É a regra 18 do `AGENTS.md` do repositório privado e fica no começo deste arquivo para ter destaque.
+
+1. O verificador completo (`tools/verifica_site.js`) não roda por padrão.
+2. Ele roda só quando o autor quer:
+   1. quando o agente sentir que o autor terminou um trabalho, pergunta se ele quer rodá-lo.
+3. Primeiro vem a publicação, depois o verificador:
+   1. quando o autor manda publicar, o agente publica na hora, sem o verificador;
+   2. o verificador roda depois;
+   3. se ele achar erro, o autor muda a publicação: o que estiver errado fica só minutos ou horas no ar.
+4. A regra 15 não muda: antes do "grave" e antes do "commit", o agente mostra ao autor o que vai ser gravado e espera a confirmação.
+
 # IMPORTANT: Unbreakable Guidelines
 
 > Read this first. These are the author's unbreakable guidelines.
@@ -86,8 +116,9 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
    3. The translations, with the market's standard names:
       1. `README.<language>.md` and `README.<language>.txt`;
       2. the language is the BCP 47 code, without the region: `README.pt.md` and `README.pt.txt`, in Brazilian Portuguese, in the four repositories;
-      3. in the two websites, one translation for each language of the countries where Amazon sells books published with KDP: Kindle eBooks, paperbacks or hardcovers (17 marketplaces, 11 languages);
-      4. every readme has, below the title and at the end, the links to the same readme in the other languages.
+      3. in senajg.com, one translation for each language of the countries where Amazon sells books published with KDP: Kindle eBooks, paperbacks or hardcovers (17 marketplaces, 12 languages); in senajg.com.br, only Portuguese, the main and canonical text, also with the Portuguese name (`LEIAME.md`, `LEIAME.txt` and `leiame.html`, the canonical page), and English as a spare (the author's decision, 2026-11-28);
+      4. every readme has, below the title and at the end, the links to the same readme in the other languages;
+      5. one translation per language, not per country: the Spanish serves Spain, Mexico, Argentina, the other Spanish-speaking countries and the Latinos in the United States; the Brazilian Portuguese serves Portugal and the other Portuguese-speaking countries; the Italian also serves Switzerland. Ireland has its own translation, in Irish, because Irish is not English (the author's decision, 2026-11-28). If a version for one country is ever needed, it can be made (the author's decision, 2026-11-27).
    4. In the two websites and in the Lab, the pages:
       1. `readme.html`, and one `readme.<language>.html` for each translation;
       2. they are the canonical text for publication;
@@ -99,6 +130,12 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
    2. The `.txt` is always extracted from the `.md`, without the formatting.
    3. The `.html` of the readme is always made from the `.md`.
    4. The program that does both is `tools/gen_leia_me.py`, in the private repository.
+   5. One language per file, as Google asks; several languages in one file only in rare cases (the author's decision, 2026-11-28).
+   6. The readme, these guidelines and the profile always have the three versions, with the same name (the author's decision, 2026-11-28):
+      1. the `.md`, the main version, where the text is built;
+      2. the `.html`, equivalent and formatted, with the canonical, which goes into the sitemap;
+      3. the `.txt`, equivalent, simple and direct.
+   7. The names and the upper and lower case follow the market standard.
 5. **The copies:**
    1. They are always kept up to date.
    2. Where a copy is already identical, nothing is written and nothing changes.
@@ -145,6 +182,15 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
    1. `ABOUT.md`, `SOBRE.md` and `CHI-SONO.md`, in the root of the private repository;
    2. the end of `docs/tech-stack.md` and of `docs/domains.md`, in the private repository;
    3. the pages "Sobre o autor", "About the author" and "Chi è l'autore", once they are published.
+5. **Update of 2026-11-27 (the author's decision):** the visionary text can also be in every repository: in the readme, in these guidelines, in the profile and in the AI agent files.
+   1. It comes at level 3, below the author's professional description:
+      1. level 1: the IT titles, in English (the header);
+      2. level 2: developer of the world's first 3D CASE tool;
+      3. level 3: the visionary.
+   2. All of it is real and can be proven, and none of it compromises the author's security.
+   3. What concerns the author's security never goes into any repository.
+   4. The visionary text goes in full, without a summary, right below the header: in every readme, in these guidelines, in the profile and in the AI agent files (the author's decision, 2026-11-28).
+   5. On the About pages, it comes with golden, stellar and cosmic highlights, in gradients of deep blue, navy blue and sky blue, and with neon (the author's directive, 2026-11-28).
 
 ## 9. How AI agents treat the author's rules
 
@@ -237,8 +283,9 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
    3. As traduções, com os nomes do padrão de mercado:
       1. `README.<língua>.md` e `README.<língua>.txt`;
       2. a língua é o código BCP 47, sem a região: `README.pt.md` e `README.pt.txt`, em português do Brasil, nos quatro repositórios;
-      3. nos dois sites, uma tradução para cada língua dos países em que a Amazon vende os livros publicados pelo KDP: eBooks Kindle, livros de capa comum (paperback) ou de capa dura (17 lojas, 11 línguas);
-      4. todo leia-me tem, logo abaixo do título e no fim, os links para o mesmo leia-me nas outras línguas.
+      3. no senajg.com, uma tradução para cada língua dos países em que a Amazon vende os livros publicados pelo KDP: eBooks Kindle, livros de capa comum (paperback) ou de capa dura (17 lojas, 12 línguas); no senajg.com.br, só o português, o texto principal e canônico, também com o nome em português (`LEIAME.md`, `LEIAME.txt` e `leiame.html`, a página canônica), e o inglês como reserva (decisão do autor, 28/11/2026);
+      4. todo leia-me tem, logo abaixo do título e no fim, os links para o mesmo leia-me nas outras línguas;
+      5. uma tradução por língua, e não por país: o espanhol atende a Espanha, o México, a Argentina, os outros países de língua espanhola e os latinos dos Estados Unidos; o português do Brasil atende Portugal e os outros países de língua portuguesa; o italiano atende também a Suíça. A Irlanda tem a sua tradução, em irlandês, porque o irlandês não é o inglês (decisão do autor, 28/11/2026). Se um dia for preciso uma versão para um país, ela pode ser feita (decisão do autor, 27/11/2026).
    4. Nos dois sites e no laboratório, as páginas:
       1. `readme.html` e um `readme.<língua>.html` para cada tradução;
       2. são o texto canônico de publicação;
@@ -250,6 +297,12 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
    2. O `.txt` é sempre extraído do `.md`, sem a formatação.
    3. O `.html` do leia-me é sempre feito a partir do `.md`.
    4. O programa que faz os dois é o `tools/gen_leia_me.py`, do privado.
+   5. Uma língua por arquivo, como o Google pede; várias línguas num arquivo só em casos raros (decisão do autor, 28/11/2026).
+   6. O leia-me, estas diretrizes e o profile têm sempre as três versões, com o mesmo nome (decisão do autor, 28/11/2026):
+      1. o `.md`, a versão principal, onde o texto é construído;
+      2. o `.html`, equivalente e formatado, com o canônico, que vai para o sitemap;
+      3. o `.txt`, equivalente, simples e direto.
+   7. Os nomes e as letras maiúsculas e minúsculas seguem o padrão de mercado.
 5. **As cópias:**
    1. Ficam sempre atualizadas.
    2. Onde a cópia já está igual, nada é gravado e nada muda.
@@ -296,6 +349,15 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
    1. o `ABOUT.md`, o `SOBRE.md` e o `CHI-SONO.md`, na raiz do privado;
    2. o fim do `docs/tech-stack.md` e do `docs/domains.md`, no privado;
    3. as páginas "Sobre o autor", "About the author" e "Chi è l'autore", quando forem publicadas.
+5. **Atualização de 27/11/2026 (decisão do autor):** o texto do visionário pode estar também em todos os repositórios: no leia-me, nestas diretrizes, no profile e nos arquivos dos agentes de IA.
+   1. Ele vem no nível 3, abaixo da descrição profissional do autor:
+      1. nível 1: os títulos de TI, em inglês (o cabeçalho);
+      2. nível 2: desenvolvedor da primeira ferramenta CASE 3D do mundo;
+      3. nível 3: o visionário.
+   2. Tudo isso é real e comprovável, e nada disso compromete a segurança do autor.
+   3. O que diz respeito à segurança do autor nunca entra em nenhum repositório.
+   4. O texto do visionário vai inteiro, sem resumo, logo abaixo do cabeçalho: em todo leia-me, nestas diretrizes, no profile e nos arquivos dos agentes de IA (decisão do autor, 28/11/2026).
+   5. Nas páginas Sobre, ele vem com destaques dourados, estelares e cósmicos, em degradê de azul profundo, azul-marinho e azul-celeste, e com neon (diretriz do autor, 28/11/2026).
 
 ## 9. Como os agentes de IA tratam as regras do autor
 

@@ -9,6 +9,8 @@ Desenvolvedor da primeira ferramenta CASE 3D do mundo
 Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 ```
 
+Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cientista da Computação por formação, além de escritor em temas de Ciência, Filosofia e Artes, tendo sido um autor visionário, descrevendo com décadas de antecedência muita coisa que veio a ser descoberta, inventada ou conjecturada só depois.
+
 # Importante: Diretrizes inquebráveis
 
 > Leia isto primeiro. São as diretrizes inquebráveis do autor.
@@ -86,8 +88,9 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
    3. As traduções, com os nomes do padrão de mercado:
       1. `README.<língua>.md` e `README.<língua>.txt`;
       2. a língua é o código BCP 47, sem a região: `README.pt.md` e `README.pt.txt`, em português do Brasil, nos quatro repositórios;
-      3. nos dois sites, uma tradução para cada língua dos países em que a Amazon vende os livros publicados pelo KDP: eBooks Kindle, livros de capa comum (paperback) ou de capa dura (17 lojas, 11 línguas);
-      4. todo leia-me tem, logo abaixo do título e no fim, os links para o mesmo leia-me nas outras línguas.
+      3. no senajg.com, uma tradução para cada língua dos países em que a Amazon vende os livros publicados pelo KDP: eBooks Kindle, livros de capa comum (paperback) ou de capa dura (17 lojas, 12 línguas); no senajg.com.br, só o português, o texto principal e canônico, também com o nome em português (`LEIAME.md`, `LEIAME.txt` e `leiame.html`, a página canônica), e o inglês como reserva (decisão do autor, 28/11/2026);
+      4. todo leia-me tem, logo abaixo do título e no fim, os links para o mesmo leia-me nas outras línguas;
+      5. uma tradução por língua, e não por país: o espanhol atende a Espanha, o México, a Argentina, os outros países de língua espanhola e os latinos dos Estados Unidos; o português do Brasil atende Portugal e os outros países de língua portuguesa; o italiano atende também a Suíça. A Irlanda tem a sua tradução, em irlandês, porque o irlandês não é o inglês (decisão do autor, 28/11/2026). Se um dia for preciso uma versão para um país, ela pode ser feita (decisão do autor, 27/11/2026).
    4. Nos dois sites e no laboratório, as páginas:
       1. `readme.html` e um `readme.<língua>.html` para cada tradução;
       2. são o texto canônico de publicação;
@@ -99,6 +102,12 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
    2. O `.txt` é sempre extraído do `.md`, sem a formatação.
    3. O `.html` do leia-me é sempre feito a partir do `.md`.
    4. O programa que faz os dois é o `tools/gen_leia_me.py`, do privado.
+   5. Uma língua por arquivo, como o Google pede; várias línguas num arquivo só em casos raros (decisão do autor, 28/11/2026).
+   6. O leia-me, estas diretrizes e o profile têm sempre as três versões, com o mesmo nome (decisão do autor, 28/11/2026):
+      1. o `.md`, a versão principal, onde o texto é construído;
+      2. o `.html`, equivalente e formatado, com o canônico, que vai para o sitemap;
+      3. o `.txt`, equivalente, simples e direto.
+   7. Os nomes e as letras maiúsculas e minúsculas seguem o padrão de mercado.
 5. **As cópias:**
    1. Ficam sempre atualizadas.
    2. Onde a cópia já está igual, nada é gravado e nada muda.
@@ -145,6 +154,15 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
    1. o `ABOUT.md`, o `SOBRE.md` e o `CHI-SONO.md`, na raiz do privado;
    2. o fim do `docs/tech-stack.md` e do `docs/domains.md`, no privado;
    3. as páginas "Sobre o autor", "About the author" e "Chi è l'autore", quando forem publicadas.
+5. **Atualização de 27/11/2026 (decisão do autor):** o texto do visionário pode estar também em todos os repositórios: no leia-me, nestas diretrizes, no profile e nos arquivos dos agentes de IA.
+   1. Ele vem no nível 3, abaixo da descrição profissional do autor:
+      1. nível 1: os títulos de TI, em inglês (o cabeçalho);
+      2. nível 2: desenvolvedor da primeira ferramenta CASE 3D do mundo;
+      3. nível 3: o visionário.
+   2. Tudo isso é real e comprovável, e nada disso compromete a segurança do autor.
+   3. O que diz respeito à segurança do autor nunca entra em nenhum repositório.
+   4. O texto do visionário vai inteiro, sem resumo, logo abaixo do cabeçalho: em todo leia-me, nestas diretrizes, no profile e nos arquivos dos agentes de IA (decisão do autor, 28/11/2026).
+   5. Nas páginas Sobre, ele vem com destaques dourados, estelares e cósmicos, em degradê de azul profundo, azul-marinho e azul-celeste, e com neon (diretriz do autor, 28/11/2026).
 
 ## 9. Como os agentes de IA tratam as regras do autor
 

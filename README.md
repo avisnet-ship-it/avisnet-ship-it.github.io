@@ -9,11 +9,13 @@ Desenvolvedor da primeira ferramenta CASE 3D do mundo
 Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 ```
 
+Sena JG is a professional, practicing Information Technology Analyst and a Computer Scientist by training, as well as a writer on Science, Philosophy and the Arts, and a visionary author who described, decades in advance, much that was only later discovered, invented or conjectured.
+
 > **Read this first: [`IMPORTANT.md`](IMPORTANT.md).** These are the author's unbreakable guidelines. In Portuguese: [`IMPORTANTE.md`](IMPORTANTE.md).
 
 # Sena JG — the author's website (senajg.com.br)
 
-**English** · [Português](README.pt.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [日本語](README.ja.md) · [Polski](README.pl.md) · [Svenska](README.sv.md)
+**English** · [Português](README.pt.md)
 
 1. The pages of the website of the author Sena JG, published at <https://senajg.com.br/>.
 2. Since v4.0.0, the English pages live on the international domain, <https://senajg.com/>.
@@ -73,20 +75,12 @@ The four repositories, in the official order:
 
 1. **The guidelines:** `IMPORTANT.md` and `IMPORTANT.txt`, in English; `IMPORTANTE.md` and `IMPORTANTE.txt`, in Portuguese.
 2. **This readme:**
-   1. `README.md`: in English, the canonical text for writing; every change starts here.
+   1. `README.md`: in English, a spare copy; the main text of this repository is the Portuguese one (the author's decision, 2026-11-28).
    2. `README.txt`: extracted from `README.md`.
-   3. `readme.html`: the canonical page for publication, listed in `sitemap.xml`.
-   4. The translations, one for each language of the countries where Amazon sells books published with KDP: Kindle eBooks, paperbacks or hardcovers (17 marketplaces). Each one has its `.md`, its `.txt` and its `.html`:
-      1. Portuguese: [`README.pt.md`](README.pt.md), [`README.pt.txt`](README.pt.txt) and [`readme.pt.html`](readme.pt.html);
-      2. Italian: [`README.it.md`](README.it.md), [`README.it.txt`](README.it.txt) and [`readme.it.html`](readme.it.html);
-      3. German: [`README.de.md`](README.de.md), [`README.de.txt`](README.de.txt) and [`readme.de.html`](readme.de.html);
-      4. French: [`README.fr.md`](README.fr.md), [`README.fr.txt`](README.fr.txt) and [`readme.fr.html`](readme.fr.html);
-      5. Spanish: [`README.es.md`](README.es.md), [`README.es.txt`](README.es.txt) and [`readme.es.html`](readme.es.html);
-      6. Hindi: [`README.hi.md`](README.hi.md), [`README.hi.txt`](README.hi.txt) and [`readme.hi.html`](readme.hi.html);
-      7. Dutch: [`README.nl.md`](README.nl.md), [`README.nl.txt`](README.nl.txt) and [`readme.nl.html`](readme.nl.html);
-      8. Japanese: [`README.ja.md`](README.ja.md), [`README.ja.txt`](README.ja.txt) and [`readme.ja.html`](readme.ja.html);
-      9. Polish: [`README.pl.md`](README.pl.md), [`README.pl.txt`](README.pl.txt) and [`readme.pl.html`](readme.pl.html);
-      10. Swedish: [`README.sv.md`](README.sv.md), [`README.sv.txt`](README.sv.txt) and [`readme.sv.html`](readme.sv.html).
+   3. `readme.html`: the page in English, listed in `sitemap.xml`.
+   4. The text in Portuguese, the main one:
+      1. [`README.pt.md`](README.pt.md), [`README.pt.txt`](README.pt.txt) and [`readme.pt.html`](readme.pt.html);
+      2. the same text with the Portuguese name for "read me": [`LEIAME.md`](LEIAME.md), [`LEIAME.txt`](LEIAME.txt) and [`leiame.html`](leiame.html), the canonical page in Portuguese, listed in `sitemap.xml`.
    5. The names follow the market standard: `README.<language>.md`, with the BCP 47 language code, without the region.
    6. Every file is in UTF-8, in every language.
 3. **The AI agent files,** with the instructions for the agents, all with the same text, pointing to the private repository: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` and `.github/copilot-instructions.md`.
@@ -106,4 +100,4 @@ The four repositories, in the official order:
     4. the background of the Reality: `fundo-bolhas.js` (the bubble-universe images taking turns, `universo-bolha-1.webp` to `universo-bolha-4.webp`) and `cubos-metal.webp` (the metal cubes).
 14. `sitemap-antigos.xml`: the temporary sitemap of the 17 old addresses (rev.60), sent only in Search Console. It goes away by 2026-12-10.
 
-**English** · [Português](README.pt.md) · [Italiano](README.it.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [हिन्दी](README.hi.md) · [Nederlands](README.nl.md) · [日本語](README.ja.md) · [Polski](README.pl.md) · [Svenska](README.sv.md)
+**English** · [Português](README.pt.md)

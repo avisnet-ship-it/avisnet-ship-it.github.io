@@ -7,12 +7,14 @@ Desenvolvedor da primeira ferramenta CASE 3D do mundo
 
 Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 
+Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cientista da Computação por formação, além de escritor em temas de Ciência, Filosofia e Artes, tendo sido um autor visionário, descrevendo com décadas de antecedência muita coisa que veio a ser descoberta, inventada ou conjecturada só depois.
+
 Leia isto primeiro: IMPORTANTE.md. São as diretrizes inquebráveis do autor. Em inglês: IMPORTANT.md.
 
 Sena JG — site do autor (senajg.com.br)
 =======================================
 
-English (README.md) · Português · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands (README.nl.md) · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md)
+English (README.md) · Português
 
 1. As páginas do site do autor Sena JG, publicadas em <https://senajg.com.br/>.
 2. Desde a v4.0.0, as páginas em inglês estão no domínio internacional, <https://senajg.com/>.
@@ -75,20 +77,12 @@ Arquivos
 
 1. As diretrizes: IMPORTANT.md e IMPORTANT.txt, em inglês; IMPORTANTE.md e IMPORTANTE.txt, em português.
 2. Este leia-me:
-   1. README.md: em inglês, o texto canônico de redação; toda mudança começa nele.
+   1. README.md: em inglês, uma cópia reserva; o texto principal deste repositório é o em português (decisão do autor, 28/11/2026).
    2. README.txt: extraído do README.md.
-   3. readme.html: a página canônica de publicação, que está no sitemap.xml.
-   4. As traduções, uma para cada língua dos países em que a Amazon vende os livros publicados pelo KDP: eBooks Kindle, livros de capa comum (paperback) ou de capa dura (17 lojas). Cada uma tem o seu .md, o seu .txt e o seu .html:
-      1. português: README.pt.md, README.pt.txt e readme.pt.html;
-      2. italiano: README.it.md, README.it.txt e readme.it.html;
-      3. alemão: README.de.md, README.de.txt e readme.de.html;
-      4. francês: README.fr.md, README.fr.txt e readme.fr.html;
-      5. espanhol: README.es.md, README.es.txt e readme.es.html;
-      6. híndi: README.hi.md, README.hi.txt e readme.hi.html;
-      7. neerlandês: README.nl.md, README.nl.txt e readme.nl.html;
-      8. japonês: README.ja.md, README.ja.txt e readme.ja.html;
-      9. polonês: README.pl.md, README.pl.txt e readme.pl.html;
-      10. sueco: README.sv.md, README.sv.txt e readme.sv.html.
+   3. readme.html: a página em inglês, que está no sitemap.xml.
+   4. O texto em português, o principal:
+      1. README.pt.md, README.pt.txt e readme.pt.html;
+      2. o mesmo texto com o nome em português: LEIAME.md, LEIAME.txt e leiame.html, a página canônica em português, que está no sitemap.xml.
    5. Os nomes seguem o padrão de mercado: README.<língua>.md, com o código BCP 47 da língua, sem a região.
    6. Todos os arquivos ficam em UTF-8, em todas as línguas.
 3. Os arquivos dos agentes de IA, com as instruções para os agentes, todos com o mesmo texto, que levam ao repositório privado: AGENTS.md, CLAUDE.md, GEMINI.md e .github/copilot-instructions.md.
@@ -108,4 +102,4 @@ Arquivos
     4. o fundo da Realidade: fundo-bolhas.js (as imagens de universos-bolha se revezando, universo-bolha-1.webp a universo-bolha-4.webp) e cubos-metal.webp (os cubos de metal).
 14. sitemap-antigos.xml: o sitemap temporário dos 17 endereços antigos (rev.60), enviado só no Search Console. Sai até 10/12/2026.
 
-English (README.md) · Português · Italiano (README.it.md) · Deutsch (README.de.md) · Français (README.fr.md) · Español (README.es.md) · हिन्दी (README.hi.md) · Nederlands (README.nl.md) · 日本語 (README.ja.md) · Polski (README.pl.md) · Svenska (README.sv.md)
+English (README.md) · Português
