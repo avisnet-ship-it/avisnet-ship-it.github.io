@@ -34,7 +34,7 @@ Order | Name | Website | Official name on GitHub | What it is
 Version
 -------
 
-1. Current version: v4.3.1 (SenaJG-rev.81), of 2026-11-26.
+1. Current version: v4.4.0 (SenaJG-rev.85), of 2026-12-02.
 2. Each version has a Release page in this repository, with a summary of what changed: <https://github.com/avisnet-ship-it/avisnet-ship-it.github.io/releases>.
 3. The version process (tags, branches and Releases) is in VERSIONING.md, in the project's private repository, avisnet-ship-it/privado.
 4. The AI agent files here remind the agents to read it before acting.
