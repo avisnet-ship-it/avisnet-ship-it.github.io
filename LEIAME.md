@@ -81,21 +81,22 @@ Os quatro repositórios, na ordem oficial:
    4. O espelho em inglês: [`README.md`](/README.md), [`README.txt`](/README.txt) e [`README.html`](/README.html), também no `sitemap.xml`. O site internacional do autor, em inglês, é o senajg.com.
    5. Os nomes seguem o padrão de mercado: `README` em maiúsculas, com a extensão de cada formato; em português, `LEIAME`, o nome que o GitHub usa em português.
    6. Todos os arquivos ficam em UTF-8, em todas as línguas.
-3. **Os arquivos dos agentes de IA,** com as instruções para os agentes, todos com o mesmo texto, que levam ao repositório privado: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` e `.github/copilot-instructions.md`.
-4. `CNAME`: o domínio próprio (`senajg.com.br`).
-5. `.nojekyll`: publica os arquivos como estão (necessário para pastas com ponto no nome).
-6. `.gitattributes`: as regras do Git para os arquivos (fim de linha e imagens como binário).
-7. `robots.txt`: o único que os buscadores leem no domínio; aponta o sitemap.
-8. `sitemap.xml`: o mapa com as páginas em português (as em inglês estão no sitemap do senajg.com) e, desde a rev.82, as páginas do leia-me.
-9. `google484cfeadc0c124ef.html`: a verificação do Google Search Console.
-10. `404.html`: a página de erro, com um botão para a página inicial.
-11. `favicon.ico`: o ícone da aba do navegador (mandala azul, 16, 32 e 48 px).
-12. `apple-touch-icon.png`: o ícone de 180×180 para quem salva o site na tela inicial do iPhone ou do iPad.
-13. `assets/`: as capas dos cartões e os ícones das páginas principais, e também:
+3. **Os arquivos dos agentes de IA,** com as instruções para os agentes, que levam ao repositório privado, cada um com o seu `.txt` e o seu `.html`: o `AGENTS.md`, o principal, e as cópias iguais dele, `CLAUDE.md`, `GEMINI.md` e `.github/copilot-instructions.md`; a continuação, `AGENTS.continuation.md`; e os espelhos em português, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` e `AGENTS-PORTUGUESE.continuation.md`.
+4. **O perfil do autor, em português:** `PORTFÓLIO-(PROFILE).md`, `PORTFÓLIO-(PROFILE).txt` e `PORTFÓLIO-(PROFILE).html`; em inglês e nas outras línguas, ele fica no senajg.com (`PROFILE.html`).
+5. `CNAME`: o domínio próprio (`senajg.com.br`).
+6. `.nojekyll`: publica os arquivos como estão (necessário para pastas com ponto no nome).
+7. `.gitattributes`: as regras do Git para os arquivos (fim de linha e imagens como binário).
+8. `robots.txt`: o único que os buscadores leem no domínio; aponta o sitemap.
+9. `sitemap.xml`: o mapa com as páginas em português (as em inglês estão no sitemap do senajg.com) e, desde a rev.82, as páginas do leia-me.
+10. `google484cfeadc0c124ef.html`: a verificação do Google Search Console.
+11. `404.html`: a página de erro, com um botão para a página inicial.
+12. `favicon.ico`: o ícone da aba do navegador (mandala azul, 16, 32 e 48 px).
+13. `apple-touch-icon.png`: o ícone de 180×180 para quem salva o site na tela inicial do iPhone ou do iPad.
+14. `assets/`: as capas dos cartões e os ícones das páginas principais, e também:
     1. `aco-escovado.js`: os botões de metal que giram;
     2. `seta-voltar.js`: a seta do botão Voltar, que gira;
     3. as fotos do espelho da cidade dos botões do Kindle: `mirror-city.webp` e `mirror-eagle.webp`;
     4. o fundo da Realidade: `fundo-bolhas.js` (as imagens de universos-bolha se revezando, `universo-bolha-1.webp` a `universo-bolha-4.webp`) e `cubos-metal.webp` (os cubos de metal).
-14. `sitemap-antigos.xml`: o sitemap temporário dos 17 endereços antigos (rev.60), enviado só no Search Console. Sai até 10/12/2026.
+15. `sitemap-antigos.xml`: o sitemap temporário dos 17 endereços antigos (rev.60), enviado só no Search Console. Sai até 10/12/2026.
 
 [English](/README.md) · **Português**
