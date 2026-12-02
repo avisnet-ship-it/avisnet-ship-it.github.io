@@ -237,6 +237,24 @@
     .idiomas a, .idiomas a[aria-current="page"] { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-weight: 600; line-height: 1.2; }
     @media (min-width: 421px) { .idiomas a { padding: 0.35rem 0.7rem; } }
   </style>
+  <!-- autor:inicio --><style>
+    .autor-foto { margin: 2.2rem auto 1rem; text-align: center; }
+    .autor-foto a { display: inline-block; border-radius: 18px; text-decoration: none; }
+    .autor-foto img { display: block; width: min(80vw, 300px); height: auto; margin: 0 auto; }
+    .autor-foto.quadrado img, .autor-foto.esposa img { border-radius: 16px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18), 0 0 26px rgba(120, 160, 255, 0.45), 0 0 60px rgba(241, 192, 59, 0.18); }
+    .autor-foto.esposa img { width: min(80vw, 340px); }
+    .autor-foto.redondo img { filter: drop-shadow(0 0 18px rgba(120, 160, 255, 0.45)); }
+    .autor-foto a:hover img, .autor-foto a:focus-visible img { transform: scale(1.02); transition: transform 0.4s ease; }
+    .autor-foto a:focus-visible { outline: 3px solid #f1c03b; outline-offset: 4px; }
+    .autor-foto figcaption { display: inline-block; margin-top: 0.8rem; padding: 0.3rem 0.85rem; border-radius: 999px; background: rgba(6, 8, 22, 0.72); color: #eef1f8; font-size: 0.95rem; }
+    .autor-foto figcaption a { color: #f1c03b; text-decoration: underline; text-underline-offset: 3px; }
+    .jgs-video { position: relative; overflow: hidden; border-radius: 14px; aspect-ratio: 1280 / 694; background: radial-gradient(ellipse at 50% 40%, #16202c, #07090d 75%); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 0 22px rgba(120, 160, 255, 0.25); }
+    .jgs-video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.2s ease; }
+    .jgs-video.pronto video { opacity: 1; }
+    .jgs-video.cheio { width: 100%; max-width: 980px; margin: 1.6rem auto 0.4rem; }
+    .jgs-video.mini { width: 100%; max-width: 268px; margin: 0.8rem auto 0; }
+    @media (prefers-reduced-motion: reduce) { .jgs-video video { transition: none; } }
+  </style><!-- autor:fim -->
 </head>
 <body>
 
@@ -297,6 +315,7 @@
         <p class="lead">Um livro sobre o sentido da vida.</p>
         <div class="filete" aria-hidden="true">❦</div>
         <p class="aviso">Ao contrário da maioria dos livros, este oferece acesso direto ao autor. Suas dúvidas importam. Fale diretamente com o autor — e-mail de contato na primeira página desta obra.</p>
+        <!-- autor:inicio --><figure class="autor-foto esposa"><a href="https://www.amazon.com.br/stores/Sena-JG/author/B0GCL39X52" title="Ver o perfil do autor na Amazon"><img src="/assets/autor/sena-jg-e-esposa-960.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="Foto de Sena JG com a esposa, os dois sorrindo, lado a lado"></a><figcaption>Sena JG e a esposa · <a href="https://www.amazon.com.br/stores/Sena-JG/author/B0GCL39X52">Ver o perfil do autor na Amazon</a></figcaption></figure><!-- autor:fim -->
         <ul class="marcadores">
           <li>Capítulos curtos, leitura fluida, profunda, útil, elevada e acolhedora.</li>
           <li>Uma obra altamente madura, que convida à reflexão sem pesar e à transformação sem ruptura.</li>
