@@ -29,11 +29,20 @@
     th, td { padding: 0.45rem 0.7rem; border: 1px solid rgba(196, 203, 224, 0.35); text-align: left; vertical-align: top; overflow-wrap: normal; }
     td:last-child { min-width: 12rem; }
     th { background: rgba(255, 255, 255, 0.06); }
+    /* desde a v4.5.1 (pedidos do autor de 02/12/2026): o e-mail do cabeçalho como link, num azul um pouco mais claro que o texto do
+       quadro, e mais claro ainda com o mouse em cima, sem negrito; e o botão de voltar, no alto e no fim da página */
+    pre a.email { color: #dfe5f5; text-decoration: underline; text-underline-offset: 3px; }
+    pre a.email:hover { color: #ffffff; }
+    .voltar { margin: 0 0 1.4rem; }
+    .voltar.fim { margin: 2.4rem 0 0; }
+    .voltar a { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.35rem 0.95rem; border: 1px solid rgba(241, 192, 59, 0.6); border-radius: 999px; color: var(--ouro); font-size: 0.95rem; text-decoration: none; }
+    .voltar a:hover { background: rgba(241, 192, 59, 0.12); }
   </style>
 </head>
 <body>
 <main>
-<pre><code class="language-text">Developed-by: Sena JG &lt;senajg@senajg.com&gt;
+<nav class="voltar"><a href="/">← Back</a></nav>
+<pre><code class="language-text">Developed-by: Sena JG, e-mail: <a class="email" href="mailto:Sena%20JG%20%3Csenajg@senajg.com%3E">senajg@senajg.com</a>
 
 (Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
 Developer of the world's first 3D CASE tool
@@ -223,6 +232,8 @@ Co-developed-by: Anthropic Claude Opus 5.5 &lt;noreply@anthropic.com&gt;
 <li>Every AI agent file has its mirror in Portuguese, with the exact translation, and its <code>.html</code> and <code>.txt</code>.</li>
 </ol>
 <p>@./AGENTS.continuation.md</p>
+<nav class="voltar fim"><a href="/">← Back</a></nav>
 </main>
+<script>document.querySelectorAll('.voltar a').forEach(function (a) { a.addEventListener('click', function (e) { try { if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) { e.preventDefault(); history.back(); } } catch (x) {} }); });</script>
 </body>
 </html>
