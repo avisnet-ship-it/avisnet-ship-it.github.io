@@ -5,6 +5,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Página não encontrada — Sena JG</title>
   <meta name="robots" content="noindex">
+  <script>
+    // Os endereços antigos continuam abrindo: cada um leva ao novo. O GitHub Pages diferencia as maiúsculas das
+    // minúsculas e não tem redirecionamento no servidor (rev.83). Cada par: o endereço antigo e o novo.
+    var ANTIGOS = [
+      ["/readme.html", "/README.html"],
+      ["/leiame.html", "/LEIAME.html"],
+      ["/readme.pt.html", "/LEIAME.html"],
+      ["/readme.it.html", "https://senajg.com/docs/it/LEGGIMI.html"],
+      ["/readme.de.html", "https://senajg.com/docs/de/LIESMICH.html"],
+      ["/readme.fr.html", "https://senajg.com/docs/fr/LISEZMOI.html"],
+      ["/readme.es.html", "https://senajg.com/docs/es/LEEME.html"],
+      ["/readme.hi.html", "https://senajg.com/docs/hi/README-HINDI.html"],
+      ["/readme.nl.html", "https://senajg.com/docs/nl/LEESMIJ.html"],
+      ["/readme.ja.html", "https://senajg.com/docs/ja/%E3%81%8A%E8%AA%AD%E3%81%BF%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84.html"],
+      ["/readme.pl.html", "https://senajg.com/docs/pl/CZYTAJTO.html"],
+      ["/readme.sv.html", "https://senajg.com/docs/sv/README-SWEDISH.html"],
+      ["/README.pt.md", "/LEIAME.md"],
+      ["/README.pt.txt", "/LEIAME.txt"],
+      ["/README.it.md", "https://senajg.com/docs/it/LEGGIMI.md"],
+      ["/README.it.txt", "https://senajg.com/docs/it/LEGGIMI.txt"],
+      ["/README.de.md", "https://senajg.com/docs/de/LIESMICH.md"],
+      ["/README.de.txt", "https://senajg.com/docs/de/LIESMICH.txt"],
+      ["/README.fr.md", "https://senajg.com/docs/fr/LISEZMOI.md"],
+      ["/README.fr.txt", "https://senajg.com/docs/fr/LISEZMOI.txt"],
+      ["/README.es.md", "https://senajg.com/docs/es/LEEME.md"],
+      ["/README.es.txt", "https://senajg.com/docs/es/LEEME.txt"],
+      ["/README.hi.md", "https://senajg.com/docs/hi/README-HINDI.md"],
+      ["/README.hi.txt", "https://senajg.com/docs/hi/README-HINDI.txt"],
+      ["/README.nl.md", "https://senajg.com/docs/nl/LEESMIJ.md"],
+      ["/README.nl.txt", "https://senajg.com/docs/nl/LEESMIJ.txt"],
+      ["/README.ja.md", "https://senajg.com/docs/ja/%E3%81%8A%E8%AA%AD%E3%81%BF%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84.md"],
+      ["/README.ja.txt", "https://senajg.com/docs/ja/%E3%81%8A%E8%AA%AD%E3%81%BF%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84.txt"],
+      ["/README.pl.md", "https://senajg.com/docs/pl/CZYTAJTO.md"],
+      ["/README.pl.txt", "https://senajg.com/docs/pl/CZYTAJTO.txt"],
+      ["/README.sv.md", "https://senajg.com/docs/sv/README-SWEDISH.md"],
+      ["/README.sv.txt", "https://senajg.com/docs/sv/README-SWEDISH.txt"]
+    ];
+    for (var i = 0; i < ANTIGOS.length; i++) {
+      if (location.pathname === ANTIGOS[i][0]) { location.replace(ANTIGOS[i][1] + location.search + location.hash); break; }
+    }
+  </script>
   <meta name="theme-color" content="#06061a">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/assets/icone-48.png" sizes="48x48" type="image/png">
