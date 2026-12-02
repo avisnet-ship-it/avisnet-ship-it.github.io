@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>IMPORTANT: Unbreakable Guidelines</title>
-  <meta name="description" content="&gt; Read this first. These are the author&#x27;s unbreakable guidelines.">
+  <meta name="description" content="Read this first. These are the author&#x27;s unbreakable guidelines.">
   <link rel="canonical" href="https://senajg.com.br/IMPORTANT.html">
   <link rel="alternate" hreflang="pt-BR" href="https://senajg.com.br/IMPORTANTE.html">
   <link rel="alternate" hreflang="en" href="https://senajg.com.br/IMPORTANT.html">
@@ -170,6 +170,7 @@ Co-developed-by: Anthropic Claude Opus 5.5 &lt;noreply@anthropic.com&gt;
 <li><code>CLAUDE.md</code>: read by Claude Code;</li>
 <li><code>GEMINI.md</code>: read by Gemini CLI;</li>
 <li><code>.github/copilot-instructions.md</code>: read by GitHub Copilot, in this exact folder, with this exact name and case.</li>
+<li><strong>Update of 2026-12-01 (the author's decision):</strong> each of these files stays under 32 KiB, because Codex reads at most 32 KiB of the instruction files and cuts the rest without any warning. What does not fit goes, in order of importance and word for word, to <code>AGENTS.continuation.md</code>, at the root of the repository, which the four files reference; Claude Code and Gemini CLI load it through the import <code>@./AGENTS.continuation.md</code>, on their last line. Each file has its mirror in Portuguese, with the exact translation (<code>&lt;NAME&gt;-PORTUGUESE.md</code> and <code>AGENTS-PORTUGUESE.continuation.md</code>), and its <code>.html</code> and <code>.txt</code>.</li>
 </ol>
 </li>
 <li><strong>The readme, the files for people:</strong>

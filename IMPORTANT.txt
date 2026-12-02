@@ -83,6 +83,7 @@ Read this first. These are the author's unbreakable guidelines.
    2. CLAUDE.md: read by Claude Code;
    3. GEMINI.md: read by Gemini CLI;
    4. .github/copilot-instructions.md: read by GitHub Copilot, in this exact folder, with this exact name and case.
+   5. Update of 2026-12-01 (the author's decision): each of these files stays under 32 KiB, because Codex reads at most 32 KiB of the instruction files and cuts the rest without any warning. What does not fit goes, in order of importance and word for word, to AGENTS.continuation.md, at the root of the repository, which the four files reference; Claude Code and Gemini CLI load it through the import @./AGENTS.continuation.md, on their last line. Each file has its mirror in Portuguese, with the exact translation (<NAME>-PORTUGUESE.md and AGENTS-PORTUGUESE.continuation.md), and its .html and .txt.
 3. The readme, the files for people:
    1. README.md: in English.
       1. It is the canonical text for writing: every change starts in it.
