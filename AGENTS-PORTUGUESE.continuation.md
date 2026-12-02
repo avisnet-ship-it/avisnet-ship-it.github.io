@@ -110,6 +110,7 @@ Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cie
       4. estas diretrizes também têm o `.html`, que pode ser indexado; no senajg.com, a principal é a `IMPORTANT.md`, e as traduções são `IMPORTANT-<LÍNGUA>.md`, na raiz;
       5. as marcas hreflang ligam só páginas do mesmo site.
       6. os arquivos dos agentes de IA ficam só em inglês, com o cabeçalho em inglês; cada um tem um espelho em português, com a tradução exata: `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md` e `.github/copilot-instructions-portuguese.md`.
+   9. Atualização de 02/12/2026 (decisão do autor): nenhum endereço publicado some. Quando uma página ou um arquivo publicado muda de nome ou sai, a página 404 do site leva o endereço antigo ao novo, com a busca e o fragmento; o `tools/confere_enderecos.js`, do privado, confere isso a cada mudança.
 5. **As cópias:**
    1. Ficam sempre atualizadas.
    2. Onde a cópia já está igual, nada é gravado e nada muda.

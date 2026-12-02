@@ -108,6 +108,7 @@ Sena JG is a professional, practicing Information Technology Analyst and a Compu
       4. these guidelines also have the `.html`, which can be indexed; on senajg.com, the main one is `IMPORTANT.md`, and the translations are `IMPORTANT-<LANGUAGE>.md`, at the root;
       5. the hreflang tags link only pages of the same website.
       6. the AI agent files are only in English, with the header in English; each one has a mirror in Portuguese, with the exact translation: `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md` and `.github/copilot-instructions-portuguese.md`.
+   9. Update of 2026-12-02 (the author's decision): no published address disappears. When a published page or file changes its name or leaves, the website's 404 page takes the old address to the new one, with the query and the fragment; the private repository's `tools/confere_enderecos.js` checks this at every change.
 5. **The copies:**
    1. They are always kept up to date.
    2. Where a copy is already identical, nothing is written and nothing changes.
