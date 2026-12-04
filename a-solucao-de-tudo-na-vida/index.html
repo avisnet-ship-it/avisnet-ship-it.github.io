@@ -463,6 +463,18 @@
     .idiomas a, .idiomas a[aria-current="page"] { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-weight: 600; line-height: 1.2; }
     @media (min-width: 421px) { .idiomas a { padding: 0.35rem 0.7rem; } }
   </style>
+  <!-- autor:inicio --><style>
+    /* a foto redonda do autor com a moldura dourada da imagem oval desta página (o mesmo brilho e o mesmo anel duplo) */
+    .autor-moldura { position: relative; width: min(300px, 72%); margin: 0.4rem auto 2.4rem; }
+    .autor-moldura a { display: block; border-radius: 50%; text-decoration: none; }
+    .autor-moldura img { display: block; box-sizing: border-box; width: 100%; height: auto; padding: 6%; position: relative; z-index: 1; border-radius: 50%; }
+    .autor-moldura::before, .autor-moldura::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
+    .autor-moldura::before { inset: 1%; box-shadow: 0 26px 50px -18px rgba(15, 42, 107, 0.45), 0 0 70px -6px rgba(246, 215, 122, 0.85); }
+    .autor-moldura::after { inset: -3%; border: 1.5px solid var(--ouro-vivo); box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.55), 0 0 0 7px rgba(184, 134, 11, 0.45); z-index: 2; }
+    .autor-moldura a:hover img, .autor-moldura a:focus-visible img { transform: scale(1.02); transition: transform 0.4s ease; }
+    .autor-moldura a:focus-visible { outline: 3px solid var(--ouro-vivo); outline-offset: 14px; }
+    @media (prefers-reduced-motion: reduce) { .autor-moldura a:hover img, .autor-moldura a:focus-visible img { transform: none; transition: none; } }
+  </style><!-- autor:fim -->
 </head>
 <body>
 
@@ -623,6 +635,7 @@
           <a class="chip" href="https://www.amazon.com.br/dp/B0GLG623FQ">Série na Amazon</a>
           <a class="chip" href="https://www.amazon.com.br/stores/Sena-JG/author/B0GCL39X52">Página do autor na Amazon</a>
         </div>
+        <!-- autor:inicio --><figure class="autor-moldura"><a href="https://www.amazon.com.br/stores/Sena-JG/author/B0GCL39X52" title="Ver o perfil do autor na Amazon"><picture><source type="image/webp" srcset="/assets/autor/sena-jg-redondo-640.webp"><img src="/assets/autor/sena-jg-redondo-640.png" width="640" height="640" loading="lazy" decoding="async" alt="Foto de Sena JG, o autor, num círculo sobre uma nebulosa com estrelas"></picture></a></figure><!-- autor:fim -->
         <div class="texto">
           <p>Por Sena JG (Autor).</p>
           <p><strong>Série Tesouros para uma Vida</strong> reúne obras que convidam o leitor a refletir, amadurecer e reconectar-se com o sentido mais profundo da existência.</p>
