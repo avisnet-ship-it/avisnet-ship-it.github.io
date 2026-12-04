@@ -238,7 +238,7 @@
     @media (min-width: 421px) { .idiomas a { padding: 0.35rem 0.7rem; } }
   </style>
   <!-- autor:inicio --><style>
-    .autor-foto { margin: 2.2rem auto 1rem; text-align: center; }
+    .autor-foto { grid-column: 1 / -1; display: flex; flex-direction: column; align-items: center; margin: 2.2rem auto 1rem; text-align: center; }
     .autor-foto a { display: inline-block; border-radius: 18px; text-decoration: none; }
     .autor-foto img { display: block; width: min(80vw, 300px); height: auto; margin: 0 auto; }
     .autor-foto.quadrado img, .autor-foto.esposa img { border-radius: 16px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18), 0 0 26px rgba(120, 160, 255, 0.45), 0 0 60px rgba(241, 192, 59, 0.18); }
@@ -246,13 +246,16 @@
     .autor-foto.redondo img { filter: drop-shadow(0 0 18px rgba(120, 160, 255, 0.45)); }
     .autor-foto a:hover img, .autor-foto a:focus-visible img { transform: scale(1.02); transition: transform 0.4s ease; }
     .autor-foto a:focus-visible { outline: 3px solid #f1c03b; outline-offset: 4px; }
-    .autor-foto figcaption { display: inline-block; margin-top: 0.8rem; padding: 0.3rem 0.85rem; border-radius: 999px; background: rgba(6, 8, 22, 0.72); color: #eef1f8; font-size: 0.95rem; }
+    .autor-foto figcaption { display: block; max-width: 92vw; box-sizing: border-box; margin-top: 0.8rem; padding: 0.3rem 0.85rem; border-radius: 999px; background: rgba(6, 8, 22, 0.72); color: #eef1f8; font-size: 0.95rem; }
     .autor-foto figcaption a { color: #f1c03b; text-decoration: underline; text-underline-offset: 3px; }
     .jgs-video { position: relative; overflow: hidden; border-radius: 14px; aspect-ratio: 1280 / 694; background: radial-gradient(ellipse at 50% 40%, #16202c, #07090d 75%); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 0 22px rgba(120, 160, 255, 0.25); }
     .jgs-video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.2s ease; }
     .jgs-video.pronto video { opacity: 1; }
-    .jgs-video.cheio { width: 100%; max-width: 980px; margin: 1.6rem auto 0.4rem; }
-    .jgs-video.mini { width: 100%; max-width: 268px; margin: 0.8rem auto 0; }
+    .jgs-link { display: block; grid-column: 1 / -1; border-radius: 14px; text-decoration: none; }
+    .jgs-link.cheio { width: 100%; max-width: 980px; margin: 1.6rem auto 0.4rem; }
+    .jgs-link.mini { width: 100%; max-width: 268px; margin: 1.6rem auto 0; }
+    .jgs-link:hover .jgs-video, .jgs-link:focus-visible .jgs-video { box-shadow: 0 0 0 1px rgba(241, 192, 59, 0.6), 0 0 26px rgba(241, 192, 59, 0.35); }
+    .jgs-link:focus-visible { outline: 3px solid #f1c03b; outline-offset: 4px; }
     @media (prefers-reduced-motion: reduce) { .jgs-video video { transition: none; } }
   </style><!-- autor:fim -->
 </head>

@@ -425,7 +425,7 @@
   </style>
   <script src="/assets/fundo-bolhas.js" data-bolha1="/assets/universo-bolha-1.webp" data-bolha2="/assets/universo-bolha-2.webp" data-bolha3="/assets/universo-bolha-3.webp" data-bolha4="/assets/universo-bolha-4.webp" data-cubos="/assets/cubos-metal.webp" defer></script>
   <!-- autor:inicio --><style>
-    .autor-foto { margin: 2.2rem auto 1rem; text-align: center; }
+    .autor-foto { grid-column: 1 / -1; display: flex; flex-direction: column; align-items: center; margin: 2.2rem auto 1rem; text-align: center; }
     .autor-foto a { display: inline-block; border-radius: 18px; text-decoration: none; }
     .autor-foto img { display: block; width: min(80vw, 300px); height: auto; margin: 0 auto; }
     .autor-foto.quadrado img, .autor-foto.esposa img { border-radius: 16px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18), 0 0 26px rgba(120, 160, 255, 0.45), 0 0 60px rgba(241, 192, 59, 0.18); }
@@ -433,13 +433,16 @@
     .autor-foto.redondo img { filter: drop-shadow(0 0 18px rgba(120, 160, 255, 0.45)); }
     .autor-foto a:hover img, .autor-foto a:focus-visible img { transform: scale(1.02); transition: transform 0.4s ease; }
     .autor-foto a:focus-visible { outline: 3px solid #f1c03b; outline-offset: 4px; }
-    .autor-foto figcaption { display: inline-block; margin-top: 0.8rem; padding: 0.3rem 0.85rem; border-radius: 999px; background: rgba(6, 8, 22, 0.72); color: #eef1f8; font-size: 0.95rem; }
+    .autor-foto figcaption { display: block; max-width: 92vw; box-sizing: border-box; margin-top: 0.8rem; padding: 0.3rem 0.85rem; border-radius: 999px; background: rgba(6, 8, 22, 0.72); color: #eef1f8; font-size: 0.95rem; }
     .autor-foto figcaption a { color: #f1c03b; text-decoration: underline; text-underline-offset: 3px; }
     .jgs-video { position: relative; overflow: hidden; border-radius: 14px; aspect-ratio: 1280 / 694; background: radial-gradient(ellipse at 50% 40%, #16202c, #07090d 75%); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12), 0 0 22px rgba(120, 160, 255, 0.25); }
     .jgs-video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.2s ease; }
     .jgs-video.pronto video { opacity: 1; }
-    .jgs-video.cheio { width: 100%; max-width: 980px; margin: 1.6rem auto 0.4rem; }
-    .jgs-video.mini { width: 100%; max-width: 268px; margin: 0.8rem auto 0; }
+    .jgs-link { display: block; grid-column: 1 / -1; border-radius: 14px; text-decoration: none; }
+    .jgs-link.cheio { width: 100%; max-width: 980px; margin: 1.6rem auto 0.4rem; }
+    .jgs-link.mini { width: 100%; max-width: 268px; margin: 1.6rem auto 0; }
+    .jgs-link:hover .jgs-video, .jgs-link:focus-visible .jgs-video { box-shadow: 0 0 0 1px rgba(241, 192, 59, 0.6), 0 0 26px rgba(241, 192, 59, 0.35); }
+    .jgs-link:focus-visible { outline: 3px solid #f1c03b; outline-offset: 4px; }
     @media (prefers-reduced-motion: reduce) { .jgs-video video { transition: none; } }
   </style><!-- autor:fim -->
   <style>
@@ -512,7 +515,7 @@
                alt="Capa do livro Como A Realidade Funciona?, de JGS: estrela dourada de luz sobre fundo escuro com bolhas transparentes, faixas azuis e uma rachadura; o título em letras inclinadas e o subtítulo De Forma Simples e Vivencial - Melhore sua Vida." fetchpriority="high">
         </picture>
       </a>
-      <!-- autor:inicio --><div class="jgs-video cheio" data-src="/assets/video/jgs-logo.mp4" data-webm="/assets/video/jgs-logo.webm" role="img" aria-label="Animação do logotipo JGS"><video muted loop playsinline preload="none" aria-hidden="true"></video></div><!-- autor:fim -->
+      <!-- autor:inicio --><a class="jgs-link cheio" href="https://www.amazon.com.br/stores/Sena-JG/author/B0GCL39X52" title="Ver o perfil do autor na Amazon" aria-label="Ver o perfil do autor na Amazon"><div class="jgs-video" data-src="/assets/video/jgs-logo.mp4" data-webm="/assets/video/jgs-logo.webm" role="img" aria-label="Animação do logotipo JGS"><video muted loop playsinline preload="none" aria-hidden="true"></video></div></a><!-- autor:fim -->
 
       <p class="livro">Livro: Como A Realidade Funciona?<br>
         Autor: JGS<br>
@@ -591,7 +594,7 @@
       v.muted = true; v.loop = true; v.playsInline = true;
       v.addEventListener('loadeddata', function () {
         box.classList.add('pronto');
-        if (!reduzir) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { v.controls = true; }
+        if (!reduzir) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
       }, { once: true });
       // o WebM (VP9), menor, onde o navegador aceita; senão, o MP4 (H.264)
       var webm = box.getAttribute('data-webm');
