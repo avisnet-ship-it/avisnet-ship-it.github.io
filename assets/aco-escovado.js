@@ -4,7 +4,8 @@
 // (Cotidiano, Everyday, Dinheiro e Money), cobre (Celeiro e Barn), prata (Solução e The Solution), o céu psicodélico
 // do fim de Matrix (Universos e Parallel) e o espelho plano que reflete a cidade à beira-mar com a águia (Faça Sucesso,
 // Succeed On Kindle e os botões deles no Cotidiano e no Everyday).
-// Gira sozinho desde a entrada da página, em torno do eixo X, no mesmo sentido das setas Voltar/Back, e reflete
+// Gira sozinho desde a entrada da página, em torno do eixo X, no mesmo sentido das setas Voltar/Back (desde a v4.5.3, o
+// espelho da cidade, com a águia, gira ao contrário, a pedido do autor, para a águia parecer subir), e reflete
 // uma paisagem fixa no mundo. Com o mouse, o dedo ou o foco do teclado em cima, freia e para de frente; ao sair,
 // volta a girar. No celular e no tablet, depois que a pessoa rola a página, o botão que chega ao meio da tela também
 // para. Fora da tela, não gasta nada. O texto continua no HTML (leitores de tela, busca, seleção); o que se vê
@@ -560,8 +561,13 @@ let _aguia = null;
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
       e.desenha();
     };
+    // o sentido do giro (desde a v4.5.3; o autor, 04/12/2026: "SOMENTE REVERTA O SENTIDO DE ROTAÇÃO DO BOTÃO"): com
+    // "sentido": -1 na paleta (o espelho da cidade, com a águia: Faça Sucesso, Succeed On Kindle e os botões deles no
+    // Cotidiano e no Everyday), cada quadro é o desenho do ângulo espelhado, e o giro anda ao contrário, para a águia parecer
+    // subir; a física, a velocidade, as paradas de frente e tudo o mais ficam iguais; nos outros botões, nada muda
+    const contrario = paleta.sentido === -1;
     e.desenha = function () {
-      gl.uniform1f(U('uAng'), e.ang);
+      gl.uniform1f(U('uAng'), contrario ? (2 * Math.PI - e.ang) % (2 * Math.PI) : e.ang);
       gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
       gl.drawElements(gl.TRIANGLES, e.n, gl.UNSIGNED_SHORT, 0);
     };
