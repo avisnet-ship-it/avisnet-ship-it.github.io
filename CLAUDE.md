@@ -105,6 +105,11 @@ Sena JG is a professional, practicing Information Technology Analyst and a Compu
 3. This repository is public:
    1. nothing internal goes in here;
    2. the only e-mail addresses allowed are the domains' contact addresses.
+4. The translations follow the author's Portuguese original (the author's decision, 2026-12-06: "When I put something on my site in Portuguese, it usually comes from something felt, something lived, something intuited, a channeled book, and emotion too. So, if it is not grammatically wrong, it has to be preserved. And it has to go, sometimes, ipsis litteris into English, Italian and the other languages."):
+   1. if the Portuguese text is not grammatically wrong, it stays exactly as the author wrote it;
+   2. the other languages translate it sentence by sentence, as literally as the language allows (sometimes ipsis litteris), without adding, removing or softening anything;
+   3. when the literal form does not work in the other language, the agent tells the author and shows the options before changing;
+   4. the official titles, the series names and the commercial names of the buy buttons stay as they are.
 
 ## 3. Who does what
 

@@ -112,6 +112,11 @@ Instruções para agentes de IA: o Claude e os outros assistentes de código
 3. Este repositório é público:
    1. nada interno entra aqui;
    2. os únicos e-mails permitidos são os de contato dos domínios.
+4. As traduções seguem o original em português do autor (decisão do autor, 06/12/2026: "Quando eu coloco alguma coisa no meu site em português, normalmente vem de algo sentido, algo vivido, algo intuído, livro canalizado e a emoção também. Então, não estando gramaticalmente errado, tem que ser preservado. E tem que ser ido, às vezes, ipsis literis para o inglês, para o italiano e para os outros idiomas."):
+   1. se o texto em português não estiver gramaticalmente errado, ele fica exatamente como o autor escreveu;
+   2. as outras línguas o traduzem frase por frase, tão ao pé da letra quanto a língua permitir (às vezes ipsis litteris), sem acrescentar, tirar ou suavizar nada;
+   3. quando a forma literal não funcionar na outra língua, o agente avisa o autor e mostra as opções antes de mudar;
+   4. os títulos oficiais, os nomes das séries e os nomes comerciais dos botões de compra ficam como são.
 
 3. Quem faz o quê
 -----------------
