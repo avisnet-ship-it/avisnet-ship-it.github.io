@@ -52,7 +52,7 @@ Co-developed-by: Anthropic Claude Opus 5.5 &lt;noreply@anthropic.com&gt;
 <p>Sena JG is a professional, practicing Information Technology Analyst and a Computer Scientist by training, as well as a writer on Science, Philosophy and the Arts, and a visionary author who described, decades in advance, much that was only later discovered, invented or conjectured.</p>
 <h1>Continuation of <code>AGENTS.md</code></h1>
 <blockquote>
-<p><strong>This is the continuation of <code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>GEMINI.md</code> and <code>.github/copilot-instructions.md</code>, which stay under 32 KiB (the author's decision, 2026-12-01).</strong></p>
+<p><strong>This is the continuation of <code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>GEMINI.md</code>, <code>CODEX.md</code> and <code>.github/copilot-instructions.md</code>, which stay under 32 KiB (the author's decision, 2026-12-01).</strong></p>
 <ol>
 <li>It holds, word for word and in the original order, what did not fit in those files.</li>
 <li>Claude Code and Gemini CLI load it through the import on the last line of those files; any other agent reads it before any task that those files do not cover.</li>
@@ -169,6 +169,7 @@ Co-developed-by: Anthropic Claude Opus 5.5 &lt;noreply@anthropic.com&gt;
 <li><code>GEMINI.md</code>: read by Gemini CLI;</li>
 <li><code>.github/copilot-instructions.md</code>: read by GitHub Copilot, in this exact folder, with this exact name and case.</li>
 <li><strong>Update of 2026-12-01 (the author's decision):</strong> each of these files stays under 32 KiB, because Codex reads at most 32 KiB of the instruction files and cuts the rest without any warning. What does not fit goes, in order of importance and word for word, to <code>AGENTS.continuation.md</code>, at the root of the repository, which the four files reference; Claude Code and Gemini CLI load it through the import <code>@./AGENTS.continuation.md</code>, on their last line. Each file has its mirror in Portuguese, with the exact translation (<code>&lt;NAME&gt;-PORTUGUESE.md</code> and <code>AGENTS-PORTUGUESE.continuation.md</code>), and its <code>.html</code> and <code>.txt</code>.</li>
+<li><strong>Update of 2026-12-08 (the author's decision):</strong> <code>CODEX.md</code>, with the same text, also for Codex: &quot;Vai ter o codex.md.&quot; (&quot;There will be the codex.md.&quot;). Codex itself reads <code>AGENTS.md</code>.</li>
 </ol>
 </li>
 <li><strong>The readme, the files for people:</strong>
@@ -222,7 +223,7 @@ Co-developed-by: Anthropic Claude Opus 5.5 &lt;noreply@anthropic.com&gt;
 <li>on senajg.com.br, <code>LEIAME</code> is the main text, and <code>README</code> is its mirror in English;</li>
 <li>these guidelines also have the <code>.html</code>, which can be indexed; on senajg.com, the main one is <code>IMPORTANT.md</code>, and the translations are <code>IMPORTANT-&lt;LANGUAGE&gt;.md</code>, at the root;</li>
 <li>the hreflang tags link only pages of the same website.</li>
-<li>the AI agent files are only in English, with the header in English; each one has a mirror in Portuguese, with the exact translation: <code>AGENTS-PORTUGUESE.md</code>, <code>CLAUDE-PORTUGUESE.md</code>, <code>GEMINI-PORTUGUESE.md</code> and <code>.github/copilot-instructions-portuguese.md</code>.</li>
+<li>the AI agent files are only in English, with the header in English; each one has a mirror in Portuguese, with the exact translation: <code>AGENTS-PORTUGUESE.md</code>, <code>CLAUDE-PORTUGUESE.md</code>, <code>GEMINI-PORTUGUESE.md</code>, <code>CODEX-PORTUGUESE.md</code> and <code>.github/copilot-instructions-portuguese.md</code>.</li>
 </ol>
 </li>
 <li>Update of 2026-12-02 (the author's decision): no published address disappears. When a published page or file changes its name or leaves, the website's 404 page takes the old address to the new one, with the query and the fragment; the private repository's <code>tools/confere_enderecos.js</code> checks this at every change.</li>
@@ -267,7 +268,7 @@ Co-developed-by: Anthropic Claude Opus 5.5 &lt;noreply@anthropic.com&gt;
 <h2>10. The name and the place of these guidelines</h2>
 <ol>
 <li>They are called &quot;IMPORTANT: Unbreakable Guidelines&quot; (in Portuguese, &quot;Importante: Diretrizes inquebráveis&quot;).</li>
-<li>They open <code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>GEMINI.md</code>, <code>.github/copilot-instructions.md</code> and, in the private repository, <code>VERSIONING.md</code>, and wherever else they belong.</li>
+<li>They open <code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>GEMINI.md</code>, <code>CODEX.md</code>, <code>.github/copilot-instructions.md</code> and, in the private repository, <code>VERSIONING.md</code>, and wherever else they belong.</li>
 <li>In those files, they come first in English and then in Brazilian Portuguese.</li>
 </ol>
 <nav class="voltar fim"><a href="/">← Back</a></nav>

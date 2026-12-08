@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CODEX.md — Sena JG</title>
+  <meta name="description" content="The instructions for the AI agents (Claude Code, Codex, Gemini CLI and GitHub Copilot) of this repository, with the author&#x27;s unbreakable guidelines.">
+  <link rel="canonical" href="https://senajg.com.br/AGENTS.html">
+  <meta name="theme-color" content="#06061a">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/assets/icone-48.png" sizes="48x48" type="image/png">
+  <link rel="icon" href="/assets/icone-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <style>
+    :root { --fundo: #06061a; --texto: #eef1f8; --suave: #c4cbe0; --ouro: #f1c03b; }
+    body { margin: 0; padding: 2rem 1rem; color: var(--texto); background: var(--fundo); font-family: Arial, Helvetica, sans-serif; line-height: 1.6; }
+    main { max-width: 52rem; margin: 0 auto; overflow-wrap: anywhere; }
+    a { color: var(--ouro); }
+    a:focus-visible { outline: 3px solid var(--ouro); outline-offset: 2px; }
+    h1 { font-size: 1.8rem; line-height: 1.3; }
+    h2 { margin-top: 2.2rem; font-size: 1.35rem; }
+    blockquote { margin: 1.5rem 0; padding: 0.75rem 1rem; border-left: 4px solid var(--ouro); background: rgba(255, 255, 255, 0.04); }
+    pre { padding: 1rem; border-radius: 8px; background: rgba(255, 255, 255, 0.06); color: var(--suave); white-space: pre-wrap; }
+    code { font-family: Consolas, Menlo, monospace; font-size: 0.92em; }
+    table { display: block; overflow-x: auto; border-collapse: collapse; }
+    th, td { padding: 0.45rem 0.7rem; border: 1px solid rgba(196, 203, 224, 0.35); text-align: left; vertical-align: top; overflow-wrap: normal; }
+    td:last-child { min-width: 12rem; }
+    th { background: rgba(255, 255, 255, 0.06); }
+    /* desde a v4.5.1 (pedidos do autor de 02/12/2026): o e-mail do cabeçalho como link, num azul um pouco mais claro que o texto do
+       quadro, e mais claro ainda com o mouse em cima, sem negrito; e o botão de voltar, no alto e no fim da página */
+    pre a.email { color: #dfe5f5; text-decoration: underline; text-underline-offset: 3px; }
+    pre a.email:hover { color: #ffffff; }
+    .voltar { margin: 0 0 1.4rem; }
+    .voltar.fim { margin: 2.4rem 0 0; }
+    .voltar a { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.35rem 0.95rem; border: 1px solid rgba(241, 192, 59, 0.6); border-radius: 999px; color: var(--ouro); font-size: 0.95rem; text-decoration: none; }
+    .voltar a:hover { background: rgba(241, 192, 59, 0.12); }
+  </style>
+</head>
+<body>
+<main>
+<nav class="voltar"><a href="/">← Back</a></nav>
+<pre><code class="language-text">Developed-by: Sena JG, e-mail: <a class="email" href="mailto:Sena%20JG%20%3Csenajg@senajg.com%3E">senajg@senajg.com</a>
+
+(Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
+Developer of the world's first 3D CASE tool
+
+Co-developed-by: Anthropic Claude Opus 5.5 &lt;noreply@anthropic.com&gt;
+</code></pre>
+<p>Sena JG is a professional, practicing Information Technology Analyst and a Computer Scientist by training, as well as a writer on Science, Philosophy and the Arts, and a visionary author who described, decades in advance, much that was only later discovered, invented or conjectured.</p>
+<h1>ULTRA-URGENT RULE: every page change goes into the sitemaps at once</h1>
+<blockquote>
+<p>The author's decision, 2026-12-08: &quot;Toda página que muda e tiver reflexo no sitemap.xml, nos 2 sites que existem, os reflexos têm que ser espelhados com urgência assim que houver a mudança.&quot; (&quot;Every page that changes and is reflected in sitemap.xml, on the 2 existing sites, must have that reflection mirrored urgently, as soon as the change happens.&quot;) The reason: &quot;eu não quero ser enquadrado no shadow ban ou ser desenquadrado das normas vigentes do sitemap e do Google Search Console.&quot; (&quot;I do not want to be shadow-banned or fall outside the current rules of the sitemap and of Google Search Console.&quot;)</p>
+</blockquote>
+<ol>
+<li>In the same publication that changes a page of senajg.com.br or senajg.com, the <code>sitemap.xml</code> of that site changes too:
+<ol>
+<li>the <code>&lt;lastmod&gt;</code> of every page whose text, links, structure or structured data changed (style alone does not count);</li>
+<li>a new page enters, with its language tags; a page that leaves, or becomes a redirect, leaves the sitemap;</li>
+<li>the language tags (<code>xhtml:link</code>) follow the pages, in both sitemaps.</li>
+</ol>
+</li>
+<li>Before sending, the agent checks the two sitemaps against the official rules, with <code>tools/confere_sitemaps.py</code> (the private repository's <code>docs/runbook.md</code>, section 6).</li>
+<li>Google's rule: &quot;The <code>&lt;lastmod&gt;</code> value should reflect the date and time of the last significant update to the page.&quot; (https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)</li>
+</ol>
+<h1>Basic rule: publish first, verify later</h1>
+<blockquote>
+<p>The author's decision, 2026-11-28. It is rule 18 of the private repository's <code>AGENTS.md</code>, and it is at the beginning of this file so that it stands out.</p>
+</blockquote>
+<ol>
+<li>The full verifier (<code>tools/verifica_site.js</code>) does not run by default.</li>
+<li>It runs only when the author wants it:
+<ol>
+<li>when the agent senses that the author has finished a piece of work, it asks whether the author wants to run it.</li>
+</ol>
+</li>
+<li>The publication comes first, and the verifier after it:
+<ol>
+<li>when the author orders a publication, the agent publishes at once, without the verifier;</li>
+<li>the verifier runs afterwards;</li>
+<li>if it finds an error, the author changes the publication: what is wrong stays online only for minutes or hours.</li>
+</ol>
+</li>
+<li>Rule 15 does not change: before &quot;grave&quot; and before &quot;commit&quot;, the agent shows the author what will be recorded and waits for the confirmation.</li>
+</ol>
+<h1>IMPORTANT: Unbreakable Guidelines</h1>
+<blockquote>
+<p>Read this first. These are the author's unbreakable guidelines.</p>
+</blockquote>
+<h2>1. Confirm with the author before recording and before sending</h2>
+<ol>
+<li>This is rule 15 of the private repository's <code>AGENTS.md</code>, an unbreakable guideline (the author's decision, 2026-11-26).</li>
+<li>Before the local commit (the author's word is &quot;grave&quot;), the agent shows the author exactly what will be recorded:
+<ol>
+<li>the files;</li>
+<li>the text;</li>
+<li>the commit message, as <code>git show</code> will show it.</li>
+</ol>
+</li>
+<li>Then the agent waits for the author's confirmation.</li>
+<li>Before sending to GitHub (the author's word is &quot;commit&quot;), the agent does the same.</li>
+<li>Without the confirmation, nothing is recorded or sent, even if it seems obvious.</li>
+<li>This guideline is written in more than one place on purpose, so that it stands out (the author's decision, 2026-11-27).</li>
+</ol>
+<h2>6. The header of every file</h2>
+<ol>
+<li>
+<p>Everything, everywhere, starts with the header:</p>
+<pre><code class="language-text">Developed-by: Sena JG &lt;senajg@senajg.com&gt;
+
+(Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
+Developer of the world's first 3D CASE tool
+(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
+Desenvolvedor da primeira ferramenta CASE 3D do mundo
+
+Co-developed-by: Anthropic Claude Opus 5.5 &lt;noreply@anthropic.com&gt;
+</code></pre>
+</li>
+<li>
+<p>The author's description comes first in English, complete. Right below it, it comes in Portuguese.</p>
+</li>
+<li>
+<p>There is always one blank line after the <code>Developed-by</code> line.</p>
+</li>
+<li>
+<p>There is one blank line after the line that names Claude.</p>
+<ol>
+<li>When the <code>Claude-Session</code> line comes right below it, the blank line comes after the <code>Claude-Session</code> line.</li>
+</ol>
+</li>
+<li>
+<p>Files leave out the <code>Claude-Session</code> line, because its address changes with every session. Commit messages keep it.</p>
+</li>
+</ol>
+<h2>7. How every text is written</h2>
+<ol>
+<li>Indented and stratified, with as many levels as needed.</li>
+<li>Coherent, clear and fluent.</li>
+<li>In very short sentences, easy to understand.</li>
+<li>Complete, down to the smallest detail: all the information, with everything mentioned.</li>
+<li>Nothing is lost: not a comma, a word of true information, an item, a passage or a nuance.</li>
+<li>A text in blocks (&quot;blockante&quot;), squat, chaotic and entropic turns into informational garbage, on purpose or not:
+<ol>
+<li>it gets lost;</li>
+<li>people, AI agents and algorithms end up ignoring it;</li>
+<li>it cannot be documented.</li>
+</ol>
+</li>
+</ol>
+<h2>9. How AI agents treat the author's rules</h2>
+<ol>
+<li>They repeat everything the author said, losing nothing.</li>
+<li>They add nothing without the author's permission.</li>
+<li>They remove or change nothing: no idea and no piece of information, however small.</li>
+<li>They write in short, organized sentences, with everything mentioned.</li>
+<li>Any idea of an agent goes to the author as a proposal.</li>
+</ol>
+<h1>Instructions for AI agents: Claude and the other coding assistants</h1>
+<h2>1. If you are an AI arriving here</h2>
+<ol>
+<li>This repository is only the output.</li>
+<li>Its pages are made by the programs in the project's private repository, <code>avisnet-ship-it/privado</code>.
+<ol>
+<li>They are the generators and the applicators, in the pipeline of <code>tools/confere_reconstrucao.py</code>.</li>
+</ol>
+</li>
+<li>The private repository is the memory of everything in the project:
+<ol>
+<li>the working rules agreed with the author;</li>
+<li>the reading order;</li>
+<li>the procedures;</li>
+<li>the infrastructure.</li>
+</ol>
+</li>
+<li>The full rules live in one place: the private repository.</li>
+<li>Start with <code>AGENTS.md</code> in the private repository.
+<ol>
+<li>You need access to it.</li>
+<li>The author grants the access.</li>
+</ol>
+</li>
+</ol>
+<h2>2. What to do and what not to do</h2>
+<ol>
+<li>Do not change the pages here directly.
+<ol>
+<li>The change goes into the programs in the private repository.</li>
+<li>The reconstruction check must rebuild this website exactly (<code>docs/runbook.md</code> in the private repository).</li>
+</ol>
+</li>
+<li>Before anything about versions, branches, tags or Releases, read <code>VERSIONING.md</code> in the private repository.</li>
+<li>This repository is public:
+<ol>
+<li>nothing internal goes in here;</li>
+<li>the only e-mail addresses allowed are the domains' contact addresses.</li>
+</ol>
+</li>
+<li>The translations follow the author's Portuguese original (the author's decision, 2026-12-06: &quot;When I put something on my site in Portuguese, it usually comes from something felt, something lived, something intuited, a channeled book, and emotion too. So, if it is not grammatically wrong, it has to be preserved. And it has to go, sometimes, ipsis litteris into English, Italian and the other languages.&quot;):
+<ol>
+<li>if the Portuguese text is not grammatically wrong, it stays exactly as the author wrote it;</li>
+<li>the other languages translate it sentence by sentence, as literally as the language allows (sometimes ipsis litteris), without adding, removing or softening anything;</li>
+<li>when the literal form does not work in the other language, the agent tells the author and shows the options before changing;</li>
+<li>the official titles, the series names and the commercial names of the buy buttons stay as they are.</li>
+</ol>
+</li>
+<li>Temporary files of this repository never go in here: they go to the private repository, in <code>_temp/pub/avisnet-ship-it.github.io/</code> (the private repository's <code>ARCHITECTURE.md</code>, section &quot;Os temporários (<code>_temp/</code>)&quot;, part 1, item 2; the author's decision, 2026-12-07).</li>
+<li>Every <code>.md</code> of this repository goes to the lab panel and stays accessible, with an <code>.html</code> mirror formatted the same and a <code>.txt</code> mirror the same (the private repository's <code>FEATURES.md</code>, section 1.1; the author's decision, 2026-12-07).</li>
+</ol>
+<h2>3. Who does what</h2>
+<ol>
+<li>The author:
+<ol>
+<li>creates the annotated tag, with Git, in MobaXterm, on the author's computer (since 2026-11-24; before, in a codespace);</li>
+<li>creates the Release, on the GitHub page.
+<ol>
+<li>Update of 2026-11-27: for v4.3.1, the Releases were published by a <code>.sh</code> prepared by Claude, through the GitHub API.</li>
+</ol>
+</li>
+</ol>
+</li>
+<li>Claude:
+<ol>
+<li>writes the commits;</li>
+<li>creates the <code>stable/X.Y.Z</code> branches through the GitHub tool (the API);</li>
+<li>prepares the texts and the commands;</li>
+<li>checks everything by reading.</li>
+</ol>
+</li>
+<li>Claude's environment refuses to push tags and branches with Git (HTTP 403).
+<ol>
+<li>Update of 2026-11-27: pushing a branch with Git worked (the fix of the lab's <code>stable/4.3.1</code>). Pushing tags was not tested.</li>
+</ol>
+</li>
+</ol>
+<h2>4. Other documents in the private repository</h2>
+<ol>
+<li>How the project is built: <code>ARCHITECTURE.md</code>.</li>
+<li>The record of every change: <code>CHANGELOG.md</code>.</li>
+</ol>
+<h2>5. About this file</h2>
+<ol>
+<li>Claude Code reads <code>CLAUDE.md</code> automatically at the start of every session (the <code>CLAUDE.md</code> convention).</li>
+<li>This text is the same in five files: <code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>GEMINI.md</code>, <code>CODEX.md</code> and <code>.github/copilot-instructions.md</code> (<code>CODEX.md</code> since 2026-12-08, by the author's decision: &quot;Vai ter o codex.md.&quot; (&quot;There will be the codex.md.&quot;)).</li>
+<li>These files are only in English. Each one has a mirror in Portuguese, with the exact translation: <code>AGENTS-PORTUGUESE.md</code>, <code>CLAUDE-PORTUGUESE.md</code>, <code>GEMINI-PORTUGUESE.md</code>, <code>CODEX-PORTUGUESE.md</code> and <code>.github/copilot-instructions-portuguese.md</code> (the author's decision, 2026-11-30).</li>
+</ol>
+<h1>The continuation of this file</h1>
+<blockquote>
+<p><strong>This file goes on in <a href="/AGENTS.continuation.html"><code>AGENTS.continuation.md</code></a>, at the root of the repository (the author's decision, 2026-12-01).</strong></p>
+</blockquote>
+<ol>
+<li>This file stays under 32 KiB, because Codex reads at most 32 KiB of the instruction files and cuts the rest without any warning (openai/codex#13386, still open).</li>
+<li>What did not fit is in <code>AGENTS.continuation.md</code>, word for word, chosen in order of importance.</li>
+<li>Claude Code and Gemini CLI load it automatically, through the import on the last line. Any other agent (Codex, GitHub Copilot) reads it before any task that this file does not cover.</li>
+<li>It holds the guidelines 2, 3, 4, 5, 8 and 10.</li>
+<li>Every AI agent file has its mirror in Portuguese, with the exact translation, and its <code>.html</code> and <code>.txt</code>.</li>
+</ol>
+<p>@./AGENTS.continuation.md</p>
+<nav class="voltar fim"><a href="/">← Back</a></nav>
+</main>
+<script>document.querySelectorAll('.voltar a').forEach(function (a) { a.addEventListener('click', function (e) { try { if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) { e.preventDefault(); history.back(); } } catch (x) {} }); });</script>
+</body>
+</html>

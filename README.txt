@@ -34,7 +34,7 @@ Order | Name | Website | Official name on GitHub | What it is
 Version
 -------
 
-1. Current version: v4.10.0 (SenaJG-rev.116), of 2026-12-08.
+1. Current version: v4.11.0 (SenaJG-rev.119), of 2026-12-08.
 2. Each version has a Release page in this repository, with a summary of what changed: <https://github.com/avisnet-ship-it/avisnet-ship-it.github.io/releases>.
 3. The version process (tags, branches and Releases) is in VERSIONING.md, in the project's private repository, avisnet-ship-it/privado.
 4. The AI agent files here remind the agents to read it before acting.
@@ -83,7 +83,7 @@ Files
    4. The main text, in Portuguese: LEIAME.md (/LEIAME.md), LEIAME.txt (/LEIAME.txt) and LEIAME.html (/LEIAME.html), the canonical page in Portuguese, listed in sitemap.xml. The author's international website, in English, is senajg.com.
    5. The names follow the market standard: README in capitals, with the extension of each format; in Portuguese, LEIAME, the name that GitHub uses in Portuguese.
    6. Every file is in UTF-8, in every language.
-3. The AI agent files, with the instructions for the agents, pointing to the private repository, each one with its .txt and its .html: AGENTS.md, the main one, and its identical copies CLAUDE.md, GEMINI.md and .github/copilot-instructions.md; the continuation, AGENTS.continuation.md; and the mirrors in Portuguese, AGENTS-PORTUGUESE.md, CLAUDE-PORTUGUESE.md, GEMINI-PORTUGUESE.md, .github/copilot-instructions-portuguese.md and AGENTS-PORTUGUESE.continuation.md.
+3. The AI agent files, with the instructions for the agents, pointing to the private repository, each one with its .txt and its .html: AGENTS.md, the main one, and its identical copies CLAUDE.md, GEMINI.md, CODEX.md and .github/copilot-instructions.md; the continuation, AGENTS.continuation.md; and the mirrors in Portuguese, AGENTS-PORTUGUESE.md, CLAUDE-PORTUGUESE.md, GEMINI-PORTUGUESE.md, CODEX-PORTUGUESE.md, .github/copilot-instructions-portuguese.md and AGENTS-PORTUGUESE.continuation.md.
 4. The author's profile, in Portuguese: PORTFÓLIO-(PROFILE).md, PORTFÓLIO-(PROFILE).txt and PORTFÓLIO-(PROFILE).html; in English and in the other languages, it is on senajg.com (PROFILE.html).
 5. CNAME: the custom domain (senajg.com.br).
 6. .nojekyll: publishes the files as they are (needed for folders with a dot in the name).

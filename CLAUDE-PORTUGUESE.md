@@ -148,8 +148,8 @@ Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cie
 ## 5. Sobre este arquivo
 
 1. O Claude Code lê o `CLAUDE.md` automaticamente no começo de cada sessão (o padrão `CLAUDE.md`).
-2. Este texto é o mesmo em quatro arquivos: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` e `.github/copilot-instructions.md`.
-3. Esses arquivos ficam só em inglês. Cada um tem um espelho em português, com a tradução exata: `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md` e `.github/copilot-instructions-portuguese.md` (decisão do autor, 30/11/2026).
+2. Este texto é o mesmo em cinco arquivos: `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `CODEX.md` e `.github/copilot-instructions.md` (o `CODEX.md` desde 08/12/2026, por decisão do autor: "Vai ter o codex.md.").
+3. Esses arquivos ficam só em inglês. Cada um tem um espelho em português, com a tradução exata: `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `CODEX-PORTUGUESE.md` e `.github/copilot-instructions-portuguese.md` (decisão do autor, 30/11/2026).
 
 # A continuação deste arquivo
 
