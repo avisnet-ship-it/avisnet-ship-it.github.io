@@ -9,6 +9,17 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 
 Sena JG is a professional, practicing Information Technology Analyst and a Computer Scientist by training, as well as a writer on Science, Philosophy and the Arts, and a visionary author who described, decades in advance, much that was only later discovered, invented or conjectured.
 
+# ULTRA-URGENT RULE: every page change goes into the sitemaps at once
+
+> The author's decision, 2026-12-08: "Toda página que muda e tiver reflexo no sitemap.xml, nos 2 sites que existem, os reflexos têm que ser espelhados com urgência assim que houver a mudança." ("Every page that changes and is reflected in sitemap.xml, on the 2 existing sites, must have that reflection mirrored urgently, as soon as the change happens.") The reason: "eu não quero ser enquadrado no shadow ban ou ser desenquadrado das normas vigentes do sitemap e do Google Search Console." ("I do not want to be shadow-banned or fall outside the current rules of the sitemap and of Google Search Console.")
+
+1. In the same publication that changes a page of senajg.com.br or senajg.com, the `sitemap.xml` of that site changes too:
+   1. the `<lastmod>` of every page whose text, links, structure or structured data changed (style alone does not count);
+   2. a new page enters, with its language tags; a page that leaves, or becomes a redirect, leaves the sitemap;
+   3. the language tags (`xhtml:link`) follow the pages, in both sitemaps.
+2. Before sending, the agent checks the two sitemaps against the official rules, with `tools/confere_sitemaps.py` (the private repository's `docs/runbook.md`, section 6).
+3. Google's rule: "The `<lastmod>` value should reflect the date and time of the last significant update to the page." (https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)
+
 # Basic rule: publish first, verify later
 
 > The author's decision, 2026-11-28. It is rule 18 of the private repository's `AGENTS.md`, and it is at the beginning of this file so that it stands out.

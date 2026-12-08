@@ -9,6 +9,18 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 
 Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cientista da Computação por formação, além de escritor em temas de Ciência, Filosofia e Artes, tendo sido um autor visionário, descrevendo com décadas de antecedência muita coisa que veio a ser descoberta, inventada ou conjecturada só depois.
 
+REGRA ULTRAURGENTE: toda mudança de página vai na hora para os sitemaps
+=======================================================================
+
+Decisão do autor, 08/12/2026: "Toda página que muda e tiver reflexo no sitemap.xml, nos 2 sites que existem, os reflexos têm que ser espelhados com urgência assim que houver a mudança." O motivo: "eu não quero ser enquadrado no shadow ban ou ser desenquadrado das normas vigentes do sitemap e do Google Search Console."
+
+1. Na mesma publicação que muda uma página do senajg.com.br ou do senajg.com, o sitemap.xml daquele site muda junto:
+   1. o <lastmod> de toda página que mudou de texto, links, estrutura ou dados estruturados (só estilo não conta);
+   2. uma página nova entra, com as marcas de idioma; uma página que sai, ou vira redirecionamento, sai do sitemap;
+   3. as marcas de idioma (xhtml:link) acompanham as páginas, nos dois sitemaps.
+2. Antes de enviar, o agente confere os dois sitemaps pelas regras oficiais, com o tools/confere_sitemaps.py (o docs/runbook.md do repositório privado, seção 6).
+3. A regra do Google: "The <lastmod> value should reflect the date and time of the last significant update to the page." (https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)
+
 Regra básica: publicar primeiro, verificar depois
 =================================================
 

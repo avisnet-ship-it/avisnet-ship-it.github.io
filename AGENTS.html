@@ -50,6 +50,21 @@ Developer of the world's first 3D CASE tool
 Co-developed-by: Anthropic Claude Opus 5.5 &lt;noreply@anthropic.com&gt;
 </code></pre>
 <p>Sena JG is a professional, practicing Information Technology Analyst and a Computer Scientist by training, as well as a writer on Science, Philosophy and the Arts, and a visionary author who described, decades in advance, much that was only later discovered, invented or conjectured.</p>
+<h1>ULTRA-URGENT RULE: every page change goes into the sitemaps at once</h1>
+<blockquote>
+<p>The author's decision, 2026-12-08: &quot;Toda página que muda e tiver reflexo no sitemap.xml, nos 2 sites que existem, os reflexos têm que ser espelhados com urgência assim que houver a mudança.&quot; (&quot;Every page that changes and is reflected in sitemap.xml, on the 2 existing sites, must have that reflection mirrored urgently, as soon as the change happens.&quot;) The reason: &quot;eu não quero ser enquadrado no shadow ban ou ser desenquadrado das normas vigentes do sitemap e do Google Search Console.&quot; (&quot;I do not want to be shadow-banned or fall outside the current rules of the sitemap and of Google Search Console.&quot;)</p>
+</blockquote>
+<ol>
+<li>In the same publication that changes a page of senajg.com.br or senajg.com, the <code>sitemap.xml</code> of that site changes too:
+<ol>
+<li>the <code>&lt;lastmod&gt;</code> of every page whose text, links, structure or structured data changed (style alone does not count);</li>
+<li>a new page enters, with its language tags; a page that leaves, or becomes a redirect, leaves the sitemap;</li>
+<li>the language tags (<code>xhtml:link</code>) follow the pages, in both sitemaps.</li>
+</ol>
+</li>
+<li>Before sending, the agent checks the two sitemaps against the official rules, with <code>tools/confere_sitemaps.py</code> (the private repository's <code>docs/runbook.md</code>, section 6).</li>
+<li>Google's rule: &quot;The <code>&lt;lastmod&gt;</code> value should reflect the date and time of the last significant update to the page.&quot; (https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)</li>
+</ol>
 <h1>Basic rule: publish first, verify later</h1>
 <blockquote>
 <p>The author's decision, 2026-11-28. It is rule 18 of the private repository's <code>AGENTS.md</code>, and it is at the beginning of this file so that it stands out.</p>

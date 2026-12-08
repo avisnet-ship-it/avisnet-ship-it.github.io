@@ -49,6 +49,21 @@ Desenvolvedor da primeira ferramenta CASE 3D do mundo
 Co-developed-by: Anthropic Claude Opus 5.5 &lt;noreply@anthropic.com&gt;
 </code></pre>
 <p>Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cientista da Computação por formação, além de escritor em temas de Ciência, Filosofia e Artes, tendo sido um autor visionário, descrevendo com décadas de antecedência muita coisa que veio a ser descoberta, inventada ou conjecturada só depois.</p>
+<h1>REGRA ULTRAURGENTE: toda mudança de página vai na hora para os sitemaps</h1>
+<blockquote>
+<p>Decisão do autor, 08/12/2026: &quot;Toda página que muda e tiver reflexo no sitemap.xml, nos 2 sites que existem, os reflexos têm que ser espelhados com urgência assim que houver a mudança.&quot; O motivo: &quot;eu não quero ser enquadrado no shadow ban ou ser desenquadrado das normas vigentes do sitemap e do Google Search Console.&quot;</p>
+</blockquote>
+<ol>
+<li>Na mesma publicação que muda uma página do senajg.com.br ou do senajg.com, o <code>sitemap.xml</code> daquele site muda junto:
+<ol>
+<li>o <code>&lt;lastmod&gt;</code> de toda página que mudou de texto, links, estrutura ou dados estruturados (só estilo não conta);</li>
+<li>uma página nova entra, com as marcas de idioma; uma página que sai, ou vira redirecionamento, sai do sitemap;</li>
+<li>as marcas de idioma (<code>xhtml:link</code>) acompanham as páginas, nos dois sitemaps.</li>
+</ol>
+</li>
+<li>Antes de enviar, o agente confere os dois sitemaps pelas regras oficiais, com o <code>tools/confere_sitemaps.py</code> (o <code>docs/runbook.md</code> do repositório privado, seção 6).</li>
+<li>A regra do Google: &quot;The <code>&lt;lastmod&gt;</code> value should reflect the date and time of the last significant update to the page.&quot; (https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)</li>
+</ol>
 <h1>Regra básica: publicar primeiro, verificar depois</h1>
 <blockquote>
 <p>Decisão do autor, 28/11/2026. É a regra 18 do <code>AGENTS.md</code> do repositório privado e fica no começo deste arquivo para ter destaque.</p>
