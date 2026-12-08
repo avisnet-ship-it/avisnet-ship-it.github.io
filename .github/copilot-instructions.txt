@@ -115,6 +115,8 @@ Instructions for AI agents: Claude and the other coding assistants
    2. the other languages translate it sentence by sentence, as literally as the language allows (sometimes ipsis litteris), without adding, removing or softening anything;
    3. when the literal form does not work in the other language, the agent tells the author and shows the options before changing;
    4. the official titles, the series names and the commercial names of the buy buttons stay as they are.
+5. Temporary files of this repository never go in here: they go to the private repository, in _temp/pub/avisnet-ship-it.github.io/ (the private repository's ARCHITECTURE.md, section "Os temporários (_temp/)", part 1, item 2; the author's decision, 2026-12-07).
+6. Every .md of this repository goes to the lab panel and stays accessible, with an .html mirror formatted the same and a .txt mirror the same (the private repository's FEATURES.md, section 1.1; the author's decision, 2026-12-07).
 
 3. Who does what
 ----------------

@@ -117,6 +117,8 @@ Instruções para agentes de IA: o Claude e os outros assistentes de código
    2. as outras línguas o traduzem frase por frase, tão ao pé da letra quanto a língua permitir (às vezes ipsis litteris), sem acrescentar, tirar ou suavizar nada;
    3. quando a forma literal não funcionar na outra língua, o agente avisa o autor e mostra as opções antes de mudar;
    4. os títulos oficiais, os nomes das séries e os nomes comerciais dos botões de compra ficam como são.
+5. Os arquivos temporários deste repositório nunca entram aqui: vão para o repositório privado, em _temp/pub/avisnet-ship-it.github.io/ (o ARCHITECTURE.md do repositório privado, seção "Os temporários (_temp/)", parte 1, item 2; decisão do autor, 07/12/2026).
+6. Todo .md deste repositório vai para o painel do laboratório e fica acessível, com um espelho .html formatado igual e um espelho .txt igual (o FEATURES.md do repositório privado, seção 1.1; decisão do autor, 07/12/2026).
 
 3. Quem faz o quê
 -----------------
