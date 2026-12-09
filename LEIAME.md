@@ -34,7 +34,7 @@ Os quatro repositórios, na ordem oficial:
 
 ## Versão
 
-1. Versão atual: **v4.11.0** (SenaJG-rev.119), de 08/12/2026.
+1. Versão atual: **v4.12.0** (SenaJG-rev.120), de 08/12/2026.
 2. Cada versão tem uma página de Release neste repositório, com o resumo do que mudou: <https://github.com/avisnet-ship-it/avisnet-ship-it.github.io/releases>.
 3. O processo de versão (tags, branches e Releases) está no `VERSIONING.md` do repositório privado do projeto, `avisnet-ship-it/privado`.
 4. Os arquivos dos agentes de IA daqui lembram os agentes de lê-lo antes de agir.
@@ -81,7 +81,7 @@ Os quatro repositórios, na ordem oficial:
    4. O espelho em inglês: [`README.md`](/README.md), [`README.txt`](/README.txt) e [`README.html`](/README.html), também no `sitemap.xml`. O site internacional do autor, em inglês, é o senajg.com.
    5. Os nomes seguem o padrão de mercado: `README` em maiúsculas, com a extensão de cada formato; em português, `LEIAME`, o nome que o GitHub usa em português.
    6. Todos os arquivos ficam em UTF-8, em todas as línguas.
-3. **Os arquivos dos agentes de IA,** com as instruções para os agentes, que levam ao repositório privado, cada um com o seu `.txt` e o seu `.html`: o `AGENTS.md`, o principal, e as cópias iguais dele, `CLAUDE.md`, `GEMINI.md`, `CODEX.md` e `.github/copilot-instructions.md`; a continuação, `AGENTS.continuation.md`; e os espelhos em português, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `CODEX-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` e `AGENTS-PORTUGUESE.continuation.md`.
+3. **Os arquivos dos agentes de IA,** com as instruções para os agentes, que levam ao repositório privado, cada um com o seu `.txt` e o seu `.html`: o `AGENTS.md`, o principal, e as cópias iguais dele, `CLAUDE.md`, `GEMINI.md` e `.github/copilot-instructions.md`; a continuação, `AGENTS.continuation.md`; e os espelhos em português, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` e `AGENTS-PORTUGUESE.continuation.md`.
 4. **O perfil do autor, em português:** `PORTFÓLIO-(PROFILE).md`, `PORTFÓLIO-(PROFILE).txt` e `PORTFÓLIO-(PROFILE).html`; em inglês e nas outras línguas, ele fica no senajg.com (`PROFILE.html`).
 5. `CNAME`: o domínio próprio (`senajg.com.br`).
 6. `.nojekyll`: publica os arquivos como estão (necessário para pastas com ponto no nome).

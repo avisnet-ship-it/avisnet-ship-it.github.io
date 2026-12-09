@@ -40,7 +40,13 @@
       ["/README.pl.md", "https://senajg.com/translations/pl/README.md"],
       ["/README.pl.txt", "https://senajg.com/translations/pl/README.txt"],
       ["/README.sv.md", "https://senajg.com/translations/sv/README.md"],
-      ["/README.sv.txt", "https://senajg.com/translations/sv/README.txt"]
+      ["/README.sv.txt", "https://senajg.com/translations/sv/README.txt"],
+      ["/CODEX.html", "/AGENTS.html"],
+      ["/CODEX.md", "/AGENTS.md"],
+      ["/CODEX.txt", "/AGENTS.txt"],
+      ["/CODEX-PORTUGUESE.html", "/AGENTS-PORTUGUESE.html"],
+      ["/CODEX-PORTUGUESE.md", "/AGENTS-PORTUGUESE.md"],
+      ["/CODEX-PORTUGUESE.txt", "/AGENTS-PORTUGUESE.txt"]
     ];
     for (var i = 0; i < ANTIGOS.length; i++) {
       if (location.pathname === ANTIGOS[i][0]) { location.replace(ANTIGOS[i][1] + location.search + location.hash); break; }

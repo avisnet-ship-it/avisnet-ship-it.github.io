@@ -81,7 +81,7 @@ Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cie
    3. `GEMINI.md`: lido pelo Gemini CLI;
    4. `.github/copilot-instructions.md`: lido pelo GitHub Copilot, nesta pasta, com este nome e com estas letras, maiúsculas e minúsculas.
    5. **Atualização de 01/12/2026 (decisão do autor):** cada um desses arquivos fica abaixo de 32 KiB, porque o Codex lê no máximo 32 KiB dos arquivos de instruções e corta o resto sem nenhum aviso. O que não cabe vai, por ordem de importância e palavra por palavra, para o `AGENTS.continuation.md`, na raiz do repositório, que os quatro arquivos citam; o Claude Code e o Gemini CLI o carregam pelo import `@./AGENTS.continuation.md`, na última linha deles. Cada arquivo tem o seu espelho em português, com a tradução exata (`<NOME>-PORTUGUESE.md` e `AGENTS-PORTUGUESE.continuation.md`), e o seu `.html` e o seu `.txt`.
-   6. **Atualização de 08/12/2026 (decisão do autor):** o `CODEX.md`, com o mesmo texto, também para o Codex: "Vai ter o codex.md.". O próprio Codex lê o `AGENTS.md`.
+   6. **Atualização de 08/12/2026 (decisão do autor):** não há `CODEX.md`. O Codex lê o `AGENTS.md`: "O Codex lê os arquivos `AGENTS.md` antes de iniciar qualquer tarefa." (https://learn.chatgpt.com/pt-BR/docs/agent-configuration/agents-md). Uma cópia, o `CODEX.md`, existiu só na v4.11.0, por uma decisão anterior do mesmo dia; saiu na v4.12.0: "deixe que AGENTS.md já resolve a questão e não precisa do CODEX.md. Pode ser apagado então."
 3. **O leia-me, os arquivos para as pessoas:**
    1. `README.md`: em inglês.
       1. É o texto canônico de redação: toda mudança começa nele.
@@ -116,7 +116,7 @@ Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cie
       3. no senajg.com.br, o `LEIAME` é o texto principal, e o `README` é o espelho dele em inglês;
       4. estas diretrizes também têm o `.html`, que pode ser indexado; no senajg.com, a principal é a `IMPORTANT.md`, e as traduções são `IMPORTANT-<LÍNGUA>.md`, na raiz;
       5. as marcas hreflang ligam só páginas do mesmo site.
-      6. os arquivos dos agentes de IA ficam só em inglês, com o cabeçalho em inglês; cada um tem um espelho em português, com a tradução exata: `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `CODEX-PORTUGUESE.md` e `.github/copilot-instructions-portuguese.md`.
+      6. os arquivos dos agentes de IA ficam só em inglês, com o cabeçalho em inglês; cada um tem um espelho em português, com a tradução exata: `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md` e `.github/copilot-instructions-portuguese.md`.
    9. Atualização de 02/12/2026 (decisão do autor): nenhum endereço publicado some. Quando uma página ou um arquivo publicado muda de nome ou sai, a página 404 do site leva o endereço antigo ao novo, com a busca e o fragmento; o `tools/confere_enderecos.js`, do privado, confere isso a cada mudança.
    10. Atualização de 02/12/2026 (decisão do autor: "fica DEFINIDO ASSIM"): no senajg.com, cada tradução do leia-me e do perfil fica em `translations/<código>/` (`README.md` e `PROFILE.md`, com o `.txt` e o `.html`, a página canônica da língua), como no padrão de mercado; na raiz, `README-<LÍNGUA>` e `PROFILE-<LÍNGUA>` são meras cópias de cada tradução, e a pasta `docs/` saiu (os endereços dela levam aos novos). As páginas de metainformação (o leia-me, o perfil, estas diretrizes e as outras) se relacionam (hreflang) só com as traduções delas no próprio site. No senajg.com.br, o `LEIAME` é o texto principal e o `README`, o espelho dele em inglês, cada um ligado ao outro: o GitHub só reconhece o nome `README` como leia-me de uma pasta (teste de 02/12/2026); o perfil em português é o `PORTFÓLIO-(PROFILE)`. Cada leia-me descreve o site e cita todos os arquivos dos agentes de IA.
 5. **As cópias:**
@@ -186,5 +186,5 @@ Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cie
 ## 10. O nome e o lugar destas diretrizes
 
 1. Elas se chamam "Importante: Diretrizes inquebráveis" (em inglês, "IMPORTANT: Unbreakable Guidelines").
-2. Elas abrem o `AGENTS.md`, o `CLAUDE.md`, o `GEMINI.md`, o `CODEX.md`, o `.github/copilot-instructions.md` e, no privado, o `VERSIONING.md`, e onde mais devam ficar.
+2. Elas abrem o `AGENTS.md`, o `CLAUDE.md`, o `GEMINI.md`, o `.github/copilot-instructions.md` e, no privado, o `VERSIONING.md`, e onde mais devam ficar.
 3. Nesses arquivos, elas vêm primeiro em inglês e depois em português do Brasil.

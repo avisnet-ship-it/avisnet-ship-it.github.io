@@ -11,7 +11,7 @@ Sena JG is a professional, practicing Information Technology Analyst and a Compu
 
 # Continuation of `AGENTS.md`
 
-> **This is the continuation of `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `CODEX.md` and `.github/copilot-instructions.md`, which stay under 32 KiB (the author's decision, 2026-12-01).**
+> **This is the continuation of `AGENTS.md`, `CLAUDE.md`, `GEMINI.md` and `.github/copilot-instructions.md`, which stay under 32 KiB (the author's decision, 2026-12-01).**
 >
 > 1. It holds, word for word and in the original order, what did not fit in those files.
 > 2. Claude Code and Gemini CLI load it through the import on the last line of those files; any other agent reads it before any task that those files do not cover.
@@ -73,7 +73,7 @@ Sena JG is a professional, practicing Information Technology Analyst and a Compu
    3. `GEMINI.md`: read by Gemini CLI;
    4. `.github/copilot-instructions.md`: read by GitHub Copilot, in this exact folder, with this exact name and case.
    5. **Update of 2026-12-01 (the author's decision):** each of these files stays under 32 KiB, because Codex reads at most 32 KiB of the instruction files and cuts the rest without any warning. What does not fit goes, in order of importance and word for word, to `AGENTS.continuation.md`, at the root of the repository, which the four files reference; Claude Code and Gemini CLI load it through the import `@./AGENTS.continuation.md`, on their last line. Each file has its mirror in Portuguese, with the exact translation (`<NAME>-PORTUGUESE.md` and `AGENTS-PORTUGUESE.continuation.md`), and its `.html` and `.txt`.
-   6. **Update of 2026-12-08 (the author's decision):** `CODEX.md`, with the same text, also for Codex: "Vai ter o codex.md." ("There will be the codex.md."). Codex itself reads `AGENTS.md`.
+   6. **Update of 2026-12-08 (the author's decision):** there is no `CODEX.md`. Codex reads `AGENTS.md`: "Codex reads `AGENTS.md` files before doing any work." (https://learn.chatgpt.com/docs/agent-configuration/agents-md). A copy, `CODEX.md`, existed only in v4.11.0, by an earlier decision of the same day; it left in v4.12.0: "deixe que AGENTS.md já resolve a questão e não precisa do CODEX.md. Pode ser apagado então." ("let AGENTS.md settle the matter; CODEX.md is not needed. It can be deleted, then.")
 3. **The readme, the files for people:**
    1. `README.md`: in English.
       1. It is the canonical text for writing: every change starts in it.
@@ -108,7 +108,7 @@ Sena JG is a professional, practicing Information Technology Analyst and a Compu
       3. on senajg.com.br, `LEIAME` is the main text, and `README` is its mirror in English;
       4. these guidelines also have the `.html`, which can be indexed; on senajg.com, the main one is `IMPORTANT.md`, and the translations are `IMPORTANT-<LANGUAGE>.md`, at the root;
       5. the hreflang tags link only pages of the same website.
-      6. the AI agent files are only in English, with the header in English; each one has a mirror in Portuguese, with the exact translation: `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `CODEX-PORTUGUESE.md` and `.github/copilot-instructions-portuguese.md`.
+      6. the AI agent files are only in English, with the header in English; each one has a mirror in Portuguese, with the exact translation: `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md` and `.github/copilot-instructions-portuguese.md`.
    9. Update of 2026-12-02 (the author's decision): no published address disappears. When a published page or file changes its name or leaves, the website's 404 page takes the old address to the new one, with the query and the fragment; the private repository's `tools/confere_enderecos.js` checks this at every change.
    10. Update of 2026-12-02 (the author's decision: "fica DEFINIDO ASSIM"): on senajg.com, each translation of the readme and of the profile is in `translations/<code>/` (`README.md` and `PROFILE.md`, with the `.txt` and the `.html`, the canonical page of the language), as in the market standard; at the root, `README-<LANGUAGE>` and `PROFILE-<LANGUAGE>` are mere copies of each translation, and the `docs/` folder left (its addresses lead to the new ones). The meta-information pages (the readme, the profile, these guidelines and the others) relate (hreflang) only to their translations on the same website. On senajg.com.br, `LEIAME` is the main text and `README` its mirror in English, each one linked to the other: GitHub only recognizes the name `README` as a folder's readme (test of 2026-12-02); the profile in Portuguese is `PORTFÓLIO-(PROFILE)`. Each readme describes the website and cites all the AI agent files.
 5. **The copies:**
@@ -137,5 +137,5 @@ Sena JG is a professional, practicing Information Technology Analyst and a Compu
 ## 10. The name and the place of these guidelines
 
 1. They are called "IMPORTANT: Unbreakable Guidelines" (in Portuguese, "Importante: Diretrizes inquebráveis").
-2. They open `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `CODEX.md`, `.github/copilot-instructions.md` and, in the private repository, `VERSIONING.md`, and wherever else they belong.
+2. They open `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md` and, in the private repository, `VERSIONING.md`, and wherever else they belong.
 3. In those files, they come first in English and then in Brazilian Portuguese.

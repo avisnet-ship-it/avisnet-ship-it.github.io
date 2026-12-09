@@ -155,8 +155,8 @@ Instructions for AI agents: Claude and the other coding assistants
 ------------------
 
 1. Claude Code reads CLAUDE.md automatically at the start of every session (the CLAUDE.md convention).
-2. This text is the same in five files: AGENTS.md, CLAUDE.md, GEMINI.md, CODEX.md and .github/copilot-instructions.md (CODEX.md since 2026-12-08, by the author's decision: "Vai ter o codex.md." ("There will be the codex.md.")).
-3. These files are only in English. Each one has a mirror in Portuguese, with the exact translation: AGENTS-PORTUGUESE.md, CLAUDE-PORTUGUESE.md, GEMINI-PORTUGUESE.md, CODEX-PORTUGUESE.md and .github/copilot-instructions-portuguese.md (the author's decision, 2026-11-30).
+2. This text is the same in four files: AGENTS.md, CLAUDE.md, GEMINI.md and .github/copilot-instructions.md. There is no CODEX.md: Codex reads AGENTS.md (the author's decision, 2026-12-08).
+3. These files are only in English. Each one has a mirror in Portuguese, with the exact translation: AGENTS-PORTUGUESE.md, CLAUDE-PORTUGUESE.md, GEMINI-PORTUGUESE.md and .github/copilot-instructions-portuguese.md (the author's decision, 2026-11-30).
 
 The continuation of this file
 =============================

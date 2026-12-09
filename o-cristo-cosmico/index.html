@@ -83,20 +83,6 @@
     ]
   }
   </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "VideoObject",
-    "name": "O Cristo Cósmico — Quem ficará na Nova Terra (trailer, 3 min)",
-    "description": "O trailer do livro O Cristo Cósmico, de Sena JG: 3 minutos de viagem intergaláctica, com legendas.",
-    "thumbnailUrl": "https://senajg.com.br/o-cristo-cosmico/assets/video-capa-1280.webp",
-    "uploadDate": "2026-11-07T08:15:20-03:00",
-    "duration": "PT3M19S",
-    "embedUrl": "https://www.youtube.com/embed/ilPsQkvPU5w",
-    "url": "https://www.youtube.com/watch?v=ilPsQkvPU5w",
-    "inLanguage": "pt-BR"
-  }
-  </script>
 
   <style>
     :root {
@@ -265,6 +251,12 @@
     .video-play:hover .video-icone .fundo, .video-play:focus-visible .video-icone .fundo { fill: #cc0000; }
     .video-play:focus-visible { outline: 3px solid var(--ciano); outline-offset: -3px; }
     .video-legenda { margin: 0.9rem 0 0; text-align: center; font-size: 0.95rem; color: var(--texto-suave); }
+    /* o botão da página de exibição do trailer, embaixo da janela (v4.12.0; o autor, 08/12/2026: "vai ter algum dispositivo do
+       lado ou embaixo que pula para a página do trailer"), no chip dourado do cartão da série; os dados do vídeo para o Google
+       ficam só na página do trailer */
+    .video-teatro { margin: 0.9rem 0 0; text-align: center; }
+    .video-teatro .chip { gap: 0.55rem; }
+    .video-teatro svg { width: 1.15em; height: 1.15em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
     /* o título do trailer, quando não cabe numa linha, quebra antes de "e entenda" / "and understand" (decisão do autor); no
        celular, a letra diminui um pouco, para cada parte caber numa linha, e os traços dos lados saem */
     #titulo-video .parte { display: inline-block; }
@@ -496,6 +488,7 @@
         </button>
       </div>
       <p class="video-legenda">Trailer de 3 min 19 s, com legendas</p>
+      <p class="video-teatro"><a class="chip" href="trailer/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>Assistir em tela grande</span></a></p>
       <script>
         // a fachada do trailer: no clique, troca a capa pelo player do YouTube (o endereço sem cookies), já tocando
         document.querySelectorAll('.video-quadro[data-video]').forEach(function (q) {
