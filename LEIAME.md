@@ -34,7 +34,7 @@ Os quatro repositórios, na ordem oficial:
 
 ## Versão
 
-1. Versão atual: **v4.12.0** (SenaJG-rev.120), de 08/12/2026.
+1. Versão atual: **v4.13.0** (SenaJG-rev.122), de 08/12/2026.
 2. Cada versão tem uma página de Release neste repositório, com o resumo do que mudou: <https://github.com/avisnet-ship-it/avisnet-ship-it.github.io/releases>.
 3. O processo de versão (tags, branches e Releases) está no `VERSIONING.md` do repositório privado do projeto, `avisnet-ship-it/privado`.
 4. Os arquivos dos agentes de IA daqui lembram os agentes de lê-lo antes de agir.

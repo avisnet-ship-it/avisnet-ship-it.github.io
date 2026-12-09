@@ -66,6 +66,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://senajg.com/succeed-on-kindle/" />
   </url>
   <url>
+    <loc>https://senajg.com.br/sobre/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://senajg.com.br/sobre/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://senajg.com/about/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://senajg.com/chi-sono/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://senajg.com/about/" />
+  </url>
+  <url>
     <loc>https://senajg.com.br/LEIAME.html</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://senajg.com.br/LEIAME.html" />
