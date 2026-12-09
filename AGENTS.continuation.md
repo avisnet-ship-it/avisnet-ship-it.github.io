@@ -139,3 +139,14 @@ Sena JG is a professional, practicing Information Technology Analyst and a Compu
 1. They are called "IMPORTANT: Unbreakable Guidelines" (in Portuguese, "Importante: Diretrizes inquebráveis").
 2. They open `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md` and, in the private repository, `VERSIONING.md`, and wherever else they belong.
 3. In those files, they come first in English and then in Brazilian Portuguese.
+
+## 11. Roadmap, goal and feature: what goes where
+
+1. The roadmap holds the objectives in general: each item is something we want to do or achieve (the author's decision, 2026-12-09).
+2. A goal is an objective achieved and a great feat, like a goal in football.
+3. Every objective achieved becomes a goal, but not every completed roadmap item becomes a goal.
+   1. A small item, once completed, is just a completed roadmap item. The author's example: "Colocar um tracinho estético em cada página." ("Putting a small aesthetic dash on every page."). Once it is done, "não é um goal, nem um grande goal" ("it is not a goal, nor a big goal").
+   2. An item that is a great feat, once completed, becomes a goal at the same time. The author's example: "multiplicar as minhas impressões por 10 de novo e aumentar meu número de conversões" ("multiplying my impressions by 10 again and increasing my number of conversions").
+4. Not every goal has or had a matching roadmap item.
+5. The same thing can be, at the same time, a roadmap item, a goal and a feature.
+6. In the private repository, the objectives are in `ROADMAP.md`; the goals, in `docs/GOALS.md`, each with its record in `docs/goals/`; the features, in `FEATURES.md`. The full explanation, in the author's own words, opens `ROADMAP.md` and `docs/GOALS.md`.

@@ -194,3 +194,15 @@ Leia isto primeiro. São as diretrizes inquebráveis do autor.
 1. Elas se chamam "Importante: Diretrizes inquebráveis" (em inglês, "IMPORTANT: Unbreakable Guidelines").
 2. Elas abrem o AGENTS.md, o CLAUDE.md, o GEMINI.md, o .github/copilot-instructions.md e, no privado, o VERSIONING.md, e onde mais devam ficar.
 3. Nesses arquivos, elas vêm primeiro em inglês e depois em português do Brasil.
+
+11. Roadmap, goal e feature: o que vai em cada um
+-------------------------------------------------
+
+1. O roadmap são as metas em geral: cada item é algo que queremos fazer ou alcançar (decisão do autor, 09/12/2026).
+2. O goal é uma meta alcançada e é um grande feito, como o gol no futebol.
+3. Toda meta alcançada vira um goal, mas nem todo item do roadmap cumprido vira um goal.
+   1. O item pequeno, cumprido, é só um item do roadmap cumprido. O exemplo do autor: "Colocar um tracinho estético em cada página." Quando termina, "não é um goal, nem um grande goal".
+   2. O item que é um grande feito, cumprido, vira um goal ao mesmo tempo. O exemplo do autor: "multiplicar as minhas impressões por 10 de novo e aumentar meu número de conversões".
+4. Nem todo goal tem ou teve um item do roadmap correspondente.
+5. Uma mesma coisa pode ser, ao mesmo tempo, item do roadmap, goal e feature (funcionalidade).
+6. No privado, as metas ficam no ROADMAP.md; os goals, no docs/GOALS.md, cada um com o seu registro em docs/goals/; as funcionalidades, no FEATURES.md. A explicação inteira, com as palavras do autor, abre o ROADMAP.md e o docs/GOALS.md.

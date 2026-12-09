@@ -11,6 +11,13 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 
 Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cientista da Computação por formação, além de escritor em temas de Ciência, Filosofia e Artes, tendo sido um autor visionário, descrevendo com décadas de antecedência muita coisa que veio a ser descoberta, inventada ou conjecturada só depois.
 
+# ORDEM EXPRESSA: ler a continuação deste arquivo antes de qualquer tarefa
+
+> Decisão do autor, 09/12/2026: "tem que ser uma ordem expressa para ler o continuation, e todo o arquivo de agents.md tem que ter o seu continuation."
+
+1. Antes de qualquer tarefa, todo agente (o Claude, o Codex, o Gemini, o GitHub Copilot e qualquer outro) lê o [`AGENTS.continuation.md`](AGENTS.continuation.md), na raiz do repositório; em português, o [`AGENTS-PORTUGUESE.continuation.md`](AGENTS-PORTUGUESE.continuation.md). A continuação faz parte destas instruções.
+2. Todo `AGENTS.md`, em cada um dos quatro repositórios, tem a sua continuação.
+
 # REGRA ULTRAURGENTE: toda mudança de página vai na hora para os sitemaps
 
 > Decisão do autor, 08/12/2026: "Toda página que muda e tiver reflexo no sitemap.xml, nos 2 sites que existem, os reflexos têm que ser espelhados com urgência assim que houver a mudança." O motivo: "eu não quero ser enquadrado no shadow ban ou ser desenquadrado das normas vigentes do sitemap e do Google Search Console."
@@ -157,8 +164,8 @@ Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cie
 
 1. Este arquivo fica abaixo de 32 KiB, porque o Codex lê no máximo 32 KiB dos arquivos de instruções e corta o resto sem nenhum aviso (relato openai/codex#13386, ainda aberto).
 2. O que não coube está no `AGENTS.continuation.md`, palavra por palavra, escolhido por ordem de importância.
-3. O Claude Code e o Gemini CLI o carregam sozinhos, pelo import da última linha. Qualquer outro agente (Codex, GitHub Copilot) o lê antes de qualquer tarefa que este arquivo não cubra.
-4. Ele guarda as diretrizes 2, 3, 4, 5, 8 e 10.
+3. O Claude Code e o Gemini CLI o carregam sozinhos, pelo import da última linha. Qualquer outro agente (Codex, GitHub Copilot) o lê antes de qualquer tarefa que este arquivo não cubra. **Atualização de 09/12/2026 (decisão do autor):** todo agente o lê antes de qualquer tarefa, pela ordem expressa no começo deste arquivo.
+4. Ele guarda as diretrizes 2, 3, 4, 5, 8, 10 e 11.
 5. Cada arquivo dos agentes de IA tem o seu espelho em português, com a tradução exata, e o seu `.html` e o seu `.txt`.
 
 @./AGENTS-PORTUGUESE.continuation.md

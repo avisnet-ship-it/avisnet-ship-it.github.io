@@ -9,6 +9,13 @@ Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
 
 Sena JG is a professional, practicing Information Technology Analyst and a Computer Scientist by training, as well as a writer on Science, Philosophy and the Arts, and a visionary author who described, decades in advance, much that was only later discovered, invented or conjectured.
 
+# EXPRESS ORDER: read the continuation of this file before any task
+
+> The author's decision, 2026-12-09: "tem que ser uma ordem expressa para ler o continuation, e todo o arquivo de agents.md tem que ter o seu continuation." ("it has to be an express order to read the continuation, and every agents.md file has to have its continuation.")
+
+1. Before any task, every agent (Claude, Codex, Gemini, GitHub Copilot and any other) reads [`AGENTS.continuation.md`](AGENTS.continuation.md), at the root of the repository; in Portuguese, [`AGENTS-PORTUGUESE.continuation.md`](AGENTS-PORTUGUESE.continuation.md). The continuation is part of these instructions.
+2. Every `AGENTS.md`, in each of the four repositories, has its continuation.
+
 # ULTRA-URGENT RULE: every page change goes into the sitemaps at once
 
 > The author's decision, 2026-12-08: "Toda página que muda e tiver reflexo no sitemap.xml, nos 2 sites que existem, os reflexos têm que ser espelhados com urgência assim que houver a mudança." ("Every page that changes and is reflected in sitemap.xml, on the 2 existing sites, must have that reflection mirrored urgently, as soon as the change happens.") The reason: "eu não quero ser enquadrado no shadow ban ou ser desenquadrado das normas vigentes do sitemap e do Google Search Console." ("I do not want to be shadow-banned or fall outside the current rules of the sitemap and of Google Search Console.")
@@ -155,8 +162,8 @@ Sena JG is a professional, practicing Information Technology Analyst and a Compu
 
 1. This file stays under 32 KiB, because Codex reads at most 32 KiB of the instruction files and cuts the rest without any warning (openai/codex#13386, still open).
 2. What did not fit is in `AGENTS.continuation.md`, word for word, chosen in order of importance.
-3. Claude Code and Gemini CLI load it automatically, through the import on the last line. Any other agent (Codex, GitHub Copilot) reads it before any task that this file does not cover.
-4. It holds the guidelines 2, 3, 4, 5, 8 and 10.
+3. Claude Code and Gemini CLI load it automatically, through the import on the last line. Any other agent (Codex, GitHub Copilot) reads it before any task that this file does not cover. **Update of 2026-12-09 (the author's decision):** every agent reads it before any task, by the express order at the top of this file.
+4. It holds the guidelines 2, 3, 4, 5, 8, 10 and 11.
 5. Every AI agent file has its mirror in Portuguese, with the exact translation, and its `.html` and `.txt`.
 
 @./AGENTS.continuation.md
