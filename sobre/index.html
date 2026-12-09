@@ -155,6 +155,24 @@
     @media (prefers-reduced-motion: reduce) { .autor-moldura a:hover img, .autor-moldura a:focus-visible img { transform: none; transition: none; } }
   </style>
   <script src="/assets/seta-voltar.js" defer></script>
+  <style>
+    /* o link da página Sobre o autor, embaixo do "Sena JG", em todas as páginas (o autor, 09/12/2026: "Embaixo de Sena JG";
+       "por sim o link no vazio sem empurrar nada."; "Em todas as páginas vai ter. decidi."). Altura fixa e margem de baixo
+       negativa do mesmo tanto: o link ocupa zero na página, fica por cima do vazio, e nada desce */
+    /* na página inicial e no Cotidiano: o chip dourado, embaixo do título; no celular, no meio, embaixo do título */
+    .pagina > .sobre-autor { margin: 0.6rem 0 0; }
+    .pagina > .sobre-autor a { display: inline-block; padding: 0.3rem 0.95rem; border: 1px solid rgba(241, 192, 59, 0.7); border-radius: 999px;
+      color: #f1c03b; font-size: 0.85rem; font-weight: 700; line-height: 1.2; letter-spacing: 0.03em; text-decoration: none; }
+    .pagina > .sobre-autor a:hover { background: rgba(241, 192, 59, 0.12); }
+    @media (min-width: 760px) { .pagina > .sobre-autor { position: relative; z-index: 2; height: 1.8rem; margin: 0.6rem 0 -2.4rem; text-align: left; } }
+    /* nas páginas dos livros, do trailer e Sobre o autor: a linha de baixo do bloco "Sena JG", no estilo do contato, solta
+       embaixo dele (fora do fluxo da página: nada desce, nem quando o "Sena JG" e o contato ficam lado a lado) */
+    .marca-bloco { position: relative; }
+    .marca-bloco > .sobre-autor { position: absolute; left: 0; top: 100%; z-index: 2; margin: 0.1rem 0 0; font-size: 0.8rem; line-height: 1rem;
+      text-align: left; white-space: nowrap; }
+    .marca-bloco > .sobre-autor a { color: inherit; text-decoration: underline; text-underline-offset: 0.15em; }
+    @media (max-width: 568px), (min-width: 761px) and (max-width: 800px) { .marca-bloco > .sobre-autor { position: static; } }
+  </style>
 </head>
 <body>
 <canvas id="cosmos" aria-hidden="true"></canvas>
@@ -173,6 +191,7 @@
     <div class="marca-bloco">
       <a class="marca" href="/">Sena JG</a>
       <p class="contato">Contato: <a href="mailto:Sena%20JG%20%3Ccontato@senajg.com.br%3E">contato@senajg.com.br</a></p>
+      <p class="sobre-autor"><a href="./" aria-current="page">Sobre o autor</a></p>
     </div>
     <nav class="idiomas" aria-label="Idioma">
       <a href="https://senajg.com/chi-sono/" hreflang="it" lang="it">
