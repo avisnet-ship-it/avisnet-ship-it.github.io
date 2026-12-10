@@ -74,6 +74,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://senajg.com/about/" />
   </url>
   <url>
+    <loc>https://senajg.com.br/mensagem/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://senajg.com.br/mensagem/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://senajg.com/message/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://senajg.com/messaggio/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://senajg.com/message/" />
+  </url>
+  <url>
     <loc>https://senajg.com.br/LEIAME.html</loc>
     <lastmod>2026-12-10</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://senajg.com.br/LEIAME.html" />

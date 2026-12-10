@@ -61,7 +61,19 @@
     }
     frente.appendChild(cont);
     var bot = el('div', 'vs-botoes');
-    if (cfg.formspree) { var bm = el('button', 'vs-botao vs-msg', T.msg); bm.type = 'button'; bot.appendChild(bm); }
+    // o botão Mensagem (desde a prévia rev135): abre, dentro da janela, o formulário do assets/mensagem.js (nome, e-mail
+    // opcional e mensagem), com a origem "janela da versão" e a página de onde a janela foi aberta
+    if (window.SenaMsg && window.SenaMsg.textos) {
+      var bm = el('button', 'vs-botao vs-msg', T.msg); bm.type = 'button'; bot.appendChild(bm);
+      bm.addEventListener('click', function () {
+        if (!frente.querySelector('.msg-form')) {
+          var fm = window.SenaMsg.cria('completo', 'janela da versão – ' + location.hostname + location.pathname);
+          fm.classList.add('vs-form'); frente.insertBefore(fm, bot);
+        }
+        frente.classList.add('com-msg'); bm.hidden = true;
+        var c = frente.querySelector('.vs-form [name="nome"]'); if (c) c.focus({ preventScroll: true });
+      });
+    }
     var bok = el('button', 'vs-botao vs-ok', T.ok); bok.type = 'button'; bot.appendChild(bok);
     frente.appendChild(bot);
     if (cfg.musica) frente.appendChild(el('p', 'vs-credito', T.musica));
