@@ -28,6 +28,10 @@ Decisão do autor, 08/12/2026: "Toda página que muda e tiver reflexo no sitemap
    3. as marcas de idioma (xhtml:link) acompanham as páginas, nos dois sitemaps.
 2. Antes de enviar, o agente confere os dois sitemaps pelas regras oficiais, com o tools/confere_sitemaps.py (o docs/runbook.md do repositório privado, seção 6).
 3. A regra do Google: "The <lastmod> value should reflect the date and time of the last significant update to the page." (https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)
+4. Atualização de 10/12/2026, às 17h22 (UTC−3) (decisão do autor): a acurácia do sitemap é muito importante, e ele fica sempre em dia com o que está no ar. O autor: "a acurácia é muito importante quanto ao sitemap e mantê-lo online." Por isso:
+   1. a conferência dos sitemaps (tools/confere_sitemaps.py) roda por último, depois de tudo que muda arquivos (inclusive o tools/sobe_versao.py e o tools/gen_leia_me.py), e de novo logo antes do envio; com qualquer "a conferir", nada é enviado;
+   2. o sitemap enviado descreve o que vai estar no ar depois do envio, nem mais nem menos: as páginas da prévia que ainda não foram publicadas não entram;
+   3. o que aconteceu na v5.1.0 (rev.134), para não se repetir: docs/errata.md, nº 17, no repositório privado.
 
 Regra básica: publicar primeiro, verificar depois
 =================================================

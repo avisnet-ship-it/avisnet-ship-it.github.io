@@ -72,6 +72,13 @@ Co-developed-by: Anthropic Claude Opus 5.5 &lt;noreply@anthropic.com&gt;
 </li>
 <li>Before sending, the agent checks the two sitemaps against the official rules, with <code>tools/confere_sitemaps.py</code> (the private repository's <code>docs/runbook.md</code>, section 6).</li>
 <li>Google's rule: &quot;The <code>&lt;lastmod&gt;</code> value should reflect the date and time of the last significant update to the page.&quot; (https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)</li>
+<li><strong>Update of 2026-12-10, at 17:22 (UTC−3) (the author's decision): the accuracy of the sitemap matters a great deal, and it always matches what is live.</strong> The author: &quot;a acurácia é muito importante quanto ao sitemap e mantê-lo online.&quot; (&quot;accuracy matters a great deal for the sitemap, and keeping it live.&quot;) So:
+<ol>
+<li>the sitemap check (<code>tools/confere_sitemaps.py</code>) runs <strong>last</strong>, after everything that changes files (including <code>tools/sobe_versao.py</code> and <code>tools/gen_leia_me.py</code>), and again right before sending; with any &quot;to check&quot; (&quot;a conferir&quot;), nothing is sent;</li>
+<li>the sitemap that is sent describes what will be live after sending, no more and no less: preview pages not yet published stay out;</li>
+<li>what happened in v5.1.0 (rev.134), so it does not happen again: <code>docs/errata.md</code>, no. 17, in the private repository.</li>
+</ol>
+</li>
 </ol>
 <h1>Basic rule: publish first, verify later</h1>
 <blockquote>

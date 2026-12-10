@@ -71,6 +71,13 @@ Co-developed-by: Anthropic Claude Opus 5.5 &lt;noreply@anthropic.com&gt;
 </li>
 <li>Antes de enviar, o agente confere os dois sitemaps pelas regras oficiais, com o <code>tools/confere_sitemaps.py</code> (o <code>docs/runbook.md</code> do repositório privado, seção 6).</li>
 <li>A regra do Google: &quot;The <code>&lt;lastmod&gt;</code> value should reflect the date and time of the last significant update to the page.&quot; (https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)</li>
+<li><strong>Atualização de 10/12/2026, às 17h22 (UTC−3) (decisão do autor): a acurácia do sitemap é muito importante, e ele fica sempre em dia com o que está no ar.</strong> O autor: &quot;a acurácia é muito importante quanto ao sitemap e mantê-lo online.&quot; Por isso:
+<ol>
+<li>a conferência dos sitemaps (<code>tools/confere_sitemaps.py</code>) roda <strong>por último</strong>, depois de tudo que muda arquivos (inclusive o <code>tools/sobe_versao.py</code> e o <code>tools/gen_leia_me.py</code>), e de novo logo antes do envio; com qualquer &quot;a conferir&quot;, nada é enviado;</li>
+<li>o sitemap enviado descreve o que vai estar no ar depois do envio, nem mais nem menos: as páginas da prévia que ainda não foram publicadas não entram;</li>
+<li>o que aconteceu na v5.1.0 (rev.134), para não se repetir: <code>docs/errata.md</code>, nº 17, no repositório privado.</li>
+</ol>
+</li>
 </ol>
 <h1>Regra básica: publicar primeiro, verificar depois</h1>
 <blockquote>

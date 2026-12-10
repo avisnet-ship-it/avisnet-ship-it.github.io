@@ -26,6 +26,10 @@ The author's decision, 2026-12-08: "Toda página que muda e tiver reflexo no sit
    3. the language tags (xhtml:link) follow the pages, in both sitemaps.
 2. Before sending, the agent checks the two sitemaps against the official rules, with tools/confere_sitemaps.py (the private repository's docs/runbook.md, section 6).
 3. Google's rule: "The <lastmod> value should reflect the date and time of the last significant update to the page." (https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)
+4. Update of 2026-12-10, at 17:22 (UTC−3) (the author's decision): the accuracy of the sitemap matters a great deal, and it always matches what is live. The author: "a acurácia é muito importante quanto ao sitemap e mantê-lo online." ("accuracy matters a great deal for the sitemap, and keeping it live.") So:
+   1. the sitemap check (tools/confere_sitemaps.py) runs last, after everything that changes files (including tools/sobe_versao.py and tools/gen_leia_me.py), and again right before sending; with any "to check" ("a conferir"), nothing is sent;
+   2. the sitemap that is sent describes what will be live after sending, no more and no less: preview pages not yet published stay out;
+   3. what happened in v5.1.0 (rev.134), so it does not happen again: docs/errata.md, no. 17, in the private repository.
 
 Basic rule: publish first, verify later
 =======================================
