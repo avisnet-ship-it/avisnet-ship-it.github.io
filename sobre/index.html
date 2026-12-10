@@ -106,13 +106,14 @@
     .cartaz .nome { margin-top: 0.45rem; font-family: var(--fonte-display); font-size: clamp(2rem, 6.5vw, 3.2rem); line-height: 1.15; color: #fff;
                     text-shadow: 0 0 26px rgba(79, 209, 232, 0.45), 0 2px 0 var(--fundo); }
 
-    /* a foto redonda do autor com a moldura dourada (a mesma da página da Solução) */
+    /* a foto redonda do autor com a moldura dourada em 3D (a imagem da moldura: assets/autor/moldura-ouro-3d) */
     .autor-moldura { position: relative; width: min(280px, 70%); margin: 1.2rem auto 2.4rem; }
     .autor-moldura a { display: block; border-radius: 50%; text-decoration: none; }
     .autor-moldura img { display: block; width: 100%; height: auto; padding: 6%; position: relative; z-index: 1; border-radius: 50%; }
     .autor-moldura::before, .autor-moldura::after { content: ""; position: absolute; border-radius: 50%; pointer-events: none; }
     .autor-moldura::before { inset: 1%; box-shadow: 0 26px 50px -18px rgba(15, 42, 107, 0.45), 0 0 70px -6px rgba(246, 215, 122, 0.85); }
-    .autor-moldura::after { inset: -3%; border: 1.5px solid var(--ouro-vivo); box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.55), 0 0 0 7px rgba(184, 134, 11, 0.45); z-index: 2; }
+    .autor-moldura::after { inset: -10%; z-index: 2; background: url(/assets/autor/moldura-ouro-3d.png) center / 100% 100% no-repeat;
+                            background-image: image-set(url(/assets/autor/moldura-ouro-3d.webp) type("image/webp"), url(/assets/autor/moldura-ouro-3d.png) type("image/png")); }
     .autor-moldura a:hover img, .autor-moldura a:focus-visible img { transform: scale(1.02); transition: transform 0.4s ease; }
 
     /* o texto do autor */
