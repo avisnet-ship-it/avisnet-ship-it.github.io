@@ -311,6 +311,47 @@
     .marca-bloco > .sobre-autor a { color: inherit; text-decoration: underline; text-underline-offset: 0.15em; }
     @media (max-width: 352px) { .marca-bloco > .sobre-autor { position: static; } }
   </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap">
+  <style>
+    /* a versão do site (v5.1.0, prévia rev134): a pílula acima de Sena JG, com moldura transparente e cantos ovais,
+       em negrito e letra futurista (Orbitron); ao clicar, abre a janela da versão (assets/versao-site.js) */
+    .versao-pilula { display: inline-block; margin: 0 0 0.55rem; padding: 0.32em 1.05em; border: 1.5px solid #8fd3ff; border-radius: 999px;
+      background: rgba(0, 0, 12, 0.42); color: #8fd3ff; font: 700 0.72rem/1.2 Orbitron, "Arial Black", Arial, sans-serif; letter-spacing: 0.06em;
+      cursor: pointer; box-shadow: 0 0 10px -2px #8fd3ff, inset 0 0 8px -4px #8fd3ff; transition: box-shadow 0.3s, background 0.3s; }
+    .versao-pilula:hover, .versao-pilula:focus-visible { background: rgba(255, 255, 255, 0.1); box-shadow: 0 0 16px 0 #8fd3ff, inset 0 0 10px -3px #8fd3ff; outline: none; }
+    .pagina > .versao-pilula { position: relative; z-index: 3; }
+    @media (min-width: 760px) { .pagina > .versao-pilula { display: table; margin: 0.2rem 0 0.45rem; } }
+    .marca-bloco { margin-top: 1.9rem; }   /* Sena JG desce um pouquinho, para a pílula caber acima */
+    .marca-bloco > .versao-pilula { position: absolute; left: 0; bottom: 100%; z-index: 3; margin: 0 0 0.3rem; white-space: nowrap; }
+    html.vs-sem-rolagem { overflow: hidden; }
+    .vs-janela { position: fixed; inset: 0; z-index: 2147483000; }
+    .vs-escuro { position: absolute; inset: 0; background: rgba(2, 6, 24, 0.72); opacity: 0; }
+    .vs-caixa { position: fixed; overflow: hidden; box-sizing: border-box; border: 1.5px solid rgba(143, 211, 255, 0.55);
+      box-shadow: 0 0 40px rgba(60, 140, 255, 0.45), inset 0 0 60px rgba(40, 120, 255, 0.25); background: #020a2a; }
+    .vs-ceu { position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 20%, #1b4fd8 0%, #0a1f78 35%, #040c3a 70%, #01041a 100%); }
+    .vs-ceu::after { content: ""; position: absolute; inset: 0; opacity: 0.7;
+      background-image: radial-gradient(1px 1px at 12% 18%, #fff, transparent), radial-gradient(1px 1px at 72% 34%, #cfe4ff, transparent),
+        radial-gradient(1.5px 1.5px at 38% 76%, #fff, transparent), radial-gradient(1px 1px at 88% 82%, #fff, transparent),
+        radial-gradient(1px 1px at 55% 12%, #e6f0ff, transparent), radial-gradient(1.5px 1.5px at 22% 58%, #fff, transparent); }
+    .vs-jgs { position: absolute; left: 0; top: 0; object-fit: cover; border-radius: 18px; opacity: 0.9; will-change: transform; }
+    .vs-parado { position: absolute; inset: 0; background: center / cover no-repeat; display: none; }
+    .vs-caixa.sem-placa .vs-parado { display: block; }
+    .vs-cubos { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .vs-frente { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.9rem;
+      padding: 1.5rem; box-sizing: border-box; text-align: center; color: #e8f2ff; text-shadow: 0 2px 12px rgba(0, 0, 20, 0.9); overflow: auto; }
+    .vs-versao { margin: 0; font: 700 clamp(0.85rem, 2vw, 1.15rem) Orbitron, Arial, sans-serif; letter-spacing: 0.08em; color: #8fd3ff; }
+    .vs-nome { margin: 0; font: 700 clamp(2.2rem, 7vw, 4.6rem)/1 Orbitron, Arial, sans-serif; letter-spacing: 0.06em; color: #fff; }
+    .vs-lema { margin: 0; max-width: 46rem; font: 600 clamp(0.95rem, 2.2vw, 1.3rem)/1.45 Raleway, Arial, sans-serif; }
+    .vs-contato { margin-top: 0.6rem; }
+    .vs-contato-t { margin: 0 0 0.25rem; font: 700 0.95rem Orbitron, Arial, sans-serif; letter-spacing: 0.08em; }
+    .vs-email { font: 700 clamp(1rem, 2.4vw, 1.3rem) Raleway, Arial, sans-serif; color: #f1c03b; text-decoration: none; }
+    .vs-email:hover, .vs-email:focus-visible { text-decoration: underline; }
+    .vs-botoes { display: flex; gap: 0.8rem; margin-top: 0.6rem; }
+    .vs-botao { min-width: 6.5rem; padding: 0.55em 1.4em; border: 1.5px solid #8fd3ff; border-radius: 999px; background: rgba(10, 40, 120, 0.55);
+      color: #e8f2ff; font: 700 0.95rem Orbitron, Arial, sans-serif; letter-spacing: 0.08em; cursor: pointer; }
+    .vs-botao:hover, .vs-botao:focus-visible { background: rgba(40, 100, 230, 0.7); outline: none; box-shadow: 0 0 14px #8fd3ff; }
+    .vs-credito { position: absolute; bottom: 0.6rem; left: 0; right: 0; margin: 0; font: 0.7rem Raleway, Arial, sans-serif; opacity: 0.7; }
+  </style>
 </head>
 <body>
 <canvas id="cosmos" aria-hidden="true"></canvas>
@@ -325,6 +366,7 @@
 </svg>
   <div class="barra-idiomas">
     <div class="marca-bloco">
+      <button class="versao-pilula" type="button" data-versao="Versão do site: v5.1.0 (rev.134)">Versão do site: v5.1.0 (rev.134)</button>
       <a class="marca" href="/">Sena JG</a>
       <p class="contato">Contato: <a href="mailto:Sena%20JG%20%3Ccontato@senajg.com.br%3E">contato@senajg.com.br</a></p>
       <p class="sobre-autor"><a href="/sobre/">Sobre o autor</a></p>
@@ -503,5 +545,6 @@
   montar(); iniciar();
 })();
 </script>
+  <script src="/assets/versao-site.js" data-email="contato@senajg.com.br" data-mp4="/assets/video/jgs-logo.mp4" data-webm="/assets/video/jgs-logo.webm" data-musica="/assets/musica/satie-gymnopedie-1.m4a" data-musica1="/assets/musica/satie-gymnopedie-1.ogg" data-parado="/assets/versao-cubos.webp" defer></script>
 </body>
 </html>
