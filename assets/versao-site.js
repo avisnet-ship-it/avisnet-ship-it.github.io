@@ -168,7 +168,10 @@
     function passo(t) {
       if (!vivo) return;
       var dt = t0 ? Math.min(50, t - t0) : 16; t0 = t;
-      var W = caixa.clientWidth, H = caixa.clientHeight, w = W / 2, h = H / 2;
+      var W = caixa.clientWidth, H = caixa.clientHeight;
+      // sem cortar nada: o quadro inteiro, na proporção do próprio vídeo (16:9), cabendo em metade da janela
+      var ar = (v.videoWidth && v.videoHeight) ? v.videoWidth / v.videoHeight : 16 / 9;
+      var w = Math.min(W / 2, (H / 2) * ar), h = w / ar;
       v.style.width = w + 'px'; v.style.height = h + 'px';
       var vel = Math.max(W, H) * 0.035 / 1000; // calmamente: cerca de 3,5% da janela por segundo
       x += dx * vel * dt; y += dy * vel * dt;
