@@ -20,9 +20,9 @@
   var cfg = eu ? eu.dataset : {};
   var lang = (document.documentElement.lang || 'pt').slice(0, 2);
   var T = {
-    pt: { lema: 'Tecnologia em favor da compreensão da filosofia e vivência da espiritualidade para um novo milênio', contato: 'Mantenha contato', msg: 'Mensagem', ok: 'OK', abrir: 'Abrir a janela da versão do site', fechar: 'Fechar', musica: 'Música: Erik Satie, Gymnopédie n.º 1 (CC0, via Wikimedia Commons)' },
-    en: { lema: 'Technology in favor of understanding the philosophy and living the spirituality of a new millennium', contato: 'Keep in touch', msg: 'Message', ok: 'OK', abrir: 'Open the website version window', fechar: 'Close', musica: 'Music: Erik Satie, Gymnopédie No. 1 (CC0, via Wikimedia Commons)' },
-    it: { lema: 'Tecnologia a favore della comprensione della filosofia e del vissuto della spiritualità per un nuovo millennio', contato: 'Restiamo in contatto', msg: 'Messaggio', ok: 'OK', abrir: 'Apri la finestra della versione del sito', fechar: 'Chiudi', musica: 'Musica: Erik Satie, Gymnopédie n. 1 (CC0, via Wikimedia Commons)' }
+    pt: { lema: 'Tecnologia em favor da compreensão da filosofia e vivência da espiritualidade para um novo milênio', contato: 'Mantenha contato', msg: 'Mensagem', ok: 'OK', abrir: 'Abrir a janela da versão do site', fechar: 'Fechar', voltar: 'Voltar', musica: 'Música: Erik Satie, Gymnopédie n.º 1 (CC0, via Wikimedia Commons)' },
+    en: { lema: 'Technology in favor of understanding the philosophy and living the spirituality of a new millennium', contato: 'Keep in touch', msg: 'Message', ok: 'OK', abrir: 'Open the website version window', fechar: 'Close', voltar: 'Back', musica: 'Music: Erik Satie, Gymnopédie No. 1 (CC0, via Wikimedia Commons)' },
+    it: { lema: 'Tecnologia a favore della comprensione della filosofia e del vissuto della spiritualità per un nuovo millennio', contato: 'Restiamo in contatto', msg: 'Messaggio', ok: 'OK', abrir: 'Apri la finestra della versione del sito', fechar: 'Chiudi', voltar: 'Indietro', musica: 'Musica: Erik Satie, Gymnopédie n. 1 (CC0, via Wikimedia Commons)' }
   }[lang] || null;
   if (!T) T = { lema: '', contato: '', msg: '', ok: 'OK', abrir: '', fechar: '', musica: '' };
 
@@ -67,7 +67,9 @@
       var bm = el('button', 'vs-botao vs-msg', T.msg); bm.type = 'button'; bot.appendChild(bm);
       bm.addEventListener('click', function () {
         if (!frente.querySelector('.msg-form')) {
-          var fm = window.SenaMsg.cria('completo', 'janela da versão – ' + location.hostname + location.pathname);
+          var fm = window.SenaMsg.cria('completo', 'janela da versão – ' + location.hostname + location.pathname, function () {
+            frente.classList.remove('com-msg'); frente.scrollTop = 0; bm.hidden = false; bm.focus({ preventScroll: true });   // Cancelar: volta à janela, do começo
+          });
           fm.classList.add('vs-form'); frente.insertBefore(fm, bot);
         }
         frente.classList.add('com-msg'); bm.hidden = true;
@@ -78,6 +80,8 @@
     frente.appendChild(bot);
     if (cfg.musica) frente.appendChild(el('p', 'vs-credito', T.musica));
     caixa.appendChild(ceu); caixa.appendChild(jgs); caixa.appendChild(parado); caixa.appendChild(tela); caixa.appendChild(frente);
+    // o x no canto superior direito, que fecha a janela (o autor, 11/12/2026: "Deveria ter um x-zinho no canto superior direito.")
+    var bx = el('button', 'vs-fechar', '\u00d7'); bx.type = 'button'; bx.setAttribute('aria-label', T.fechar); bx.title = T.fechar; caixa.appendChild(bx);
     jan.appendChild(fundo); jan.appendChild(caixa);
     document.body.appendChild(jan);
     document.documentElement.classList.add('vs-sem-rolagem');
@@ -85,7 +89,9 @@
     // a metamorfose: a caixa nasce do tamanho e do lugar da pílula e caminha até o centro, crescendo até 90% da tela
     var W = vw * 0.9, H = vh * 0.9, L = vw * 0.05, Tp = vh * 0.05;
     var de = { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', borderRadius: (r.height / 2) + 'px' };
-    var ate = { left: L + 'px', top: Tp + 'px', width: W + 'px', height: H + 'px', borderRadius: Math.min(48, H * 0.08) + 'px' };
+    // em vw e vh: com o zoom do navegador (Ctrl + e Ctrl −) ou a janela mudando de tamanho, a caixa se recalcula e continua
+    // centralizada, com 90% da tela (o autor, 11/12/2026)
+    var ate = { left: '5vw', top: '5vh', width: '90vw', height: '90vh', borderRadius: 'min(48px, 7.2vh)' };
     Object.assign(caixa.style, ate);
     var anims = [
       caixa.animate([de, ate], { duration: DUR, easing: 'cubic-bezier(0.65, 0, 0.35, 1)' }),
@@ -107,7 +113,11 @@
     var quica = Quica(jgs, caixa);
     jgs.play && jgs.play().catch(function () {});
 
-    function tecla(e) { if (e.key === 'Escape') { e.preventDefault(); fecha(); } else if (e.key === 'Tab') prende(e); }
+    function tecla(e) {
+      if (e.key === 'Escape') {   // com o formulário aberto, o ESC só volta à janela, como o Cancelar (o autor, 11/12/2026)
+        e.preventDefault(); var cx = frente.classList.contains('com-msg') && frente.querySelector('.msg-cancelar');
+        if (cx) cx.click(); else fecha();
+      } else if (e.key === 'Tab') prende(e); }
     function prende(e) {
       var f = jan.querySelectorAll('a[href], button'); if (!f.length) return;
       var pri = f[0], ult = f[f.length - 1];
@@ -116,6 +126,16 @@
     }
     document.addEventListener('keydown', tecla, true);
     bok.addEventListener('click', fecha);
+    // com o formulário aberto, o x vira o ícone de voltar e faz o mesmo que o ESC e o Cancelar (o autor, 11/12/2026)
+    function atualizaX() {
+      var m = frente.classList.contains('com-msg');
+      bx.textContent = m ? '\u2190' : '\u00d7'; bx.setAttribute('aria-label', m ? T.voltar : T.fechar); bx.title = m ? T.voltar : T.fechar;
+    }
+    new MutationObserver(atualizaX).observe(frente, { attributes: true, attributeFilter: ['class'] });
+    bx.addEventListener('click', function () {
+      var cx = frente.classList.contains('com-msg') && frente.querySelector('.msg-cancelar');
+      if (cx) cx.click(); else fecha();
+    });
     fundo.addEventListener('click', fecha);
     setTimeout(function () { bok.focus({ preventScroll: true }); }, DUR);
 
@@ -126,7 +146,8 @@
       var r2 = pilula.getBoundingClientRect();
       var volta = { left: r2.left + 'px', top: r2.top + 'px', width: r2.width + 'px', height: r2.height + 'px', borderRadius: (r2.height / 2) + 'px' };
       anims.forEach(function (x) { x.cancel(); });
-      var agora = { left: caixa.style.left, top: caixa.style.top, width: caixa.style.width, height: caixa.style.height, borderRadius: caixa.style.borderRadius };
+      var rc = caixa.getBoundingClientRect();
+      var agora = { left: rc.left + 'px', top: rc.top + 'px', width: rc.width + 'px', height: rc.height + 'px', borderRadius: getComputedStyle(caixa).borderTopLeftRadius };
       var a1 = caixa.animate([agora, volta], { duration: DUR, easing: 'cubic-bezier(0.65, 0, 0.35, 1)', fill: 'forwards' });
       fundo.animate([{ opacity: 1 }, { opacity: 0 }], { duration: DUR, fill: 'forwards' });
       frente.animate([{ opacity: 1 }, { opacity: 0, offset: 0.45 }, { opacity: 0 }], { duration: DUR, fill: 'forwards' });

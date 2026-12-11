@@ -268,7 +268,7 @@
     .vs-parado { position: absolute; inset: 0; background: center / cover no-repeat; display: none; }
     .vs-caixa.sem-placa .vs-parado { display: block; }
     .vs-cubos { position: absolute; inset: 0; width: 100%; height: 100%; }
-    .vs-frente { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.9rem;
+    .vs-frente { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 0.9rem;
       padding: 1.5rem; box-sizing: border-box; text-align: center; color: #e8f2ff; text-shadow: 0 2px 12px rgba(0, 0, 20, 0.9); overflow: auto; }
     .vs-versao { margin: 0; font: 700 clamp(0.85rem, 2vw, 1.15rem) Orbitron, Arial, sans-serif; letter-spacing: 0.08em; color: #8fd3ff; }
     .vs-nome { margin: 0; font: 700 clamp(2.2rem, 7vw, 4.6rem)/1 Orbitron, Arial, sans-serif; letter-spacing: 0.06em; color: #fff; }
@@ -283,7 +283,16 @@
     .vs-botao:hover, .vs-botao:focus-visible { background: rgba(40, 100, 230, 0.7); outline: none; box-shadow: 0 0 14px #8fd3ff; }
     .vs-frente.com-msg .vs-lema, .vs-frente.com-msg .vs-contato { display: none; }
     .vs-form { width: min(100%, 30rem); text-align: left; text-shadow: none; }
-    .vs-credito { position: absolute; bottom: 0.6rem; left: 0; right: 0; margin: 0; padding: 0 1.2rem; line-height: 1.3; font: 0.7rem Raleway, Arial, sans-serif; opacity: 0.7; }
+    /* o crédito logo abaixo dos botões, com a mesma distância nas duas telas (o espaço normal entre os itens), 11/12/2026 */
+    .vs-frente.com-msg .vs-form .msg-estado:empty { display: none; }   /* com o formulário aberto, o crédito desce e não encavala com a resposta */
+    .vs-frente.com-msg .vs-form .msg-estado { text-align: center; }
+    .vs-frente:not(.com-msg) .vs-form { display: none; }   /* ao Cancelar, o formulário sai de vez e a janela volta como era */
+    .vs-frente.com-msg .vs-botoes { display: none; }   /* com o formulário aberto, o OK some: o Cancelar já volta à janela (o autor, 11/12/2026) */
+    .vs-frente > :first-child { margin-top: auto; } .vs-frente > :last-child { margin-bottom: auto; }   /* centralizado, e ao rolar o topo (Sena JG) não fica cortado */
+    .vs-fechar { position: absolute; top: 0.7rem; right: 0.9rem; z-index: 5; width: 2.4rem; height: 2.4rem; border: 1.5px solid rgba(143, 211, 255, 0.7);
+      border-radius: 50%; background: rgba(4, 12, 44, 0.65); color: #e8f2ff; font: 400 1.6rem/1 Arial, sans-serif; cursor: pointer; padding: 0; }
+    .vs-fechar:hover, .vs-fechar:focus-visible { background: rgba(40, 100, 230, 0.8); box-shadow: 0 0 12px #8fd3ff; outline: none; }
+    .vs-credito { position: static; margin: 0; padding: 0 1.2rem; line-height: 1.3; font: 0.7rem Raleway, Arial, sans-serif; opacity: 0.7; }
   </style>
 </head>
 <body>
@@ -298,7 +307,7 @@
 </svg>
   <header class="barra">
     <div class="marca-bloco">
-      <button class="versao-pilula" type="button" data-versao="Versão do site: v5.2.2 (rev.139)">Versão do site: v5.2.2 (rev.139)</button>
+      <button class="versao-pilula" type="button" data-versao="Versão do site: v5.2.3 (rev.140)">Versão do site: v5.2.3 (rev.140)</button>
       <a class="marca" href="/cotidiano/">Sena JG</a>
       <p class="contato">Contato: <a href="mailto:Sena%20JG%20%3Ccontato@senajg.com.br%3E">contato@senajg.com.br</a></p>
       <p class="sobre-autor"><a href="/sobre/">Sobre o autor</a></p>

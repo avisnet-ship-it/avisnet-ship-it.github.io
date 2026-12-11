@@ -12,11 +12,11 @@
   'use strict';
   var lang = (document.documentElement.lang || 'pt').slice(0, 2);
   var T = {
-    pt: { nome: 'Seu nome', email: 'Seu e-mail (opcional)', msg: 'Mensagem', enviar: 'Enviar mensagem', enviando: 'Enviando…',
+    pt: { nome: 'Seu nome', email: 'Seu e-mail (opcional)', msg: 'Mensagem', enviar: 'Enviar mensagem', cancelar: 'Cancelar', enviando: 'Enviando…',
           ok: 'Mensagem enviada. Gratidão!', erro: 'Não foi possível enviar agora. Tente de novo em instantes.', vazia: 'Escreva a mensagem antes de enviar.' },
-    en: { nome: 'Your name', email: 'Your e-mail (optional)', msg: 'Message', enviar: 'Send message', enviando: 'Sending…',
+    en: { nome: 'Your name', email: 'Your e-mail (optional)', msg: 'Message', enviar: 'Send message', cancelar: 'Cancel', enviando: 'Sending…',
           ok: 'Message sent. Thank you!', erro: 'It was not possible to send right now. Please try again shortly.', vazia: 'Please write the message before sending.' },
-    it: { nome: 'Il tuo nome', email: 'La tua e-mail (facoltativa)', msg: 'Messaggio', enviar: 'Invia messaggio', enviando: 'Invio in corso…',
+    it: { nome: 'Il tuo nome', email: 'La tua e-mail (facoltativa)', msg: 'Messaggio', enviar: 'Invia messaggio', cancelar: 'Annulla', enviando: 'Invio in corso…',
           ok: 'Messaggio inviato. Grazie!', erro: 'Non è stato possibile inviare ora. Riprova tra poco.', vazia: 'Scrivi il messaggio prima di inviarlo.' }
   }[lang] || null;
   var ENDERECO = 'https://formspree.io/f/mdezaqjk';
@@ -30,6 +30,7 @@
     '.msg-form input:focus,.msg-form textarea:focus{outline:none;border-color:#8fd3ff;box-shadow:0 0 10px rgba(143,211,255,.6)}' +
     '.msg-form button{align-self:flex-end;min-width:7rem;padding:.6em 1.5em;border:1.5px solid #8fd3ff;border-radius:999px;background:rgba(10,40,120,.75);color:#e8f2ff;font:700 .95rem Orbitron,Arial,sans-serif;letter-spacing:.08em;cursor:pointer}' +
     '.msg-form button:hover,.msg-form button:focus-visible{background:rgba(40,100,230,.85);outline:none;box-shadow:0 0 14px #8fd3ff}' +
+    '.msg-botoes{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;width:100%;max-width:30rem;margin:0 auto}.msg-botoes button{align-self:auto;width:100%;min-width:0}.msg-form button.msg-cancelar{background:rgba(255,255,255,.06)}' +
     '.msg-form button[disabled]{opacity:.6;cursor:wait}' +
     '.msg-linha{display:flex;gap:.6rem;align-items:flex-end}.msg-linha label{flex:1}' +
     '.msg-estado{min-height:1.2em;margin:0;font:600 .95rem/1.4 Raleway,Arial,sans-serif;color:#f1c03b}.msg-estado.erro{color:#ffb4c4}' +
@@ -63,11 +64,13 @@
       dados.append('origem_tela', (screen.width + ' × ' + screen.height) + ' (janela ' + window.innerWidth + ' × ' + window.innerHeight + ', densidade ' + (window.devicePixelRatio || 1) + ')');
       dados.append('origem_chegou_de', document.referrer || '(não informado pelo navegador)');
       botao.disabled = true; estado.className = 'msg-estado'; estado.textContent = T.enviando;
-      fetch(form.action || ENDERECO, { method: 'POST', body: dados, headers: { Accept: 'application/json' } })
+      var lab = /^lab\./.test(location.hostname);   // no laboratório, o envio é simulado: não gasta envios do Formspree (pedido do autor, 11/12/2026)
+      (lab ? new Promise(function (ok) { setTimeout(function () { ok({ ok: true, json: function () { return Promise.resolve({ ok: true }); } }); }, 600); })
+           : fetch(form.action || ENDERECO, { method: 'POST', body: dados, headers: { Accept: 'application/json' } }))
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return r.ok && j.ok !== false; }); })
         .then(function (ok) {
           botao.disabled = false;
-          if (ok) { form.reset(); estado.className = 'msg-estado'; estado.textContent = T.ok; }
+          if (ok) { form.reset(); estado.className = 'msg-estado'; estado.textContent = T.ok + (lab ? ' (laboratório: nada foi enviado)' : ''); }
           else { estado.className = 'msg-estado erro'; estado.textContent = T.erro; }
         })
         .catch(function () { botao.disabled = false; estado.className = 'msg-estado erro'; estado.textContent = T.erro; });
@@ -75,7 +78,7 @@
   }
 
   // monta um formulário (para a janela da versão): variante 'completo' (nome, e-mail, mensagem) ou 'curto' (mensagem, e-mail)
-  function cria(variante, origem) {
+  function cria(variante, origem, cancelar) {
     var f = document.createElement('form');
     f.className = 'msg-form'; f.action = ENDERECO; f.method = 'POST'; f.dataset.variante = variante;
     var h = '<input type="hidden" name="origem" value=""><input type="text" name="_gotcha" class="msg-oculto" tabindex="-1" autocomplete="off" aria-hidden="true">';
@@ -83,10 +86,11 @@
     var em = '<label>' + T.email + '<input type="email" name="email" autocomplete="email" maxlength="200"></label>';
     if (variante === 'completo') h += em;
     h += '<label>' + T.msg + '<textarea name="mensagem" required maxlength="5000"></textarea></label>';
-    var bt = '<button type="submit">' + T.enviar + '</button>';
+    var bt = cancelar ? '<div class="msg-botoes"><button type="button" class="msg-cancelar">' + T.cancelar + '</button><button type="submit">' + T.enviar + '</button></div>' : '<button type="submit">' + T.enviar + '</button>';
     h += variante === 'curto' ? '<div class="msg-linha">' + em + bt + '</div>' : bt;
     h += '<p class="msg-estado" role="status" aria-live="polite"></p>';
     f.innerHTML = h; f.querySelector('[name="origem"]').value = origem;
+    if (cancelar) f.querySelector('.msg-cancelar').addEventListener('click', function () { f.reset(); f.querySelector('.msg-estado').textContent = ''; cancelar(); });
     liga(f); return f;
   }
 
