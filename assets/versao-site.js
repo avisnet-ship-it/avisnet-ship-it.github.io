@@ -81,7 +81,9 @@
     if (cfg.musica) frente.appendChild(el('p', 'vs-credito', T.musica));
     caixa.appendChild(ceu); caixa.appendChild(jgs); caixa.appendChild(parado); caixa.appendChild(tela); caixa.appendChild(frente);
     // o x no canto superior direito, que fecha a janela (o autor, 11/12/2026: "Deveria ter um x-zinho no canto superior direito.")
-    var bx = el('button', 'vs-fechar', '\u00d7'); bx.type = 'button'; bx.setAttribute('aria-label', T.fechar); bx.title = T.fechar; caixa.appendChild(bx);
+    // os ícones em SVG, centralizados em qualquer aparelho: o X facetado 3D e a ponta de seta 3D (o marcador do Word, espelhado), escolhidos pelo autor em 11/12/2026
+    var SVG_X = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12 L4 2 L2 4 Z M12 12 L22 4 L20 2 Z" fill="#fff"/><path d="M12 12 L2 4 L2 4 L4 2 Z" fill="#fff"/><path d="M12 12 L2 20 L4 22 Z M12 12 L20 22 L22 20 Z" fill="#8fb3e8"/><path d="M12 12 L4 2 L2 4 Z" fill="#fff"/><path d="M12 12 L4 2 L12 9 L20 2 Z" fill="#fff"/><path d="M12 12 L22 4 L15 12 L22 20 Z" fill="#dbe9ff"/><path d="M12 12 L20 22 L12 15 L4 22 Z" fill="#8fb3e8"/><path d="M12 12 L2 20 L9 12 L2 4 Z" fill="#dbe9ff"/></svg>', SVG_VOLTAR = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12 L22 3 L16 12 L22 21 Z" fill="#dbe9ff"/><path d="M2 12 L22 3 L16 12 Z" fill="#fff"/><path d="M2 12 L16 12 L22 21 Z" fill="#8fb3e8"/></svg>';
+    var bx = el('button', 'vs-fechar', ''); bx.innerHTML = SVG_X; bx.type = 'button'; bx.setAttribute('aria-label', T.fechar); bx.title = T.fechar; caixa.appendChild(bx);
     jan.appendChild(fundo); jan.appendChild(caixa);
     document.body.appendChild(jan);
     document.documentElement.classList.add('vs-sem-rolagem');
@@ -129,7 +131,7 @@
     // com o formulário aberto, o x vira o ícone de voltar e faz o mesmo que o ESC e o Cancelar (o autor, 11/12/2026)
     function atualizaX() {
       var m = frente.classList.contains('com-msg');
-      bx.textContent = m ? '\u2190' : '\u00d7'; bx.setAttribute('aria-label', m ? T.voltar : T.fechar); bx.title = m ? T.voltar : T.fechar;
+      bx.innerHTML = m ? SVG_VOLTAR : SVG_X; bx.setAttribute('aria-label', m ? T.voltar : T.fechar); bx.title = m ? T.voltar : T.fechar;
     }
     new MutationObserver(atualizaX).observe(frente, { attributes: true, attributeFilter: ['class'] });
     bx.addEventListener('click', function () {
