@@ -13,7 +13,7 @@
   var lang = (document.documentElement.lang || 'pt').slice(0, 2);
   var T = {
     pt: { nome: 'Seu nome', email: 'Seu e-mail (opcional)', msg: 'Mensagem', enviar: 'Enviar mensagem', enviando: 'Enviando…',
-          ok: 'Mensagem enviada. Obrigado!', erro: 'Não foi possível enviar agora. Tente de novo em instantes.', vazia: 'Escreva a mensagem antes de enviar.' },
+          ok: 'Mensagem enviada. Gratidão!', erro: 'Não foi possível enviar agora. Tente de novo em instantes.', vazia: 'Escreva a mensagem antes de enviar.' },
     en: { nome: 'Your name', email: 'Your e-mail (optional)', msg: 'Message', enviar: 'Send message', enviando: 'Sending…',
           ok: 'Message sent. Thank you!', erro: 'It was not possible to send right now. Please try again shortly.', vazia: 'Please write the message before sending.' },
     it: { nome: 'Il tuo nome', email: 'La tua e-mail (facoltativa)', msg: 'Messaggio', enviar: 'Invia messaggio', enviando: 'Invio in corso…',
