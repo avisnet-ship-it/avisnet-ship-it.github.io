@@ -184,6 +184,8 @@
     .versao-pilula:hover, .versao-pilula:focus-visible { background: rgba(255, 255, 255, 0.1); box-shadow: 0 0 16px 0 #8fd3ff, inset 0 0 10px -3px #8fd3ff; outline: none; }
     .pagina > .versao-pilula { position: relative; z-index: 3; }
     @media (min-width: 760px) { .pagina > .versao-pilula { display: table; margin: 0.2rem 0 0.45rem; } }
+    /* o seletor de língua desce junto com o "Sena JG", que a pílula empurrou (verificador, disparo 6, 11/12/2026) */
+    @media (min-width: 760px) { body:has(.pagina > .versao-pilula) .barra .idiomas { top: calc(1.78rem + 2.125rem); } }
     .marca-bloco { margin-top: 1.9rem; }   /* Sena JG desce um pouquinho, para a pílula caber acima */
     .marca-bloco > .versao-pilula { position: absolute; left: 0; bottom: 100%; z-index: 3; margin: 0 0 0.3rem; white-space: nowrap; }
     html.vs-sem-rolagem { overflow: hidden; }
@@ -243,7 +245,7 @@
 </svg>
   <div class="barra-idiomas">
     <div class="marca-bloco">
-      <button class="versao-pilula" type="button" data-versao="Versão do site: v5.2.5 (rev.142)">Versão do site: v5.2.5 (rev.142)</button>
+      <button class="versao-pilula" type="button" data-versao="Versão do site: v5.2.6 (rev.145)">Versão do site: v5.2.6 (rev.145)</button>
       <a class="marca" href="/">Sena JG</a>
       <p class="contato">Contato: <a href="mailto:Sena%20JG%20%3Ccontato@senajg.com.br%3E">contato@senajg.com.br</a></p>
       <p class="sobre-autor"><a href="./" aria-current="page">Sobre o autor</a></p>

@@ -21,6 +21,9 @@
   }[lang] || null;
   var ENDERECO = 'https://formspree.io/f/mdezaqjk';
 
+  // Abaixo de 360 px de largura, o botão Voltar dobrado (a.chip[data-voltar]) fica com 170% em vez de 200%: sem isso, o
+  // "Indietro" da página Chi sono estourava 1 px a tela de 320 px (o verificador, disparo 6, 11/12/2026). Aprovado pelo
+  // autor na prévia rev145 do laboratório, em 12/12/2026; acima de 360 px, nada muda.
   var CSS = '.msg-quadro{box-sizing:border-box;max-width:40rem;margin:2.2rem auto 1rem;width:calc(100% - 2rem);padding:1.4rem 1.3rem 1.2rem;border:1.5px solid rgba(143,211,255,.55);border-radius:22px;background:rgba(4,12,44,.62);box-shadow:0 0 22px rgba(60,140,255,.25);text-align:left}' +
     '.msg-quadro h2::before,.msg-quadro h2::after{display:none!important}.msg-quadro h2{margin:0 0 1rem;font:700 clamp(1.05rem,2.6vw,1.35rem)/1.3 Orbitron,Arial,sans-serif;letter-spacing:.04em;color:#8fd3ff;text-align:center!important;display:block;width:100%}' +
     '.msg-form{display:flex;flex-direction:column;gap:.75rem;margin:0}' +
@@ -34,7 +37,7 @@
     '.msg-form button[disabled]{opacity:.6;cursor:wait}' +
     '.msg-linha{display:flex;gap:.6rem;align-items:flex-end}.msg-linha label{flex:1}' +
     '.msg-estado{min-height:1.2em;margin:0;font:600 .95rem/1.4 Raleway,Arial,sans-serif;color:#f1c03b}.msg-estado.erro{color:#ffb4c4}' +
-    '.msg-rodape{max-width:60rem;margin:0 auto;padding:1.6rem 1rem 2.5rem;text-align:center}.msg-chip{margin:0 .35rem .5rem}a.chip[data-voltar]{font-size:200%;padding:1rem 2rem;border-width:2px}a.chip[data-voltar] .seta{width:2.625cap;height:1.75cap;vertical-align:-0.375cap;margin-right:.45em;overflow:visible}.msg-rodape .seta{width:2.625cap;height:1.75cap;vertical-align:-0.375cap;margin-right:.45em;overflow:visible}.rodape .chip{margin:0 .35rem .5rem}' +
+    '.msg-rodape{max-width:60rem;margin:0 auto;padding:1.6rem 1rem 2.5rem;text-align:center}.msg-chip{margin:0 .35rem .5rem}a.chip[data-voltar]{font-size:200%;padding:1rem 2rem;border-width:2px}@media (max-width:359px){a.chip[data-voltar]{font-size:170%;padding:.85rem 1.5rem}}a.chip[data-voltar] .seta{width:2.625cap;height:1.75cap;vertical-align:-0.375cap;margin-right:.45em;overflow:visible}.msg-rodape .seta{width:2.625cap;height:1.75cap;vertical-align:-0.375cap;margin-right:.45em;overflow:visible}.rodape .chip{margin:0 .35rem .5rem}' +
     '.msg-form{position:relative}.msg-oculto{position:absolute!important;left:0;top:0;width:1px!important;height:1px;padding:0!important;border:0!important;opacity:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;pointer-events:none}' +
     '@media (max-width:480px){.msg-linha{flex-direction:column;align-items:stretch}.msg-form button{align-self:stretch}}';
   if (!document.getElementById('msg-estilo')) { var st = document.createElement('style'); st.id = 'msg-estilo'; st.textContent = CSS; document.head.appendChild(st); }
