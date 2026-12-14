@@ -1,13 +1,16 @@
 Developed-by: Sena JG <senajg@senajg.com>
 
-(Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
-Developer of the world's first 3D CASE tool
-(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
-Desenvolvedor da primeira ferramenta CASE 3D do mundo
+(Sena JG is a Systems Architect, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
+(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
 
-Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
+Co-developed-by: Anthropic Claude <noreply@anthropic.com>
 
 Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cientista da Computação por formação, além de escritor em temas de Ciência, Filosofia e Artes, tendo sido um autor visionário, descrevendo com décadas de antecedência muita coisa que veio a ser descoberta, inventada ou conjecturada só depois.
+
+PRIMEIRO: ler o AGENTS.md do repositório privado
+================================================
+
+Antes de tudo, todo agente de IA lê o AGENTS.md do repositório privado (avisnet-ship-it/privado), que tem as regras completas. Este arquivo é a parte pública delas.
 
 ORDEM EXPRESSA: ler a continuação deste arquivo antes de qualquer tarefa
 ========================================================================
@@ -31,7 +34,6 @@ Decisão do autor, 08/12/2026: "Toda página que muda e tiver reflexo no sitemap
 4. Atualização de 10/12/2026, às 17h22 (UTC−3) (decisão do autor): a acurácia do sitemap é muito importante, e ele fica sempre em dia com o que está no ar. O autor: "a acurácia é muito importante quanto ao sitemap e mantê-lo online." Por isso:
    1. a conferência dos sitemaps (tools/confere_sitemaps.py) roda por último, depois de tudo que muda arquivos (inclusive o tools/sobe_versao.py e o tools/gen_leia_me.py), e de novo logo antes do envio; com qualquer "a conferir", nada é enviado;
    2. o sitemap enviado descreve o que vai estar no ar depois do envio, nem mais nem menos: as páginas da prévia que ainda não foram publicadas não entram;
-   3. o que aconteceu na v5.1.0 (rev.134), para não se repetir: docs/errata.md, nº 17, no repositório privado.
 
 Regra básica: publicar primeiro, verificar depois
 =================================================
@@ -44,7 +46,6 @@ Decisão do autor, 28/11/2026. É a regra 18 do AGENTS.md do repositório privad
 3. Primeiro vem a publicação, depois o verificador:
    1. quando o autor manda publicar, o agente publica na hora, sem o verificador;
    2. o verificador roda depois;
-   3. se ele achar erro, o autor muda a publicação: o que estiver errado fica só minutos ou horas no ar.
 4. A regra 15 não muda: antes do "grave" e antes do "commit", o agente mostra ao autor o que vai ser gravado e espera a confirmação.
 
 Importante: Diretrizes inquebráveis
@@ -72,12 +73,10 @@ Leia isto primeiro. São as diretrizes inquebráveis do autor.
 
    Developed-by: Sena JG <senajg@senajg.com>
 
-   (Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
-   Developer of the world's first 3D CASE tool
-   (Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
-   Desenvolvedor da primeira ferramenta CASE 3D do mundo
+   (Sena JG is a Systems Architect, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
+   (Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
 
-   Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
+   Co-developed-by: Anthropic Claude <noreply@anthropic.com>
 
 2. A descrição do autor vem primeiro em inglês, completa. Logo abaixo, vem em português.
 3. Sempre há uma linha em branco depois da linha do Developed-by.

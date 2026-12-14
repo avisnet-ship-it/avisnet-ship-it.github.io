@@ -561,7 +561,7 @@ let _aguia = null;
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
       e.desenha();
     };
-    // o sentido do giro (desde a v4.5.3; o autor, 04/12/2026: "SOMENTE REVERTA O SENTIDO DE ROTAÇÃO DO BOTÃO"): com
+    // o sentido do giro (desde a v4.5.3, a pedido do autor, 04/12/2026: só o sentido de rotação do botão se inverte): com
     // "sentido": -1 na paleta (o espelho da cidade, com a águia: Faça Sucesso, Succeed On Kindle e os botões deles no
     // Cotidiano e no Everyday), cada quadro é o desenho do ângulo espelhado, e o giro anda ao contrário, para a águia parecer
     // subir; a física, a velocidade, as paradas de frente e tudo o mais ficam iguais; nos outros botões, nada muda

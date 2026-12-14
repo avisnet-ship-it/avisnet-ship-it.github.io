@@ -1,11 +1,9 @@
 Developed-by: Sena JG <senajg@senajg.com>
 
-(Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
-Developer of the world's first 3D CASE tool
-(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
-Desenvolvedor da primeira ferramenta CASE 3D do mundo
+(Sena JG is a Systems Architect, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
+(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
 
-Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
+Co-developed-by: Anthropic Claude <noreply@anthropic.com>
 
 Sena JG is a professional, practicing Information Technology Analyst and a Computer Scientist by training, as well as a writer on Science, Philosophy and the Arts, and a visionary author who described, decades in advance, much that was only later discovered, invented or conjectured.
 
@@ -34,7 +32,7 @@ Order | Name | Website | Official name on GitHub | What it is
 Version
 -------
 
-1. Current version: v5.2.10 (SenaJG-rev.154), of 2026-12-14.
+1. Current version: v5.2.11 (SenaJG-rev.155), of 2026-12-14.
 2. Each version has a Release page in this repository, with a summary of what changed: <https://github.com/avisnet-ship-it/avisnet-ship-it.github.io/releases>.
 3. The version process (tags, branches and Releases) is in VERSIONING.md, in the project's private repository, avisnet-ship-it/privado.
 4. The AI agent files here remind the agents to read it before acting.
@@ -99,6 +97,5 @@ Files
     2. seta-voltar.js: the arrow of the Back button, which spins;
     3. the photos of the city mirror on the Kindle buttons: mirror-city.webp and mirror-eagle.webp;
     4. the background of the Reality: fundo-bolhas.js (the bubble-universe images taking turns, universo-bolha-1.webp to universo-bolha-4.webp) and cubos-metal.webp (the metal cubes).
-15. sitemap-antigos.xml: the temporary sitemap of the 17 old addresses (rev.60), sent only in Search Console. It goes away by 2026-12-10.
 
 English · Português (/LEIAME.md)

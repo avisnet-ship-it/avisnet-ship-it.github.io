@@ -1,11 +1,9 @@
 Developed-by: Sena JG <senajg@senajg.com>
 
-(Sena JG is a Systems Architect, Information Technology Professional, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
-Developer of the world's first 3D CASE tool
-(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
-Desenvolvedor da primeira ferramenta CASE 3D do mundo
+(Sena JG is a Systems Architect, Information and Communications Technology Professional, Computer Science Graduate, Web Designer, Webmaster, DevOps Engineer, Systems Analyst, and Computer Graphics and 3D Systems Developer)
+(Sena JG é Arquiteto de Sistemas, Profissional de Tecnologia da Informação e Comunicação, Graduado em Ciência da Computação, Web Designer, Webmaster, Engenheiro DevOps, Analista de Sistemas e Desenvolvedor de Sistemas de Computação Gráfica e em 3D)
 
-Co-developed-by: Anthropic Claude Opus 5.5 <noreply@anthropic.com>
+Co-developed-by: Anthropic Claude <noreply@anthropic.com>
 
 Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cientista da Computação por formação, além de escritor em temas de Ciência, Filosofia e Artes, tendo sido um autor visionário, descrevendo com décadas de antecedência muita coisa que veio a ser descoberta, inventada ou conjecturada só depois.
 
@@ -78,7 +76,7 @@ Importante: Diretrizes inquebráveis (continuação)
    3. GEMINI.md: lido pelo Gemini CLI;
    4. .github/copilot-instructions.md: lido pelo GitHub Copilot, nesta pasta, com este nome e com estas letras, maiúsculas e minúsculas.
    5. Atualização de 01/12/2026 (decisão do autor): cada um desses arquivos fica abaixo de 32 KiB, porque o Codex lê no máximo 32 KiB dos arquivos de instruções e corta o resto sem nenhum aviso. O que não cabe vai, por ordem de importância e palavra por palavra, para o AGENTS.continuation.md, na raiz do repositório, que os quatro arquivos citam; o Claude Code e o Gemini CLI o carregam pelo import @./AGENTS.continuation.md, na última linha deles. Cada arquivo tem o seu espelho em português, com a tradução exata (<NOME>-PORTUGUESE.md e AGENTS-PORTUGUESE.continuation.md), e o seu .html e o seu .txt.
-   6. Atualização de 08/12/2026 (decisão do autor): não há CODEX.md. O Codex lê o AGENTS.md: "O Codex lê os arquivos AGENTS.md antes de iniciar qualquer tarefa." (https://learn.chatgpt.com/pt-BR/docs/agent-configuration/agents-md). Uma cópia, o CODEX.md, existiu só na v4.11.0, por uma decisão anterior do mesmo dia; saiu na v4.12.0: "deixe que AGENTS.md já resolve a questão e não precisa do CODEX.md. Pode ser apagado então."
+   6. Atualização de 08/12/2026 (decisão do autor): não há CODEX.md. O Codex lê o AGENTS.md: "O Codex lê os arquivos AGENTS.md antes de iniciar qualquer tarefa." (https://learn.chatgpt.com/pt-BR/docs/agent-configuration/agents-md).
 3. O leia-me, os arquivos para as pessoas:
    1. README.md: em inglês.
       1. É o texto canônico de redação: toda mudança começa nele.
@@ -131,14 +129,11 @@ Importante: Diretrizes inquebráveis (continuação)
    2. o fim do docs/tech-stack.md e do docs/domains.md, no privado;
    3. as páginas "Sobre o autor", "About the author" e "Chi è l'autore".
 5. Atualização de 27/11/2026 (decisão do autor): o texto do visionário pode estar também em todos os repositórios: no leia-me, nestas diretrizes, no profile e nos arquivos dos agentes de IA.
-   1. Ele vem no nível 3, abaixo da descrição profissional do autor:
+   1. Ele vem no nível 2, abaixo da descrição profissional do autor:
       1. nível 1: os títulos de TI, em inglês (o cabeçalho);
-      2. nível 2: desenvolvedor da primeira ferramenta CASE 3D do mundo;
-      3. nível 3: o visionário.
-   2. Tudo isso é real e comprovável.
-   3. Dados pessoais e de acesso nunca entram em nenhum repositório, como manda a boa prática.
-   4. O texto do visionário vai inteiro, sem resumo, logo abaixo do cabeçalho: em todo leia-me, nestas diretrizes, no profile e nos arquivos dos agentes de IA (decisão do autor, 28/11/2026).
-   5. Nas páginas Sobre, ele vem com destaques dourados, estelares e cósmicos, em degradê de azul profundo, azul-marinho e azul-celeste, e com neon (diretriz do autor, 28/11/2026).
+      2. nível 2: o visionário.
+   2. O texto do visionário vai inteiro, sem resumo, logo abaixo do cabeçalho: em todo leia-me, nestas diretrizes, no profile e nos arquivos dos agentes de IA (decisão do autor, 28/11/2026).
+   3. Nas páginas Sobre, ele vem com destaques dourados, estelares e cósmicos, em degradê de azul profundo, azul-marinho e azul-celeste, e com neon (diretriz do autor, 28/11/2026).
 
 10. O nome e o lugar destas diretrizes
 --------------------------------------
@@ -153,8 +148,8 @@ Importante: Diretrizes inquebráveis (continuação)
 1. O roadmap são as metas em geral: cada item é algo que queremos fazer ou alcançar (decisão do autor, 09/12/2026).
 2. O goal é uma meta alcançada e é um grande feito, como o gol no futebol.
 3. Toda meta alcançada vira um goal, mas nem todo item do roadmap cumprido vira um goal.
-   1. O item pequeno, cumprido, é só um item do roadmap cumprido. O exemplo do autor: "Colocar um tracinho estético em cada página." Quando termina, "não é um goal, nem um grande goal".
-   2. O item que é um grande feito, cumprido, vira um goal ao mesmo tempo. O exemplo do autor: "multiplicar as minhas impressões por 10 de novo e aumentar meu número de conversões".
+   1. O item pequeno, cumprido, é só um item do roadmap cumprido; não é um goal.
+   2. O item que é um grande feito, cumprido, vira um goal ao mesmo tempo.
 4. Nem todo goal tem ou teve um item do roadmap correspondente.
 5. Uma mesma coisa pode ser, ao mesmo tempo, item do roadmap, goal e feature (funcionalidade).
 6. No privado, as metas ficam no ROADMAP.md; os goals, no docs/GOALS.md, cada um com o seu registro em docs/goals/; as funcionalidades, no FEATURES.md. A explicação inteira, com as palavras do autor, abre o ROADMAP.md e o docs/GOALS.md.
