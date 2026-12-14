@@ -119,8 +119,8 @@ Sena JG is a professional, practicing Information Technology Analyst and a Compu
 
 1. It is the text that describes the author as a visionary: `ABOUT.md`, in English; `SOBRE.md`, in Portuguese; `CHI-SONO.md`, in Italian.
 2. Only this text speaks of the inventor and of the things the author stated before they were discovered or made public.
-3. It is true, but less professional. It undermines the credibility of readers who look at the author's IT credentials: Webmaster, Developer and Designer, a trained professional who has devoted a lifetime to this work and can build web portals for future clients.
-4. So it appears only in the agreed places:
+3. The author's IT credentials: Webmaster, Developer and Designer, a trained professional who has devoted a lifetime to this work and can build web portals for future clients.
+4. It appears only in the agreed places:
    1. `ABOUT.md`, `SOBRE.md` and `CHI-SONO.md`, in the root of the private repository;
    2. the end of `docs/tech-stack.md` and of `docs/domains.md`, in the private repository;
    3. the pages "Sobre o autor", "About the author" and "Chi è l'autore", once they are published.
