@@ -20,7 +20,7 @@ Decisão do autor, 09/12/2026: "tem que ser uma ordem expressa para ler o contin
 REGRA ULTRAURGENTE: toda mudança de página vai na hora para os sitemaps
 =======================================================================
 
-Decisão do autor, 08/12/2026: "Toda página que muda e tiver reflexo no sitemap.xml, nos 2 sites que existem, os reflexos têm que ser espelhados com urgência assim que houver a mudança." O motivo: "eu não quero ser enquadrado no shadow ban ou ser desenquadrado das normas vigentes do sitemap e do Google Search Console."
+Decisão do autor, 08/12/2026: "Toda página que muda e tiver reflexo no sitemap.xml, nos 2 sites que existem, os reflexos têm que ser espelhados com urgência assim que houver a mudança." O motivo: manter os dois sites sempre de acordo com as normas vigentes do sitemap e do Google Search Console.
 
 1. Na mesma publicação que muda uma página do senajg.com.br ou do senajg.com, o sitemap.xml daquele site muda junto:
    1. o <lastmod> de toda página que mudou de texto, links, estrutura ou dados estruturados (só estilo não conta);
@@ -136,8 +136,8 @@ Instruções para agentes de IA: o Claude e os outros assistentes de código
 3. Este repositório é público:
    1. nada interno entra aqui;
    2. os únicos e-mails permitidos são os de contato dos domínios.
-4. As traduções seguem o original em português do autor (decisão do autor, 06/12/2026: "Quando eu coloco alguma coisa no meu site em português, normalmente vem de algo sentido, algo vivido, algo intuído, livro canalizado e a emoção também. Então, não estando gramaticalmente errado, tem que ser preservado. E tem que ser ido, às vezes, ipsis literis para o inglês, para o italiano e para os outros idiomas."):
-   1. se o texto em português não estiver gramaticalmente errado, ele fica exatamente como o autor escreveu;
+4. As traduções seguem o original em português do autor (decisão do autor, 06/12/2026). O texto em português nasce do que é sentido, vivido e intuído, de livro canalizado e da emoção; por isso, ele é preservado e, às vezes, vai ao pé da letra para o inglês, o italiano e as outras línguas:
+   1. o texto em português fica exatamente como o autor o escreveu, com a revisão gramatical de toda publicação;
    2. as outras línguas o traduzem frase por frase, tão ao pé da letra quanto a língua permitir (às vezes ipsis litteris), sem acrescentar, tirar ou suavizar nada;
    3. quando a forma literal não funcionar na outra língua, o agente avisa o autor e mostra as opções antes de mudar;
    4. os títulos oficiais, os nomes das séries e os nomes comerciais dos botões de compra ficam como são.

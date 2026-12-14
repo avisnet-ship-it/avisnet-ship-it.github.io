@@ -112,7 +112,7 @@ Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cie
       5. as marcas hreflang ligam só páginas do mesmo site.
       6. os arquivos dos agentes de IA ficam só em inglês, com o cabeçalho em inglês; cada um tem um espelho em português, com a tradução exata: `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md` e `.github/copilot-instructions-portuguese.md`.
    9. Atualização de 02/12/2026 (decisão do autor): nenhum endereço publicado some. Quando uma página ou um arquivo publicado muda de nome ou sai, a página 404 do site leva o endereço antigo ao novo, com a busca e o fragmento; o `tools/confere_enderecos.js`, do privado, confere isso a cada mudança.
-   10. Atualização de 02/12/2026 (decisão do autor: "fica DEFINIDO ASSIM"): no senajg.com, cada tradução do leia-me e do perfil fica em `translations/<código>/` (`README.md` e `PROFILE.md`, com o `.txt` e o `.html`, a página canônica da língua), como no padrão de mercado; na raiz, `README-<LÍNGUA>` e `PROFILE-<LÍNGUA>` são meras cópias de cada tradução, e a pasta `docs/` saiu (os endereços dela levam aos novos). As páginas de metainformação (o leia-me, o perfil, estas diretrizes e as outras) se relacionam (hreflang) só com as traduções delas no próprio site. No senajg.com.br, o `LEIAME` é o texto principal e o `README`, o espelho dele em inglês, cada um ligado ao outro: o GitHub só reconhece o nome `README` como leia-me de uma pasta (teste de 02/12/2026); o perfil em português é o `PORTFÓLIO-(PROFILE)`. Cada leia-me descreve o site e cita todos os arquivos dos agentes de IA.
+   10. Atualização de 02/12/2026 (decisão do autor): no senajg.com, cada tradução do leia-me e do perfil fica em `translations/<código>/` (`README.md` e `PROFILE.md`, com o `.txt` e o `.html`, a página canônica da língua), como no padrão de mercado; na raiz, `README-<LÍNGUA>` e `PROFILE-<LÍNGUA>` são meras cópias de cada tradução, e a pasta `docs/` saiu (os endereços dela levam aos novos). As páginas de metainformação (o leia-me, o perfil, estas diretrizes e as outras) se relacionam (hreflang) só com as traduções delas no próprio site. No senajg.com.br, o `LEIAME` é o texto principal e o `README`, o espelho dele em inglês, cada um ligado ao outro: o GitHub só reconhece o nome `README` como leia-me de uma pasta (teste de 02/12/2026); o perfil em português é o `PORTFÓLIO-(PROFILE)`. Cada leia-me descreve o site e cita todos os arquivos dos agentes de IA.
 5. **As cópias:**
    1. Ficam sempre atualizadas.
    2. Onde a cópia já está igual, nada é gravado e nada muda.
@@ -122,17 +122,17 @@ Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cie
 1. É o texto que descreve o autor como visionário: o `ABOUT.md`, em inglês; o `SOBRE.md`, em português; o `CHI-SONO.md`, em italiano.
 2. Só esse texto fala do inventor e das coisas que o autor enunciou antes de serem descobertas ou divulgadas.
 3. As credenciais de TI do autor: Webmaster, Developer e Designer, profissional formado, que dedicou a vida a isso e pode construir portais para futuros clientes.
-4. Ele aparece só nos lugares combinados:
+4. Onde ele está:
    1. o `ABOUT.md`, o `SOBRE.md` e o `CHI-SONO.md`, na raiz do privado;
    2. o fim do `docs/tech-stack.md` e do `docs/domains.md`, no privado;
-   3. as páginas "Sobre o autor", "About the author" e "Chi è l'autore", quando forem publicadas.
+   3. as páginas "Sobre o autor", "About the author" e "Chi è l'autore".
 5. **Atualização de 27/11/2026 (decisão do autor):** o texto do visionário pode estar também em todos os repositórios: no leia-me, nestas diretrizes, no profile e nos arquivos dos agentes de IA.
    1. Ele vem no nível 3, abaixo da descrição profissional do autor:
       1. nível 1: os títulos de TI, em inglês (o cabeçalho);
       2. nível 2: desenvolvedor da primeira ferramenta CASE 3D do mundo;
       3. nível 3: o visionário.
-   2. Tudo isso é real e comprovável, e nada disso compromete a segurança do autor.
-   3. O que diz respeito à segurança do autor nunca entra em nenhum repositório.
+   2. Tudo isso é real e comprovável.
+   3. Dados pessoais e de acesso nunca entram em nenhum repositório, como manda a boa prática.
    4. O texto do visionário vai inteiro, sem resumo, logo abaixo do cabeçalho: em todo leia-me, nestas diretrizes, no profile e nos arquivos dos agentes de IA (decisão do autor, 28/11/2026).
    5. Nas páginas Sobre, ele vem com destaques dourados, estelares e cósmicos, em degradê de azul profundo, azul-marinho e azul-celeste, e com neon (diretriz do autor, 28/11/2026).
 

@@ -110,7 +110,7 @@ Sena JG is a professional, practicing Information Technology Analyst and a Compu
       5. the hreflang tags link only pages of the same website.
       6. the AI agent files are only in English, with the header in English; each one has a mirror in Portuguese, with the exact translation: `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md` and `.github/copilot-instructions-portuguese.md`.
    9. Update of 2026-12-02 (the author's decision): no published address disappears. When a published page or file changes its name or leaves, the website's 404 page takes the old address to the new one, with the query and the fragment; the private repository's `tools/confere_enderecos.js` checks this at every change.
-   10. Update of 2026-12-02 (the author's decision: "fica DEFINIDO ASSIM"): on senajg.com, each translation of the readme and of the profile is in `translations/<code>/` (`README.md` and `PROFILE.md`, with the `.txt` and the `.html`, the canonical page of the language), as in the market standard; at the root, `README-<LANGUAGE>` and `PROFILE-<LANGUAGE>` are mere copies of each translation, and the `docs/` folder left (its addresses lead to the new ones). The meta-information pages (the readme, the profile, these guidelines and the others) relate (hreflang) only to their translations on the same website. On senajg.com.br, `LEIAME` is the main text and `README` its mirror in English, each one linked to the other: GitHub only recognizes the name `README` as a folder's readme (test of 2026-12-02); the profile in Portuguese is `PORTFÓLIO-(PROFILE)`. Each readme describes the website and cites all the AI agent files.
+   10. Update of 2026-12-02 (the author's decision): on senajg.com, each translation of the readme and of the profile is in `translations/<code>/` (`README.md` and `PROFILE.md`, with the `.txt` and the `.html`, the canonical page of the language), as in the market standard; at the root, `README-<LANGUAGE>` and `PROFILE-<LANGUAGE>` are mere copies of each translation, and the `docs/` folder left (its addresses lead to the new ones). The meta-information pages (the readme, the profile, these guidelines and the others) relate (hreflang) only to their translations on the same website. On senajg.com.br, `LEIAME` is the main text and `README` its mirror in English, each one linked to the other: GitHub only recognizes the name `README` as a folder's readme (test of 2026-12-02); the profile in Portuguese is `PORTFÓLIO-(PROFILE)`. Each readme describes the website and cites all the AI agent files.
 5. **The copies:**
    1. They are always kept up to date.
    2. Where a copy is already identical, nothing is written and nothing changes.
@@ -120,17 +120,17 @@ Sena JG is a professional, practicing Information Technology Analyst and a Compu
 1. It is the text that describes the author as a visionary: `ABOUT.md`, in English; `SOBRE.md`, in Portuguese; `CHI-SONO.md`, in Italian.
 2. Only this text speaks of the inventor and of the things the author stated before they were discovered or made public.
 3. The author's IT credentials: Webmaster, Developer and Designer, a trained professional who has devoted a lifetime to this work and can build web portals for future clients.
-4. It appears only in the agreed places:
+4. Where it is:
    1. `ABOUT.md`, `SOBRE.md` and `CHI-SONO.md`, in the root of the private repository;
    2. the end of `docs/tech-stack.md` and of `docs/domains.md`, in the private repository;
-   3. the pages "Sobre o autor", "About the author" and "Chi è l'autore", once they are published.
+   3. the pages "Sobre o autor", "About the author" and "Chi è l'autore".
 5. **Update of 2026-11-27 (the author's decision):** the visionary text can also be in every repository: in the readme, in these guidelines, in the profile and in the AI agent files.
    1. It comes at level 3, below the author's professional description:
       1. level 1: the IT titles, in English (the header);
       2. level 2: developer of the world's first 3D CASE tool;
       3. level 3: the visionary.
-   2. All of it is real and can be proven, and none of it compromises the author's security.
-   3. What concerns the author's security never goes into any repository.
+   2. All of it is real and can be proven.
+   3. Personal and access data never go into any repository, as good practice requires.
    4. The visionary text goes in full, without a summary, right below the header: in every readme, in these guidelines, in the profile and in the AI agent files (the author's decision, 2026-11-28).
    5. On the About pages, it comes with golden, stellar and cosmic highlights, in gradients of deep blue, navy blue and sky blue, and with neon (the author's directive, 2026-11-28).
 
