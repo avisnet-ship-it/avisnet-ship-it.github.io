@@ -80,6 +80,7 @@ Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cie
    4. `.github/copilot-instructions.md`: lido pelo GitHub Copilot, nesta pasta, com este nome e com estas letras, maiúsculas e minúsculas.
    5. **Atualização de 01/12/2026 (decisão do autor):** cada um desses arquivos fica abaixo de 32 KiB, porque o Codex lê no máximo 32 KiB dos arquivos de instruções e corta o resto sem nenhum aviso. O que não cabe vai, por ordem de importância e palavra por palavra, para o `AGENTS.continuation.md`, na raiz do repositório, que os quatro arquivos citam; o Claude Code e o Gemini CLI o carregam pelo import `@./AGENTS.continuation.md`, na última linha deles. Cada arquivo tem o seu espelho em português, com a tradução exata (`<NOME>-PORTUGUESE.md` e `AGENTS-PORTUGUESE.continuation.md`), e o seu `.html` e o seu `.txt`.
    6. **Atualização de 08/12/2026 (decisão do autor):** não há `CODEX.md`. O Codex lê o `AGENTS.md`: "O Codex lê os arquivos `AGENTS.md` antes de iniciar qualquer tarefa." (https://learn.chatgpt.com/pt-BR/docs/agent-configuration/agents-md).
+   7. **Atualização de 14/12/2026 (decisão do autor):** os arquivos dos agentes de IA ficam só no repositório privado; os repositórios públicos não têm mais esses arquivos. As ordens para os agentes de cada repositório público ficam no privado, em `agentes/<repositório>/`.
 3. **O leia-me, os arquivos para as pessoas:**
    1. `README.md`: em inglês.
       1. É o texto canônico de redação: toda mudança começa nele.
@@ -180,6 +181,7 @@ Sena JG é Analista de Tecnologia da Informação, profissional e atuante, e Cie
 
 1. Elas se chamam "Importante: Diretrizes inquebráveis" (em inglês, "IMPORTANT: Unbreakable Guidelines").
 2. Elas abrem o `AGENTS.md`, o `CLAUDE.md`, o `GEMINI.md`, o `.github/copilot-instructions.md` e, no privado, o `VERSIONING.md`, e onde mais devam ficar.
+   1. Desde 14/12/2026, só no repositório privado (decisão do autor).
 3. Nesses arquivos, elas vêm primeiro em inglês e depois em português do Brasil.
 
 ## 11. Roadmap, goal e feature: o que vai em cada um

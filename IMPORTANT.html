@@ -179,6 +179,7 @@ Co-developed-by: Anthropic Claude &lt;noreply@anthropic.com&gt;
 <li><code>.github/copilot-instructions.md</code>: read by GitHub Copilot, in this exact folder, with this exact name and case.</li>
 <li><strong>Update of 2026-12-01 (the author's decision):</strong> each of these files stays under 32 KiB, because Codex reads at most 32 KiB of the instruction files and cuts the rest without any warning. What does not fit goes, in order of importance and word for word, to <code>AGENTS.continuation.md</code>, at the root of the repository, which the four files reference; Claude Code and Gemini CLI load it through the import <code>@./AGENTS.continuation.md</code>, on their last line. Each file has its mirror in Portuguese, with the exact translation (<code>&lt;NAME&gt;-PORTUGUESE.md</code> and <code>AGENTS-PORTUGUESE.continuation.md</code>), and its <code>.html</code> and <code>.txt</code>.</li>
 <li><strong>Update of 2026-12-08 (the author's decision):</strong> there is no <code>CODEX.md</code>. Codex reads <code>AGENTS.md</code>: &quot;Codex reads <code>AGENTS.md</code> files before doing any work.&quot; (https://learn.chatgpt.com/docs/agent-configuration/agents-md).</li>
+<li><strong>Update of 2026-12-14 (the author's decision):</strong> the AI agent files stay only in the private repository; the public repositories no longer have them. The orders for the agents of each public repository are in the private repository, in <code>agentes/&lt;repository&gt;/</code>.</li>
 </ol>
 </li>
 <li><strong>The readme, the files for people:</strong>
@@ -325,7 +326,11 @@ Co-developed-by: Anthropic Claude &lt;noreply@anthropic.com&gt;
 <h2>10. The name and the place of these guidelines</h2>
 <ol>
 <li>They are called &quot;IMPORTANT: Unbreakable Guidelines&quot; (in Portuguese, &quot;Importante: Diretrizes inquebráveis&quot;).</li>
-<li>They open <code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>GEMINI.md</code>, <code>.github/copilot-instructions.md</code> and, in the private repository, <code>VERSIONING.md</code>, and wherever else they belong.</li>
+<li>They open <code>AGENTS.md</code>, <code>CLAUDE.md</code>, <code>GEMINI.md</code>, <code>.github/copilot-instructions.md</code> and, in the private repository, <code>VERSIONING.md</code>, and wherever else they belong.
+<ol>
+<li>Since 2026-12-14, only in the private repository (the author's decision).</li>
+</ol>
+</li>
 <li>In those files, they come first in English and then in Brazilian Portuguese.</li>
 </ol>
 <h2>11. Roadmap, goal and feature: what goes where</h2>

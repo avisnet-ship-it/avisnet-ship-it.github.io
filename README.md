@@ -32,10 +32,9 @@ The four repositories, in the official order:
 
 ## Version
 
-1. Current version: **v5.2.12** (SenaJG-rev.157), of 2026-12-14.
+1. Current version: **v5.2.13** (SenaJG-rev.158), of 2026-12-14.
 2. Each version has a Release page in this repository, with a summary of what changed: <https://github.com/avisnet-ship-it/avisnet-ship-it.github.io/releases>.
 3. The version process (tags, branches and Releases) is in `VERSIONING.md`, in the project's private repository, `avisnet-ship-it/privado`.
-4. The AI agent files here remind the agents to read it before acting.
 
 ## Where each page is
 
@@ -79,18 +78,17 @@ The four repositories, in the official order:
    4. The main text, in Portuguese: [`LEIAME.md`](/LEIAME.md), [`LEIAME.txt`](/LEIAME.txt) and [`LEIAME.html`](/LEIAME.html), the canonical page in Portuguese, listed in `sitemap.xml`. The author's international website, in English, is senajg.com.
    5. The names follow the market standard: `README` in capitals, with the extension of each format; in Portuguese, `LEIAME`, the name that GitHub uses in Portuguese.
    6. Every file is in UTF-8, in every language.
-3. **The AI agent files,** with the instructions for the agents, pointing to the private repository, each one with its `.txt` and its `.html`: `AGENTS.md`, the main one, and its identical copies `CLAUDE.md`, `GEMINI.md` and `.github/copilot-instructions.md`; the continuation, `AGENTS.continuation.md`; and the mirrors in Portuguese, `AGENTS-PORTUGUESE.md`, `CLAUDE-PORTUGUESE.md`, `GEMINI-PORTUGUESE.md`, `.github/copilot-instructions-portuguese.md` and `AGENTS-PORTUGUESE.continuation.md`.
-4. **The author's profile, in Portuguese:** `PORTFÓLIO-(PROFILE).md`, `PORTFÓLIO-(PROFILE).txt` and `PORTFÓLIO-(PROFILE).html`; in English and in the other languages, it is on senajg.com (`PROFILE.html`).
-5. `CNAME`: the custom domain (`senajg.com.br`).
-6. `.nojekyll`: publishes the files as they are (needed for folders with a dot in the name).
-7. `.gitattributes`: Git rules for the files (line endings, and images as binary).
-8. `robots.txt`: the only one that search engines read on the domain; it points to the sitemap.
-9. `sitemap.xml`: the map with the pages in Portuguese (the English pages are in the senajg.com sitemap) and, since rev.82, the readme pages.
-10. `google484cfeadc0c124ef.html`: the Google Search Console verification.
-11. `404.html`: the error page, with a button to the home page.
-12. `favicon.ico`: the browser tab icon (blue mandala, 16, 32 and 48 px).
-13. `apple-touch-icon.png`: the 180×180 icon for people who save the website to the home screen of an iPhone or iPad.
-14. `assets/`: the covers of the cards and the icons of the main pages, and also:
+3. **The author's profile, in Portuguese:** `PORTFÓLIO-(PROFILE).md`, `PORTFÓLIO-(PROFILE).txt` and `PORTFÓLIO-(PROFILE).html`; in English and in the other languages, it is on senajg.com (`PROFILE.html`).
+4. `CNAME`: the custom domain (`senajg.com.br`).
+5. `.nojekyll`: publishes the files as they are (needed for folders with a dot in the name).
+6. `.gitattributes`: Git rules for the files (line endings, and images as binary).
+7. `robots.txt`: the only one that search engines read on the domain; it points to the sitemap.
+8. `sitemap.xml`: the map with the pages in Portuguese (the English pages are in the senajg.com sitemap) and, since rev.82, the readme pages.
+9. `google484cfeadc0c124ef.html`: the Google Search Console verification.
+10. `404.html`: the error page, with a button to the home page.
+11. `favicon.ico`: the browser tab icon (blue mandala, 16, 32 and 48 px).
+12. `apple-touch-icon.png`: the 180×180 icon for people who save the website to the home screen of an iPhone or iPad.
+13. `assets/`: the covers of the cards and the icons of the main pages, and also:
     1. `aco-escovado.js`: the metal buttons that spin;
     2. `seta-voltar.js`: the arrow of the Back button, which spins;
     3. the photos of the city mirror on the Kindle buttons: `mirror-city.webp` and `mirror-eagle.webp`;

@@ -83,6 +83,7 @@ Read this first. These are the author's unbreakable guidelines.
    4. .github/copilot-instructions.md: read by GitHub Copilot, in this exact folder, with this exact name and case.
    5. Update of 2026-12-01 (the author's decision): each of these files stays under 32 KiB, because Codex reads at most 32 KiB of the instruction files and cuts the rest without any warning. What does not fit goes, in order of importance and word for word, to AGENTS.continuation.md, at the root of the repository, which the four files reference; Claude Code and Gemini CLI load it through the import @./AGENTS.continuation.md, on their last line. Each file has its mirror in Portuguese, with the exact translation (<NAME>-PORTUGUESE.md and AGENTS-PORTUGUESE.continuation.md), and its .html and .txt.
    6. Update of 2026-12-08 (the author's decision): there is no CODEX.md. Codex reads AGENTS.md: "Codex reads AGENTS.md files before doing any work." (https://learn.chatgpt.com/docs/agent-configuration/agents-md).
+   7. Update of 2026-12-14 (the author's decision): the AI agent files stay only in the private repository; the public repositories no longer have them. The orders for the agents of each public repository are in the private repository, in agentes/<repository>/.
 3. The readme, the files for people:
    1. README.md: in English.
       1. It is the canonical text for writing: every change starts in it.
@@ -186,6 +187,7 @@ Read this first. These are the author's unbreakable guidelines.
 
 1. They are called "IMPORTANT: Unbreakable Guidelines" (in Portuguese, "Importante: Diretrizes inquebráveis").
 2. They open AGENTS.md, CLAUDE.md, GEMINI.md, .github/copilot-instructions.md and, in the private repository, VERSIONING.md, and wherever else they belong.
+   1. Since 2026-12-14, only in the private repository (the author's decision).
 3. In those files, they come first in English and then in Brazilian Portuguese.
 
 11. Roadmap, goal and feature: what goes where
