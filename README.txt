@@ -32,7 +32,7 @@ Order | Name | Website | Official name on GitHub | What it is
 Version
 -------
 
-1. Current version: v5.2.18 (SenaJG-rev.166), of 2026-12-30.
+1. Current version: v5.2.19 (SenaJG-rev.167), of 2026-12-30.
 2. Each version has a Release page in this repository, with a summary of what changed: <https://github.com/avisnet-ship-it/avisnet-ship-it.github.io/releases>.
 3. The version process (tags, branches and Releases) is in VERSIONING.md, in the project's private repository, avisnet-ship-it/privado.
 
