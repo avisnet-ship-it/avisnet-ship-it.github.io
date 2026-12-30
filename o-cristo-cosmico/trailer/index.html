@@ -271,17 +271,23 @@
     .tela iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
     .legenda { margin: 1.1rem 0 0; text-align: center; font-size: 0.95rem; color: var(--texto-suave); }
     .teatro .compra { width: 100%; margin: 1.8rem auto 0; padding: 0; }
-    /* a sinopse (v5.2.16, upgrade.8): a primeira parte da sinopse da página do livro, com as mesmas medidas e cores dela */
+    /* a sinopse do trailer: a descrição do vídeo no YouTube, na língua da página */
     .sinopse { width: 100%; max-width: 42rem; margin: 3.5rem auto 0; }
-    .sinopse h2 { display: flex; align-items: center; gap: 1rem; margin: 0 0 2rem; font-family: var(--fonte-display); font-weight: 400;
+    .sinopse h2 { display: flex; align-items: center; gap: 1rem; margin: 0 0 1.8rem; font-family: var(--fonte-display); font-weight: 400;
                   font-size: 1.6rem; color: var(--ouro); text-align: center; }
     .sinopse h2::before, .sinopse h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(241, 192, 59, 0.55)); }
     .sinopse h2::after { transform: scaleX(-1); }
     .sinopse p { margin: 0 0 1.4rem; }
-    .sinopse .abertura { font-style: italic; font-size: 1.125rem; line-height: 1.8; text-align: center; color: #fff; }
-    .sinopse strong { color: #fff; }
-    .sinopse .subtitulos { padding-left: 1rem; border-left: 3px solid var(--ouro); }
-    .sinopse p:last-child { margin-bottom: 0; }
+    .sinopse .capitulos { width: fit-content; margin: 0 auto 1.8rem; padding: 0; list-style: none; }
+    .sinopse .capitulos li { display: grid; grid-template-columns: 3.4rem 1fr; gap: 0.8rem; padding: 0.2rem 0; }
+    .sinopse .capitulos time { color: var(--ouro); }
+    .sinopse .livro { text-align: center; color: #fff; }
+    .sinopse .livro a { color: var(--ouro); }
+    .sinopse .frase { margin: 0 0 1.8rem; padding: 0.2rem 0 0.2rem 1rem; border-left: 3px solid var(--ouro); font-style: italic; font-size: 1.125rem; line-height: 1.8; color: #fff; }
+    .sinopse .frase footer { margin-top: 0.3rem; font-style: normal; font-size: 0.95rem; color: var(--texto-suave); }
+    .sinopse .creditos { font-size: 0.9rem; line-height: 1.7; color: var(--texto-suave); }
+    .sinopse .creditos h3 { margin: 0 0 0.4rem; font-size: 0.9rem; letter-spacing: 0.08em; color: var(--texto); }
+    .sinopse .creditos p { margin: 0 0 0.35rem; }
     .rodape { margin-top: 2.5rem; }
     /* telas baixas (o notebook, o computador com a janela baixa): o cartaz numa linha, para o palco crescer */
     @media (max-height: 760px) and (min-aspect-ratio: 4 / 3) {
@@ -391,7 +397,7 @@
 </svg>
   <div class="barra-idiomas">
     <div class="marca-bloco">
-      <button class="versao-pilula" type="button" data-versao="Versão do site: v5.2.16 (rev.164)">Versão do site: v5.2.16 (rev.164)</button>
+      <button class="versao-pilula" type="button" data-versao="Versão do site: v5.2.17 (rev.165)">Versão do site: v5.2.17 (rev.165)</button>
       <a class="marca" href="/">Sena JG</a>
       <p class="contato">Contato: <a href="mailto:Sena%20JG%20%3Ccontato@senajg.com.br%3E">contato@senajg.com.br</a></p>
       <p class="sobre-autor"><a href="/sobre/">Sobre o autor</a></p>
@@ -427,18 +433,24 @@
       </a>
     </nav>
     <section class="sinopse" aria-labelledby="titulo-sinopse">
-      <h2 id="titulo-sinopse">Sinopse do Livro</h2>
-      <p class="abertura">Em um mundo em guerra, será que os mansos realmente herdarão a Terra?<br>
-        Quem merecerá desfrutar da Nova Terra de Paz, Limpa e Renovada que surgirá?<br>
-        A resposta necessária está aqui neste livro, que você lerá enquanto aproveita cada valioso capítulo!<br>
-        Comece agora!<br>
-        Veja sobre o nosso presente e futuro, e também sobre estar bem, num planeta como o de hoje.<br>
-        Veja a função cósmica de Cristo e a transformação evolutiva que nos aproxima Dele.</p>
-      <p class="subtitulos"><strong>O Cristo Cósmico – Quem ficará na Nova Terra que está chegando.<br>
-        O Cordeiro Solar – A Transfiguração da Humanidade em Cristo</strong></p>
-      <p>Prepare-se para se sentir melhor a cada capítulo.</p>
-      <p><strong>Jesus / Yeshua:</strong> Uma jornada transformadora que revela o maior segredo da evolução humana: Cristo não veio apenas como um homem histórico, mas como o primeiro de uma nova espécie espiritual — e você está destinado a se tornar parte dela.</p>
-      <p>Nesta obra canalizada de profunda inspiração espiritual, mergulhe em uma visão revolucionária da consciência crística como o próximo salto evolutivo da humanidade. Através de 33 capítulos iluminadores, descubra que a Segunda Vinda não é um evento externo, mas um despertar interno coletivo já em curso.</p>
+      <h2 id="titulo-sinopse">Sinopse do Trailer</h2>
+      <ol class="capitulos">
+        <li><time datetime="PT0M0S">00:00</time> <span>Despertar humano</span></li>
+        <li><time datetime="PT0M49S">00:49</time> <span>A Terra e o Sistema Solar</span></li>
+        <li><time datetime="PT1M15S">01:15</time> <span>Expansão astronômica</span></li>
+        <li><time datetime="PT1M39S">01:39</time> <span>Divina Confluência</span></li>
+        <li><time datetime="PT2M16S">02:16</time> <span>Reconvergência ao humano</span></li>
+      </ol>
+      <p>Em pessoas reais, em encontros reais, uma transformação pode começar por dentro. Em pouco mais de 3 minutos, uma viagem que parte do dia a dia (a casa, o trabalho, a rua, a escola), passa pela Terra, pelo Sol, pela Via Láctea e pela teia cósmica, e volta ao coração humano. E se a Segunda Vinda fosse também o Cristo despertando em muitos?</p>
+      <p class="livro"><a href="../">O Cristo Cósmico — Quem ficará na Nova Terra</a>, livro de Sena JG.</p>
+      <blockquote class="frase">“Estando de acordo com a Consciência Cósmica Universal, o homem alcança a perfeição que tanto almeja.”<footer>— Escrito por Sena JG, quando tinha 10 anos de idade.</footer></blockquote>
+      <div class="creditos">
+        <h3>CRÉDITOS</h3>
+        <p>Texto, roteiro e direção: Sena JG</p>
+        <p>Via Láctea, galáxias e teia cósmica: modelos e simulações ilustrativos, não são fotos nem dados de observação</p>
+        <p>Cena Terra–Lua e contorno das Américas: texturas da NASA (Blue Marble e nuvens: NASA Earth Observatory / Reto Stöckli; Lua: NASA SVS, LRO/LROC), sem endosso da NASA</p>
+        <p>Trilha sonora original</p>
+      </div>
     </section>
   </main>
 
