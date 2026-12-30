@@ -271,6 +271,17 @@
     .tela iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
     .legenda { margin: 1.1rem 0 0; text-align: center; font-size: 0.95rem; color: var(--texto-suave); }
     .teatro .compra { width: 100%; margin: 1.8rem auto 0; padding: 0; }
+    /* a sinopse (v5.2.16, upgrade.8): a primeira parte da sinopse da página do livro, com as mesmas medidas e cores dela */
+    .sinopse { width: 100%; max-width: 42rem; margin: 3.5rem auto 0; }
+    .sinopse h2 { display: flex; align-items: center; gap: 1rem; margin: 0 0 2rem; font-family: var(--fonte-display); font-weight: 400;
+                  font-size: 1.6rem; color: var(--ouro); text-align: center; }
+    .sinopse h2::before, .sinopse h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(241, 192, 59, 0.55)); }
+    .sinopse h2::after { transform: scaleX(-1); }
+    .sinopse p { margin: 0 0 1.4rem; }
+    .sinopse .abertura { font-style: italic; font-size: 1.125rem; line-height: 1.8; text-align: center; color: #fff; }
+    .sinopse strong { color: #fff; }
+    .sinopse .subtitulos { padding-left: 1rem; border-left: 3px solid var(--ouro); }
+    .sinopse p:last-child { margin-bottom: 0; }
     .rodape { margin-top: 2.5rem; }
     /* telas baixas (o notebook, o computador com a janela baixa): o cartaz numa linha, para o palco crescer */
     @media (max-height: 760px) and (min-aspect-ratio: 4 / 3) {
@@ -380,7 +391,7 @@
 </svg>
   <div class="barra-idiomas">
     <div class="marca-bloco">
-      <button class="versao-pilula" type="button" data-versao="Versão do site: v5.2.15 (rev.160)">Versão do site: v5.2.15 (rev.160)</button>
+      <button class="versao-pilula" type="button" data-versao="Versão do site: v5.2.16 (rev.164)">Versão do site: v5.2.16 (rev.164)</button>
       <a class="marca" href="/">Sena JG</a>
       <p class="contato">Contato: <a href="mailto:Sena%20JG%20%3Ccontato@senajg.com.br%3E">contato@senajg.com.br</a></p>
       <p class="sobre-autor"><a href="/sobre/">Sobre o autor</a></p>
@@ -415,6 +426,20 @@
         <span>Livro Impresso</span>
       </a>
     </nav>
+    <section class="sinopse" aria-labelledby="titulo-sinopse">
+      <h2 id="titulo-sinopse">Sinopse do Livro</h2>
+      <p class="abertura">Em um mundo em guerra, será que os mansos realmente herdarão a Terra?<br>
+        Quem merecerá desfrutar da Nova Terra de Paz, Limpa e Renovada que surgirá?<br>
+        A resposta necessária está aqui neste livro, que você lerá enquanto aproveita cada valioso capítulo!<br>
+        Comece agora!<br>
+        Veja sobre o nosso presente e futuro, e também sobre estar bem, num planeta como o de hoje.<br>
+        Veja a função cósmica de Cristo e a transformação evolutiva que nos aproxima Dele.</p>
+      <p class="subtitulos"><strong>O Cristo Cósmico – Quem ficará na Nova Terra que está chegando.<br>
+        O Cordeiro Solar – A Transfiguração da Humanidade em Cristo</strong></p>
+      <p>Prepare-se para se sentir melhor a cada capítulo.</p>
+      <p><strong>Jesus / Yeshua:</strong> Uma jornada transformadora que revela o maior segredo da evolução humana: Cristo não veio apenas como um homem histórico, mas como o primeiro de uma nova espécie espiritual — e você está destinado a se tornar parte dela.</p>
+      <p>Nesta obra canalizada de profunda inspiração espiritual, mergulhe em uma visão revolucionária da consciência crística como o próximo salto evolutivo da humanidade. Através de 33 capítulos iluminadores, descubra que a Segunda Vinda não é um evento externo, mas um despertar interno coletivo já em curso.</p>
+    </section>
   </main>
 
   <!-- mensagem:inicio --><section class="msg-quadro" aria-label="Mande sua mensagem para o autor:"><h2>Mande sua mensagem para o autor:</h2><form class="msg-form" action="https://formspree.io/f/mdezaqjk" method="POST" accept-charset="UTF-8" data-variante="curto"><input type="hidden" name="origem" value="senajg.com.br – O Cristo Cósmico — Quem ficará na Nova Terra (trailer, 3 min)"><input type="text" name="_gotcha" class="msg-oculto" tabindex="-1" autocomplete="off" aria-hidden="true"><label>Mensagem<textarea name="mensagem" required maxlength="5000"></textarea></label><div class="msg-linha"><label>Seu e-mail (opcional)<input type="email" name="email" autocomplete="email" maxlength="200"></label><button type="submit">Enviar mensagem</button></div><p class="msg-estado" role="status" aria-live="polite"></p></form></section><!-- mensagem:fim -->
